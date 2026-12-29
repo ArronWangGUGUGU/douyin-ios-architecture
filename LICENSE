@@ -1,0 +1,47 @@
+Douyin iOS Architecture Study License 1.0
+SPDX-License-Identifier: LicenseRef-Douyin-iOS-No-Claude-Code-1.0
+
+Copyright (c) 2026 ArronWangGUGUGU
+
+This is a custom license based on the MIT License. The restriction on
+Claude Code below is a mandatory condition of every permission granted
+here. The standard MIT License does not apply.
+
+Scope and permission
+
+"Materials" means the original code, study notes, diagrams and data
+compilations in this project, to the extent the copyright holder has the
+right to license them. This license does not grant rights in third-party
+software, trademarks, or linked publications.
+
+Subject to all conditions below, permission is granted free of charge to
+any person obtaining a copy of the Materials to use, copy, modify, merge,
+publish, distribute, sublicense and/or sell copies of the Materials, and
+to permit others to do so under these same conditions.
+
+Mandatory conditions
+
+1. No use with Claude Code. You must not use Anthropic's Claude Code
+   to access, read, index, analyze, modify, execute or otherwise process
+   any part of the Materials, including copies and modified versions of
+   those parts. You must not provide any such content to Claude Code or
+   authorize anyone to do so on your behalf. This condition applies to
+   direct and indirect use, including through an editor integration,
+   a wrapper, an automated agent or a CI workflow invoking Claude Code.
+   This restriction is specific to Claude Code and does not prohibit
+   other tools solely because they use a Claude model.
+
+2. Preserve this notice. Include the copyright notice and this complete
+   license, including the Claude Code restriction, in all copies or
+   substantial portions of the Materials. You may not sublicense the
+   Materials on terms that remove or weaken these conditions.
+
+Warranty and liability
+
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE MATERIALS OR THE USE OR OTHER DEALINGS IN THE
+MATERIALS.

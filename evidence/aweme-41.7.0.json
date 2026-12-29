@@ -1,0 +1,649 @@
+{
+  "archiveBytes": 1211582778,
+  "mainAppUncompressedBytesIncludingChildren": 1392129684,
+  "source": "https://apps.apple.com/cn/app/id1142110895",
+  "app": {
+    "CFBundleIdentifier": "com.ss.iphone.ugc.Aweme",
+    "CFBundleShortVersionString": "41.7.0",
+    "CFBundleVersion": "417015",
+    "CFBundleExecutable": "Aweme",
+    "MinimumOSVersion": "15.0"
+  },
+  "frameworks": 21,
+  "extensions": {
+    "AWEVideoWidget.appex": "com.apple.widget-extension",
+    "AwemeBroadcastExtension.appex": "com.apple.broadcast-services-upload",
+    "AwemeDYShareExtension.appex": "com.apple.share-services",
+    "AwemeNotificationService.appex": "com.apple.usernotifications.service",
+    "AwemeSiriExtension.appex": "com.apple.intents-service",
+    "AwemeVideoNotification.appex": "com.apple.usernotifications.content-extension",
+    "AwemeWidgetExtension.appex": "com.apple.widgetkit-extension",
+    "AwemeWidgetIntentsExtension.appex": "com.apple.intents-service"
+  },
+  "outerBundles": 272,
+  "topBundlesByBytes": {
+    "StaticBuiltIn.bundle": 70402231,
+    "PhotoSearchKit_Algorithm.bundle": 7591937,
+    "AMap.bundle": 7220757,
+    "FlowCommon.bundle": 5964883,
+    "CameraResource_douyin.bundle": 5133553,
+    "AWETimorInternalSpiderManBundle.bundle": 3673624,
+    "AWESearch.bundle": 3521736,
+    "AWEMain.bundle": 3034449,
+    "AWEIncentiveBizUI.bundle": 2890765,
+    "AWEMusicStreaming.bundle": 2782640,
+    "PlugIns/AwemeWidgetExtension.appex/AWEWidgets.bundle": 2629846,
+    "AWEFeed.bundle": 2580258,
+    "AWELuckyCatBizUI.bundle": 2526948,
+    "AWEIM_Cloud.bundle": 2325929,
+    "AWECommonBundle.bundle": 2170243
+  },
+  "dylibs": [],
+  "imagesExcludingSwiftDylibs": {
+    "Aweme": {
+      "bytes": 258928,
+      "zipBytes": 143793,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": [
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/AwemeCore.framework/AwemeCore"
+            }
+          ]
+        }
+      }
+    },
+    "Frameworks/AAAWELoadManager.framework/AAAWELoadManager": {
+      "bytes": 94496,
+      "zipBytes": 29726,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": []
+        }
+      }
+    },
+    "Frameworks/AWEExtensionsFramework.framework/AWEExtensionsFramework": {
+      "bytes": 3401696,
+      "zipBytes": 2843596,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": [
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/boringssl.framework/boringssl"
+            }
+          ]
+        }
+      }
+    },
+    "Frameworks/AWESearchFramework.framework/AWESearchFramework": {
+      "bytes": 29239296,
+      "zipBytes": 25710139,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": [
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/AwemeCore.framework/AwemeCore"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/RTCLive.framework/RTCLive"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/RTCLiveNICOExtension.framework/RTCLiveNICOExtension"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/RTCLiveScreenCapturer.framework/RTCLiveScreenCapturer"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/StreamCore.framework/StreamCore"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/TTFFmpeg.framework/TTFFmpeg"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/boringssl.framework/boringssl"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/byteaudio.framework/byteaudio"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/bytevc0.framework/bytevc0"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/bytevc1enc.framework/bytevc1enc"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/libvcn.framework/libvcn"
+            }
+          ]
+        }
+      }
+    },
+    "Frameworks/AudioXAAC.framework/AudioXAAC": {
+      "bytes": 611968,
+      "zipBytes": 563439,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": []
+        }
+      }
+    },
+    "Frameworks/AwemeCore.framework/AwemeCore": {
+      "bytes": 1056658368,
+      "zipBytes": 918133166,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": [
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/AAAWELoadManager.framework/AAAWELoadManager"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/AudioXAAC.framework/AudioXAAC"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/ByteRtsEngineKit.framework/ByteRtsEngineKit"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/OmniStream.framework/OmniStream"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/RTCLive.framework/RTCLive"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/RTCLiveNICOExtension.framework/RTCLiveNICOExtension"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/RTCLiveScreenCapturer.framework/RTCLiveScreenCapturer"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/StreamCore.framework/StreamCore"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/TTFFmpeg.framework/TTFFmpeg"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/TXStartSDK.framework/TXStartSDK"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/boringssl.framework/boringssl"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/byteaudio.framework/byteaudio"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/bytevc0.framework/bytevc0"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/bytevc1enc.framework/bytevc1enc"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/isecgm.framework/isecgm"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/libvcn.framework/libvcn"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/nativeserver.framework/nativeserver"
+            }
+          ]
+        }
+      }
+    },
+    "Frameworks/ByteRtsEngineKit.framework/ByteRtsEngineKit": {
+      "bytes": 3401568,
+      "zipBytes": 3178624,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": [
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/boringssl.framework/boringssl"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/TTFFmpeg.framework/TTFFmpeg"
+            }
+          ]
+        }
+      }
+    },
+    "Frameworks/EffectSDKFramework.framework/EffectSDKFramework": {
+      "bytes": 29076048,
+      "zipBytes": 27519952,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": [
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/AwemeCore.framework/AwemeCore"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/TTFFmpeg.framework/TTFFmpeg"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/boringssl.framework/boringssl"
+            }
+          ]
+        }
+      }
+    },
+    "Frameworks/OmniStream.framework/OmniStream": {
+      "bytes": 1568080,
+      "zipBytes": 1455934,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": [
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/boringssl.framework/boringssl"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/bytevc0.framework/bytevc0"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/bytevc1enc.framework/bytevc1enc"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/TTFFmpeg.framework/TTFFmpeg"
+            }
+          ]
+        }
+      }
+    },
+    "Frameworks/RTCLive.framework/RTCLive": {
+      "bytes": 19971248,
+      "zipBytes": 18402775,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": [
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/TTFFmpeg.framework/TTFFmpeg"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/boringssl.framework/boringssl"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/bytevc0.framework/bytevc0"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/bytevc1enc.framework/bytevc1enc"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/byteaudio.framework/byteaudio"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/StreamCore.framework/StreamCore"
+            }
+          ]
+        }
+      }
+    },
+    "Frameworks/RTCLiveNICOExtension.framework/RTCLiveNICOExtension": {
+      "bytes": 582464,
+      "zipBytes": 530555,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": []
+        }
+      }
+    },
+    "Frameworks/RTCLiveScreenCapturer.framework/RTCLiveScreenCapturer": {
+      "bytes": 486400,
+      "zipBytes": 410508,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": [
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/bytevc0.framework/bytevc0"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/bytevc1enc.framework/bytevc1enc"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/TTFFmpeg.framework/TTFFmpeg"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/StreamCore.framework/StreamCore"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/boringssl.framework/boringssl"
+            }
+          ]
+        }
+      }
+    },
+    "Frameworks/StreamCore.framework/StreamCore": {
+      "bytes": 923008,
+      "zipBytes": 752920,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": [
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/boringssl.framework/boringssl"
+            }
+          ]
+        }
+      }
+    },
+    "Frameworks/TTFFmpeg.framework/TTFFmpeg": {
+      "bytes": 3599200,
+      "zipBytes": 3243859,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": [
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/boringssl.framework/boringssl"
+            }
+          ]
+        }
+      }
+    },
+    "Frameworks/TXStartSDK.framework/TXStartSDK": {
+      "bytes": 819936,
+      "zipBytes": 617714,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": []
+        }
+      }
+    },
+    "Frameworks/boringssl.framework/boringssl": {
+      "bytes": 1272208,
+      "zipBytes": 1010390,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": []
+        }
+      }
+    },
+    "Frameworks/byteaudio.framework/byteaudio": {
+      "bytes": 4261072,
+      "zipBytes": 3976154,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": [
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/TTFFmpeg.framework/TTFFmpeg"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/StreamCore.framework/StreamCore"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/boringssl.framework/boringssl"
+            }
+          ]
+        }
+      }
+    },
+    "Frameworks/bytevc0.framework/bytevc0": {
+      "bytes": 462224,
+      "zipBytes": 416253,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": []
+        }
+      }
+    },
+    "Frameworks/bytevc1enc.framework/bytevc1enc": {
+      "bytes": 1003120,
+      "zipBytes": 946526,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": []
+        }
+      }
+    },
+    "Frameworks/isecgm.framework/isecgm": {
+      "bytes": 445792,
+      "zipBytes": 365589,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": []
+        }
+      }
+    },
+    "Frameworks/libvcn.framework/libvcn": {
+      "bytes": 300208,
+      "zipBytes": 168841,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": [
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/boringssl.framework/boringssl"
+            }
+          ]
+        }
+      }
+    },
+    "Frameworks/nativeserver.framework/nativeserver": {
+      "bytes": 221184,
+      "zipBytes": 162035,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": []
+        }
+      }
+    },
+    "PlugIns/AWEVideoWidget.appex/AWEVideoWidget": {
+      "bytes": 127696,
+      "zipBytes": 61076,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": [
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/AWEExtensionsFramework.framework/AWEExtensionsFramework"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/boringssl.framework/boringssl"
+            }
+          ]
+        }
+      }
+    },
+    "PlugIns/AwemeBroadcastExtension.appex/AwemeBroadcastExtension": {
+      "bytes": 1453424,
+      "zipBytes": 1240831,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": [
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/RTCLiveScreenCapturer.framework/RTCLiveScreenCapturer"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/StreamCore.framework/StreamCore"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/TTFFmpeg.framework/TTFFmpeg"
+            },
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/boringssl.framework/boringssl"
+            }
+          ]
+        }
+      }
+    },
+    "PlugIns/AwemeDYShareExtension.appex/AwemeDYShareExtension": {
+      "bytes": 320784,
+      "zipBytes": 238952,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": [
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/AWEExtensionsFramework.framework/AWEExtensionsFramework"
+            }
+          ]
+        }
+      }
+    },
+    "PlugIns/AwemeNotificationService.appex/AwemeNotificationService": {
+      "bytes": 307984,
+      "zipBytes": 206641,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": [
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/AWEExtensionsFramework.framework/AWEExtensionsFramework"
+            }
+          ]
+        }
+      }
+    },
+    "PlugIns/AwemeSiriExtension.appex/AwemeSiriExtension": {
+      "bytes": 89104,
+      "zipBytes": 23465,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": []
+        }
+      }
+    },
+    "PlugIns/AwemeVideoNotification.appex/AwemeVideoNotification": {
+      "bytes": 145648,
+      "zipBytes": 78835,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": [
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/AWEExtensionsFramework.framework/AWEExtensionsFramework"
+            }
+          ]
+        }
+      }
+    },
+    "PlugIns/AwemeWidgetExtension.appex/AwemeWidgetExtension": {
+      "bytes": 4684976,
+      "zipBytes": 4139005,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": [
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/AWEExtensionsFramework.framework/AWEExtensionsFramework"
+            }
+          ]
+        }
+      }
+    },
+    "PlugIns/AwemeWidgetIntentsExtension.appex/AwemeWidgetIntentsExtension": {
+      "bytes": 112560,
+      "zipBytes": 44649,
+      "slices": {
+        "arm64": {
+          "cryptid": 1,
+          "directNonSystemExcludingSwift": [
+            {
+              "kind": "LC_LOAD_DYLIB",
+              "name": "@rpath/AWEExtensionsFramework.framework/AWEExtensionsFramework"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "uncompressedBytesByTopLevel": {
+    "other": 12549299,
+    "Aweme": 258928,
+    "resources": 178117169,
+    "PlugIns": 10894851,
+    "Frameworks": 1190309437
+  },
+  "staticBuiltIn": {
+    "zstdCount": 93,
+    "lynxInZstdName": 45,
+    "geckoEntries": 93,
+    "geckoKeysMatchZstd": true
+  },
+  "onDemandDeclarations": {
+    "NSBundleResourceRequestTags": 969,
+    "NSBundleResourceRequestAssetPacks": 969
+  }
+}

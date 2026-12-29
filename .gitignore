@@ -1,0 +1,10 @@
+.local/
+*.ipa
+__pycache__/
+*.ipa.tmp*
+*.app/
+Payload/
+iTunesMetadata.plist
+iTunesArtwork*
+ipa-report.json
+.DS_Store
