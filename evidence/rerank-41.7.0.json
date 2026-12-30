@@ -1,0 +1,82 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82"
+  },
+  "search": {
+    "_AWEFeedAdClientAICacheSearchFeedScene": {
+      "provider": "AwemeCore",
+      "offset": "0x35751BB0"
+    },
+    "_AWESearchAdPitayaHARServiceDataCollectionEnable": {
+      "provider": "AwemeCore",
+      "offset": "0x10FA038C"
+    },
+    "_AWESearchFeedAdPitayaReRankEnable": {
+      "provider": "AwemeCore",
+      "offset": "0x10FA07E8"
+    },
+    "_AWESearchFeedAdPitayaReRankRecordAwemeCount": {
+      "provider": "AwemeCore",
+      "offset": "0x10FA0974"
+    },
+    "_AWESearchFeedClientAIReplaceHide": {
+      "provider": "AwemeCore",
+      "offset": "0x10FA0914"
+    },
+    "_AWESearchPitayaReRankIndexBeyondReport": {
+      "provider": "AwemeCore",
+      "offset": "0x10FA0A54"
+    },
+    "_kAWESearchNetworkMonitorStageCompleteHandleReplaceDataInMainthread": {
+      "provider": "AwemeCore",
+      "offset": "0x358807E8"
+    },
+    "_kAWESearchNetworkMonitorStageCompleteHandleReplaceDataInSubthread": {
+      "provider": "AwemeCore",
+      "offset": "0x358807D8"
+    },
+    "_kAWESearchNetworkMonitorStageReceiveReplaceDataInSubthread": {
+      "provider": "AwemeCore",
+      "offset": "0x358807D0"
+    },
+    "_kAWESearchNetworkMonitorStageReplaceSwitchSubthreadComplete": {
+      "provider": "AwemeCore",
+      "offset": "0x358807E0"
+    }
+  },
+  "classes": {
+    "_OBJC_CLASS_$_GeneralSearchWaterfallPitayaController": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A5C90",
+      "searchClassRefs": [
+        "0x01A244F8"
+      ],
+      "parentSlot": "0x3B9A5C98",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    },
+    "_OBJC_CLASS_$_IESVideoPreloader": {
+      "provider": "AwemeCore",
+      "offset": "0x3BAF81B0",
+      "searchClassRefs": [
+        "0x01A24A58"
+      ],
+      "parentSlot": "0x3BAF81B8",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    }
+  },
+  "dictionary": {
+    "path": "AWETrackerAssets-zstd.bundle/vdouyin_20260721.dict",
+    "sha256": "db40242597c3463d50c43842ba0a2d9eb9e5839b6f55350e40b42d4b27656518",
+    "firstByteOffsets": {
+      "holmes_pitaya_rerank_ad_info": 143407,
+      "server_pitaya_info": 10583
+    }
+  }
+}
