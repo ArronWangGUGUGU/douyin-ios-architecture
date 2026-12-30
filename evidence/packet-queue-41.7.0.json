@@ -1,0 +1,66 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82",
+    "TTFFmpeg": "a0cd9316eb4913847eab66d6c450a6d241da4be39eef91d5c167d0d186b4127d"
+  },
+  "core": {
+    "_av_packet_alloc": {
+      "provider": "TTFFmpeg",
+      "offset": "0x00034820"
+    },
+    "_av_packet_free": {
+      "provider": "TTFFmpeg",
+      "offset": "0x00034878"
+    },
+    "_av_packet_move_ref": {
+      "provider": "TTFFmpeg",
+      "offset": "0x000352EC"
+    },
+    "_av_packet_ref": {
+      "provider": "TTFFmpeg",
+      "offset": "0x000351FC"
+    },
+    "_av_packet_rescale_ts": {
+      "provider": "TTFFmpeg",
+      "offset": "0x000353C8"
+    },
+    "_av_packet_unref": {
+      "provider": "TTFFmpeg",
+      "offset": "0x000348B0"
+    },
+    "_av_read_frame": {
+      "provider": "TTFFmpeg",
+      "offset": "0x00188670"
+    },
+    "_avcodec_flush_buffers": {
+      "provider": "TTFFmpeg",
+      "offset": "0x00033CBC"
+    },
+    "_avcodec_receive_frame": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0003A124"
+    },
+    "_avcodec_send_packet": {
+      "provider": "TTFFmpeg",
+      "offset": "0x000397F0"
+    },
+    "_avformat_flush": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0018A444"
+    },
+    "_avformat_seek_file": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0018A28C"
+    }
+  },
+  "dictionary": {
+    "path": "AWETrackerAssets-zstd.bundle/vdouyin_20260721.dict",
+    "sha256": "db40242597c3463d50c43842ba0a2d9eb9e5839b6f55350e40b42d4b27656518",
+    "firstByteOffsets": {
+      "duration_first_video_package": 90690,
+      "audio_decode_stall_series": 159365
+    }
+  }
+}
