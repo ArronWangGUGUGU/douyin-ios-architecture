@@ -1,0 +1,160 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82"
+  },
+  "searchImports": {
+    "_LynxErrorCodeException": {
+      "provider": "AwemeCore",
+      "offset": "0x2B725B48"
+    },
+    "_LynxErrorCodeJavaScript": {
+      "provider": "AwemeCore",
+      "offset": "0x2B725B38"
+    },
+    "_LynxErrorCodeLoadTemplate": {
+      "provider": "AwemeCore",
+      "offset": "0x2B725B30"
+    },
+    "_LynxErrorCodeReloadTemplate": {
+      "provider": "AwemeCore",
+      "offset": "0x2B725B40"
+    },
+    "_OBJC_CLASS_$_LynxView": {
+      "provider": "AwemeCore",
+      "offset": "0x3BE2C0E8"
+    },
+    "_OBJC_CLASS_$_LynxTemplateData": {
+      "provider": "AwemeCore",
+      "offset": "0x3BE2A1F8"
+    },
+    "_OBJC_CLASS_$_LynxResourceRequest": {
+      "provider": "AwemeCore",
+      "offset": "0x3BE29938"
+    },
+    "_OBJC_CLASS_$_BDXForestLynxResourceProvider": {
+      "provider": "AwemeCore",
+      "offset": "0x3B72AFD8"
+    },
+    "_OBJC_CLASS_$_AWEEcommerceSearchGeckoResourcesHelper": {
+      "provider": "AwemeCore",
+      "offset": "0x3B7DB568"
+    },
+    "_OBJC_CLASS_$_AWEEcomSearchSugLynxCellDataProvider": {
+      "provider": "AwemeCore",
+      "offset": "0x3B7DC440"
+    },
+    "_OBJC_CLASS_$_AWESearchGurdTool": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A2A68"
+    },
+    "_OBJC_CLASS_$_AWEBasicGeckoResourcesHelper": {
+      "provider": "AwemeCore",
+      "offset": "0x3B7DB3D8"
+    },
+    "_OBJC_CLASS_$_AWELynxBridge": {
+      "provider": "AwemeCore",
+      "offset": "0x3B7396A0"
+    }
+  },
+  "compare": {
+    "fe_lynx_main_v2_normal": {
+      "archives": [
+        {
+          "bundle": "StaticBuiltIn.bundle",
+          "zipBytes": 2559463,
+          "zipSHA256": "fce1484da83d70a5474316e2672a18a0237a21ac7033698dfacff41de0d5ee3e",
+          "fileCount": 19
+        },
+        {
+          "bundle": "AWESearch-Main.bundle",
+          "zipBytes": 32587,
+          "zipSHA256": "fdf9ebb474337ec8fd42263c16240c2b16437bd9a6586ce5bdc9d326886b1425",
+          "fileCount": 6
+        }
+      ],
+      "sharedPaths": 0,
+      "sameContents": 0
+    },
+    "fe_lynx_main_search_transfer_v2": {
+      "archives": [
+        {
+          "bundle": "StaticBuiltIn.bundle",
+          "zipBytes": 4537437,
+          "zipSHA256": "6be28e52271cc38ae989ae2507d9953252fa5aaa9df0697b940072deacaec219",
+          "fileCount": 9
+        },
+        {
+          "bundle": "AWESearch-Main.bundle",
+          "zipBytes": 472071,
+          "zipSHA256": "aecc1f3fcd673042e18ab011c92ce5dde56e9f9ffb3a35426acdb5b22eab7df4",
+          "fileCount": 7
+        }
+      ],
+      "sharedPaths": 2,
+      "sameContents": 0
+    },
+    "morphling_high": {
+      "archives": [
+        {
+          "bundle": "StaticBuiltIn.bundle",
+          "zipBytes": 50811313,
+          "zipSHA256": "61b58af895de31acc709e139a042d0447b898f5de13a39524a6054a9f97e8772",
+          "fileCount": 235
+        },
+        {
+          "bundle": "AWESearch-Main.bundle",
+          "zipBytes": 35099,
+          "zipSHA256": "8f1b1716fa5e86603e5dc9becd0022e4bd6155b7b9ad13b5e0c5ec0afc628351",
+          "fileCount": 9
+        }
+      ],
+      "sharedPaths": 1,
+      "sameContents": 0
+    },
+    "ec_search_slice_sug": {
+      "archives": [
+        {
+          "bundle": "AWEEcomSearchImpl.bundle",
+          "zipBytes": 4231,
+          "zipSHA256": "17862dd6b68e70d9ef60a3848aab379685dbd05dabfdabc38670bdcb42821899",
+          "fileCount": 2
+        },
+        {
+          "bundle": "AWEEcomSearchImpl.bundle",
+          "zipBytes": 4231,
+          "zipSHA256": "17862dd6b68e70d9ef60a3848aab379685dbd05dabfdabc38670bdcb42821899",
+          "fileCount": 2
+        },
+        {
+          "bundle": "AWEEcomSearchImpl.bundle",
+          "zipBytes": 4231,
+          "zipSHA256": "17862dd6b68e70d9ef60a3848aab379685dbd05dabfdabc38670bdcb42821899",
+          "fileCount": 2
+        },
+        {
+          "bundle": "AWEEcomSearchImpl.bundle",
+          "zipBytes": 4231,
+          "zipSHA256": "17862dd6b68e70d9ef60a3848aab379685dbd05dabfdabc38670bdcb42821899",
+          "fileCount": 2
+        },
+        {
+          "bundle": "AWEEcomSearchImpl.bundle",
+          "zipBytes": 4231,
+          "zipSHA256": "17862dd6b68e70d9ef60a3848aab379685dbd05dabfdabc38670bdcb42821899",
+          "fileCount": 2
+        },
+        {
+          "bundle": "AWEEcomSearchImpl.bundle",
+          "zipBytes": 4231,
+          "zipSHA256": "17862dd6b68e70d9ef60a3848aab379685dbd05dabfdabc38670bdcb42821899",
+          "fileCount": 2
+        }
+      ],
+      "sharedPaths": 2,
+      "sameContents": 2
+    }
+  }
+}

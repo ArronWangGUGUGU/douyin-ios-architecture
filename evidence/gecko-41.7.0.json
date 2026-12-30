@@ -1,0 +1,147 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "manifests": 14,
+  "entries": 118,
+  "uniqueChannels": 109,
+  "headers": {
+    "zstd": 105,
+    "zip": 11,
+    "missing": 2
+  },
+  "bundles": {
+    "AWECountryFlagKit.bundle": {
+      "declared": 1,
+      "present": 1
+    },
+    "AWEEcomSearchImpl.bundle": {
+      "declared": 6,
+      "present": 6
+    },
+    "AWESearch-Main.bundle": {
+      "declared": 4,
+      "present": 3
+    },
+    "AWEStudio.bundle": {
+      "declared": 1,
+      "present": 1
+    },
+    "Dynamic_Resource.bundle": {
+      "declared": 1,
+      "present": 0
+    },
+    "ECTag.bundle": {
+      "declared": 1,
+      "present": 1
+    },
+    "IESECommerceBuyNow.bundle": {
+      "declared": 1,
+      "present": 1
+    },
+    "IESECommerceCart.bundle": {
+      "declared": 1,
+      "present": 1
+    },
+    "IESECommerceInstantShop.bundle": {
+      "declared": 3,
+      "present": 3
+    },
+    "IESECommerceOrderList.bundle": {
+      "declared": 1,
+      "present": 1
+    },
+    "IESECommerceProductDetail.bundle": {
+      "declared": 3,
+      "present": 3
+    },
+    "IESECommerceSKU.bundle": {
+      "declared": 1,
+      "present": 1
+    },
+    "StaticBuiltIn.bundle": {
+      "declared": 93,
+      "present": 93
+    },
+    "TimorGurdBundle.bundle": {
+      "declared": 1,
+      "present": 1
+    }
+  },
+  "repeated": {
+    "ec_search_slice_sug": {
+      "entries": 6,
+      "bundles": [
+        "AWEEcomSearchImpl.bundle"
+      ],
+      "formats": [
+        "zstd"
+      ],
+      "distinctScopes": 6,
+      "distinctPackageIDs": 1
+    },
+    "fe_lynx_main_search_transfer_v2": {
+      "entries": 2,
+      "bundles": [
+        "AWESearch-Main.bundle",
+        "StaticBuiltIn.bundle"
+      ],
+      "formats": [
+        "zip",
+        "zstd"
+      ],
+      "distinctScopes": 1,
+      "distinctPackageIDs": 2
+    },
+    "morphling_high": {
+      "entries": 2,
+      "bundles": [
+        "AWESearch-Main.bundle",
+        "StaticBuiltIn.bundle"
+      ],
+      "formats": [
+        "zip",
+        "zstd"
+      ],
+      "distinctScopes": 1,
+      "distinctPackageIDs": 2
+    },
+    "fe_lynx_main_v2_normal": {
+      "entries": 2,
+      "bundles": [
+        "AWESearch-Main.bundle",
+        "StaticBuiltIn.bundle"
+      ],
+      "formats": [
+        "zip",
+        "zstd"
+      ],
+      "distinctScopes": 1,
+      "distinctPackageIDs": 2
+    },
+    "revenue_rank_list_douyin": {
+      "entries": 2,
+      "bundles": [
+        "Dynamic_Resource.bundle",
+        "StaticBuiltIn.bundle"
+      ],
+      "formats": [
+        "missing",
+        "zstd"
+      ],
+      "distinctScopes": 1,
+      "distinctPackageIDs": 2
+    }
+  },
+  "unmatched": [
+    {
+      "bundle": "AWESearch-Main.bundle",
+      "channel": "fe_lynx_main_user_card_vertical",
+      "elsewhere": false
+    },
+    {
+      "bundle": "Dynamic_Resource.bundle",
+      "channel": "revenue_rank_list_douyin",
+      "elsewhere": false
+    }
+  ]
+}
