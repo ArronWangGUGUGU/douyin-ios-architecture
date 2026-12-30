@@ -1,0 +1,68 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82",
+    "TTFFmpeg": "a0cd9316eb4913847eab66d6c450a6d241da4be39eef91d5c167d0d186b4127d"
+  },
+  "core": {
+    "_AudioQueueEnqueueBuffer": {
+      "provider": "AudioToolbox"
+    },
+    "_AudioQueueFlush": {
+      "provider": "AudioToolbox"
+    },
+    "_AudioQueueNewOutput": {
+      "provider": "AudioToolbox"
+    },
+    "_AudioQueuePause": {
+      "provider": "AudioToolbox"
+    },
+    "_AudioQueueReset": {
+      "provider": "AudioToolbox"
+    },
+    "_AudioQueueStart": {
+      "provider": "AudioToolbox"
+    },
+    "_AudioQueueStop": {
+      "provider": "AudioToolbox"
+    },
+    "_AudioUnitRender": {
+      "provider": "AudioToolbox"
+    },
+    "_CMClockGetTime": {
+      "provider": "CoreMedia"
+    },
+    "_swr_convert": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0022BDF0"
+    },
+    "_swr_get_delay": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0022CB2C"
+    },
+    "_OBJC_CLASS_$_AVAudioEngine": {
+      "provider": "AVFAudio"
+    },
+    "_OBJC_CLASS_$_AVAudioPlayerNode": {
+      "provider": "AVFAudio"
+    },
+    "_OBJC_CLASS_$_AVAudioTime": {
+      "provider": "AVFAudio"
+    }
+  },
+  "config": {
+    "path": "AWEPerformanceReversal.json",
+    "sha256": "f1fe530e925a5fc27a054cec52da2436d7a2f060aba0ee3acc7ba68366ebff66",
+    "values": {
+      "ttplayer_audio_latency_queue_by_time": 0
+    }
+  },
+  "dictionary": {
+    "path": "AWETrackerAssets-zstd.bundle/vdouyin_20260721.dict",
+    "sha256": "db40242597c3463d50c43842ba0a2d9eb9e5839b6f55350e40b42d4b27656518",
+    "firstByteOffsets": {
+      "audio_decode_stall_series": 159365
+    }
+  }
+}
