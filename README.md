@@ -29,6 +29,7 @@
 | [16 · 业务组件化与核心库边界](docs/components-41.7.0.md) | 三个模块都依赖 AwemeCore，导入名有多少重合？ | [包内证据](evidence/components-41.7.0.json)与[30 个二进制的扫描脚本](examples/Architecture/Components.py) |
 | [17 · 路由与依赖注入](docs/routing-41.7.0.md) | 登录结束后，怎样避免旧请求覆盖新跳转？ | [包内证据](evidence/routing-41.7.0.json)与[Swift 路由实验](examples/Architecture/Routing.swift) |
 | [18 · 数据库与本地持久化](docs/persistence-41.7.0.md) | 没有重复写入，翻页时为什么又看见旧记录？ | [包内证据](evidence/persistence-41.7.0.json)与[双连接 SQLite 实验](examples/Architecture/Persistence.py) |
+| [19 · AB 实验注册与曝光](docs/experiments-41.7.0.md) | 从搜索引用能反查到哪些注册入口？ | [包内证据](evidence/experiments-41.7.0.json)与[符号复核和决策回放](examples/Architecture/Experiments.py) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 

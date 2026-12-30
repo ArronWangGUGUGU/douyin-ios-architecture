@@ -1,0 +1,196 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82",
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892"
+  },
+  "counts": {
+    "registrations": 411,
+    "withBody": 411,
+    "withOf": 287,
+    "suffixTop": [
+      [
+        "AWESearchABTestService",
+        20
+      ],
+      [
+        "AWEIMABTestService",
+        17
+      ],
+      [
+        "AWELGECommerceABTestService",
+        15
+      ],
+      [
+        "AWEFeedABTestService",
+        15
+      ],
+      [
+        "AWEStudioABTestService",
+        14
+      ],
+      [
+        "BDLightDIABTestService",
+        11
+      ],
+      [
+        "AWEStoryABTestService",
+        10
+      ],
+      [
+        "AWEKnowledgeABTestService",
+        9
+      ],
+      [
+        "AWEExperienceABTestService",
+        8
+      ],
+      [
+        "AWEJingXuanABTestService",
+        8
+      ]
+    ],
+    "searchClasses": 21,
+    "matched": 21
+  },
+  "search": {
+    "AWESearchABTestService": {
+      "class": "0x3B9A8E90",
+      "registration": "0x211F73C4",
+      "body": "0x211F6188"
+    },
+    "AWESearchABTestServiceAISearch": {
+      "class": "0x3B9A8F30",
+      "registration": "0x211F6168",
+      "body": "0x211F73A4"
+    },
+    "AWESearchABTestServiceAIAweme": {
+      "class": "0x3B9A8EE0",
+      "registration": "0x211F7398",
+      "body": "0x211F6154"
+    },
+    "AWESearchABTestServiceVerticalAndHotspot": {
+      "class": "0x3B9A92A0",
+      "registration": "0x211F8CDC",
+      "body": "0x211F61DC"
+    },
+    "AWESearchOfAWEDCFeedABTestService": {
+      "class": "0x3B9A93E0",
+      "registration": "0x211F7418",
+      "body": "0x211F61FC"
+    },
+    "AWESearchOfAWEShareABTestService": {
+      "class": "0x3B9A9570",
+      "registration": "0x211F6224",
+      "body": "0x211F6230"
+    },
+    "AWESearchABTestServiceInfrastructure": {
+      "class": "0x3B9A9160",
+      "registration": "0x211F8C5C",
+      "body": "0x211F8C68"
+    },
+    "AWESearchABTestServicePerformance": {
+      "class": "0x3B9A9200",
+      "registration": "0x211F8C9C",
+      "body": "0x211F8CA8"
+    },
+    "AWESearchABTestServiceGrowth": {
+      "class": "0x3B9A90C0",
+      "registration": "0x211F8C30",
+      "body": "0x211F61C8"
+    },
+    "AWESearchABTestServiceDisplayFrame": {
+      "class": "0x3B9A9020",
+      "registration": "0x211F61B0",
+      "body": "0x211F73DC"
+    },
+    "AWESearchOfAWEKnowledgeABTestService": {
+      "class": "0x3B9A9520",
+      "registration": "0x211F7470",
+      "body": "0x211F6210"
+    },
+    "AWESearchABTestServiceClientIntelligence": {
+      "class": "0x3B9A8FD0",
+      "registration": "0x211F73D0",
+      "body": "0x211F619C"
+    },
+    "AWESearchABTestServiceVisualSearch": {
+      "class": "0x3B9A92F0",
+      "registration": "0x211F8CE8",
+      "body": "0x211F73F0"
+    },
+    "AWESearchABTestServiceImageAndText": {
+      "class": "0x3B9A9110",
+      "registration": "0x211F8C3C",
+      "body": "0x211F8C48"
+    },
+    "AWESearchABTestServiceBasicStrategy": {
+      "class": "0x3B9A8F80",
+      "registration": "0x211F73B8",
+      "body": "0x211F6174"
+    },
+    "AWESearchABTestServiceEntireWeb": {
+      "class": "0x3B9A9070",
+      "registration": "0x211F61BC",
+      "body": "0x211F8C1C"
+    },
+    "AWESearchABTestServiceLifeService": {
+      "class": "0x3B9A91B0",
+      "registration": "0x211F8C7C",
+      "body": "0x211F8C88"
+    },
+    "AWESearchABTestServiceStability": {
+      "class": "0x3B9A9250",
+      "registration": "0x211F8CBC",
+      "body": "0x211F8CC8"
+    },
+    "AWESearchOfAWEEcomSearchABTestService": {
+      "class": "0x3B9A9480",
+      "registration": "0x211F7444",
+      "body": "0x211F7450"
+    },
+    "AWESearchOfAWECommerceABTestService": {
+      "class": "0x3B9A9390",
+      "registration": "0x211F61F0",
+      "body": "0x211F7404"
+    },
+    "AWESearchOfAWEExternalRouterABTestService": {
+      "class": "0x3B9A94D0",
+      "registration": "0x211F7464",
+      "body": "0x211F8CF4"
+    }
+  },
+  "settings": {
+    "path": "BaseConfigResources.bundle/Settings_v2.plist",
+    "sha256": "a103b753d9c745891f1c4b0343af652e139b6adfce313db0014a9f59da42ac66",
+    "intersection": 0,
+    "groups": {
+      "unstable": {
+        "entries": 333,
+        "unique": 333,
+        "defaults": {
+          "bool": 187,
+          "str": 36,
+          "list": 12,
+          "missing": 17,
+          "dict": 53,
+          "int": 28
+        }
+      },
+      "stable": {
+        "entries": 3427,
+        "unique": 3427,
+        "defaults": {
+          "dict": 668,
+          "bool": 1987,
+          "missing": 87,
+          "str": 247,
+          "int": 312,
+          "list": 105,
+          "float": 21
+        }
+      }
+    }
+  }
+}
