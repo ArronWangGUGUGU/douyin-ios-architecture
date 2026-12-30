@@ -57,7 +57,7 @@
 
 ## 从首页继续研究整个客户端
 
-第 10 至 15 章沿用户操作追踪跨模块依赖。第 16 至 21 章继续追查组件、路由、存储、实验、监控和体积成本。第 22 至 27 章通过本地实验研究调度、内存、图片、弱网、崩溃定位和增量编译。第 28 至 33 章回到推荐流与播放，延伸到广告、主页和商品卡片。下表最后一列列出仍需运行时记录或真机验证的问题。
+第 10 至 15 章沿用户操作追踪跨模块依赖。第 16 至 21 章继续追查组件、路由、存储、实验、监控和体积成本。第 22 至 27 章通过本地实验研究调度、内存、图片、弱网、崩溃定位和增量编译。第 28 至 33 章回到推荐流与播放，延伸到广告、主页和商品卡片。第 34 至 42 章沿特征、推理、重排、画质、资源和跨端边界继续细分。下表最后一列列出仍需运行时记录或真机验证的问题。
 
 | 场景 | 专题 | 接下来要验证的问题 |
 | --- | --- | --- |
@@ -102,6 +102,28 @@ python3 examples/Architecture/Adaptive.py
 python3 examples/Architecture/AdMix.py
 python3 examples/Architecture/ProfileScroll.py
 python3 examples/Architecture/Commerce.py
+```
+
+## 第 34 至 42 章的四组实验
+
+| 从哪里切入 | 连着看什么 | 可直接观察的现象 |
+| --- | --- | --- |
+| [34 特征窗口](docs/pitaya-features-41.7.0.md) | [35 本地推理](docs/inference-41.7.0.md) → [36 重排](docs/rerank-41.7.0.md) | 迟到事件改变特征，模型有分数也可能无法提交 |
+| [37 超分计算图](docs/super-resolution-41.7.0.md) | [38 Metal 纹理](docs/texture-queue-41.7.0.md) | 两条分支的内存峰值不同，GPU 完成后仍有应用引用 |
+| [39 离线包](docs/package-reuse-41.7.0.md) | [40 版本切换](docs/resource-switch-41.7.0.md) | 按内容复用相同文件，安装中断后验证两个读者 |
+| [41 Compose 资源](docs/compose-41.7.0.md) | [42 iOS 宿主](docs/kmp-bridge-41.7.0.md) | 模块同名资源冲突，页面重新挂载后处理旧通知 |
+
+下面八项可以不持有原包运行。Swift 和 Objective-C 实验在 macOS 上需要 Xcode，纹理实验还需要可用的 Metal 设备。本地推理只训练合成样本。第 39 章需要本机 IPA 和 zstd，详见该章。
+
+```sh
+python3 examples/Architecture/FeatureWindow.py
+swift examples/Architecture/LocalScore.swift
+python3 examples/Architecture/Rerank.py
+python3 examples/Architecture/SuperResolution.py
+swift examples/Architecture/TextureQueue.swift
+python3 examples/Architecture/SwitchPackage.py
+python3 examples/Architecture/ComposeInventory.py
+sh examples/Architecture/HostEvents.sh
 ```
 
 ## 用自己的样本复核

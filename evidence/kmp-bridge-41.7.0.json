@@ -1,0 +1,54 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82"
+  },
+  "search": {
+    "_AWESearchKmpFlowerAssistantTaskCreatedEnterFromUserInfoKey": {
+      "provider": "AwemeCore",
+      "offset": "0x35886378"
+    },
+    "_AWESearchKmpFlowerAssistantTaskCreatedNotification": {
+      "provider": "AwemeCore",
+      "offset": "0x35886370"
+    }
+  },
+  "startup": {
+    "_AWESwiftStartup.AWEFeedKMPModule": "0x211F5B58",
+    "_AWESwiftStartup.AWEFeedKMPModule$body": "0x211F555C",
+    "_AWESwiftStartup.AWEKmpAdapterABTestServiceCaCABTestRegister": "0x211F5C78",
+    "_AWESwiftStartup.AWEKmpAdapterABTestServiceCaCABTestRegister$body": "0x211F6D64",
+    "_AWESwiftStartup.AWEKmpAdapterOfAWEUserABTestServiceCaCABTestRegister": "0x211F5740",
+    "_AWESwiftStartup.AWEKmpAdapterOfAWEUserABTestServiceCaCABTestRegister$body": "0x211F6D78",
+    "_AWESwiftStartup.AWEKmpNavigationSystemDisplayImpl": "0x211F574C",
+    "_AWESwiftStartup.AWEKmpNavigationSystemDisplayImpl$body": "0x211F6D8C",
+    "_AWESwiftStartup.AWEKnowledgeOfAWEUGCKMPABTestServiceCaCABTestRegister": "0x211F57B4",
+    "_AWESwiftStartup.AWEKnowledgeOfAWEUGCKMPABTestServiceCaCABTestRegister$body": "0x211F6DEC",
+    "_AWESwiftStartup.AWEUGCKMPABTestServiceCaCABTestRegister": "0x211F90D0",
+    "_AWESwiftStartup.AWEUGCKMPABTestServiceCaCABTestRegister$body": "0x211F90DC",
+    "_AWESwiftStartup.AWEUGCKMPOfAWESearchABTestServiceCaCABTestRegister": "0x211F773C",
+    "_AWESwiftStartup.AWEUGCKMPOfAWESearchABTestServiceCaCABTestRegister$body": "0x211F648C"
+  },
+  "bindings": [
+    {
+      "section": "__got",
+      "address": "0x016C9350",
+      "kind": "bind",
+      "target": "AwemeCore/_AWESearchKmpFlowerAssistantTaskCreatedEnterFromUserInfoKey"
+    },
+    {
+      "section": "__got",
+      "address": "0x016C9358",
+      "kind": "bind",
+      "target": "AwemeCore/_AWESearchKmpFlowerAssistantTaskCreatedNotification"
+    },
+    {
+      "section": "__objc_classrefs",
+      "address": "0x01A226E8",
+      "kind": "bind",
+      "target": "Foundation/_OBJC_CLASS_$_NSNotificationCenter"
+    }
+  ]
+}
