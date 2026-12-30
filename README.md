@@ -45,6 +45,7 @@
 | [32 · 个人主页与嵌套滚动](docs/profile-41.7.0.md) | 头部刚好吸顶，剩下的滚动距离给谁？ | [包内证据](evidence/profile-41.7.0.json)与[810 组位移对照](examples/Architecture/ProfileScroll.py) |
 | [33 · 电商与本地生活的跨业务复用](docs/commerce-41.7.0.md) | 商品标识相同，门店和直播卡片能共享哪些数据？ | [包内证据](evidence/commerce-41.7.0.json)与[模型核对与门店切换回放](examples/Architecture/Commerce.py) |
 | [34 · Pitaya 特征采集与时间窗口](docs/pitaya-features-41.7.0.md) | 为什么同一秒的观看时长会算出 300 和 600 毫秒？ | [包内证据](evidence/pitaya-features-41.7.0.json)与[迟到事件回放](examples/Architecture/FeatureWindow.py) |
+| [35 · 端侧推理与模型输入校验](docs/inference-41.7.0.md) | 包里有 Pitaya 和 Core ML，怎样判断实际用了哪个模型？ | [包内证据](evidence/inference-41.7.0.json)与[本机训练、编译与推理](examples/Architecture/LocalScore.swift) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 

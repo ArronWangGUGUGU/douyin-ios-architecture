@@ -1,0 +1,115 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82"
+  },
+  "classes": {
+    "_OBJC_CLASS_$_AWEClientAILLMGenerateResult": {
+      "provider": "AwemeCore",
+      "offset": "0x3B768338",
+      "searchClassRefs": [
+        "0x01A27C18"
+      ],
+      "parentSlot": "0x3B768340",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    },
+    "_OBJC_CLASS_$_AWEClientAILLMRequest": {
+      "provider": "AwemeCore",
+      "offset": "0x3B7684F0",
+      "searchClassRefs": [
+        "0x01A25128"
+      ],
+      "parentSlot": "0x3B7684F8",
+      "kind": "rebase",
+      "target": "0x3B768478",
+      "parent": null
+    },
+    "_OBJC_CLASS_$_PTYMobileCVMat": {
+      "provider": "AwemeCore",
+      "offset": "0x3BEA4278",
+      "searchClassRefs": [
+        "0x01A27068"
+      ],
+      "parentSlot": "0x3BEA4280",
+      "kind": "rebase",
+      "target": "0x3BEA32D8",
+      "parent": null
+    },
+    "_OBJC_CLASS_$_PTYRequestConfig": {
+      "provider": "AwemeCore",
+      "offset": "0x3BEA3148",
+      "searchClassRefs": [
+        "0x01A29950"
+      ],
+      "parentSlot": "0x3BEA3150",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    },
+    "_OBJC_CLASS_$_PTYTaskConfig": {
+      "provider": "AwemeCore",
+      "offset": "0x3BEA3288",
+      "searchClassRefs": [
+        "0x01A26250"
+      ],
+      "parentSlot": "0x3BEA3290",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    },
+    "_OBJC_CLASS_$_PTYTaskData": {
+      "provider": "AwemeCore",
+      "offset": "0x3BEA3328",
+      "searchClassRefs": [
+        "0x01A26248"
+      ],
+      "parentSlot": "0x3BEA3330",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    },
+    "_OBJC_CLASS_$_Pitaya": {
+      "provider": "AwemeCore",
+      "offset": "0x3BEA2EA0",
+      "searchClassRefs": [
+        "0x01A26240"
+      ],
+      "parentSlot": "0x3BEA2EA8",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    }
+  },
+  "system": {
+    "_OBJC_CLASS_$_MLModel": "CoreML",
+    "_OBJC_CLASS_$_MLModelConfiguration": "CoreML",
+    "_OBJC_CLASS_$_MLModelAsset": "CoreML",
+    "_OBJC_CLASS_$_MLPredictionOptions": "CoreML",
+    "_OBJC_CLASS_$_MLMultiArray": "CoreML",
+    "_OBJC_CLASS_$_MLFeatureValue": "CoreML",
+    "_OBJC_CLASS_$_MLDictionaryFeatureProvider": "CoreML"
+  },
+  "dictionary": {
+    "path": "AWETrackerAssets-zstd.bundle/vdouyin_20260721.dict",
+    "sha256": "db40242597c3463d50c43842ba0a2d9eb9e5839b6f55350e40b42d4b27656518",
+    "firstByteOffsets": {
+      "pitaya_business": 28869,
+      "pitaya22_task": 88246
+    }
+  },
+  "fileInventory": {
+    "files": 5447,
+    "pitayaPathMatches": 0,
+    "bytenn": {
+      "PhotoSearchKit_Algorithm.bundle/dark.bytenn": 138589,
+      "PhotoSearchKit_Algorithm.bundle/orientation.bytenn": 1826929,
+      "PhotoSearchKit_Algorithm.bundle/querstion_detection_nano_v5_640_fp16.bytenn": 5054813,
+      "PhotoSearchKit_Algorithm.bundle/scene.bytenn": 138589,
+      "PhotoSearchKit_Algorithm.bundle/blur.bytenn": 432221
+    }
+  }
+}
