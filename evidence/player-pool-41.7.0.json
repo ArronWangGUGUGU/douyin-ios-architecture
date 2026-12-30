@@ -1,0 +1,65 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82",
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892"
+  },
+  "core": {
+    "_OBJC_CLASS_$_AVPlayerItem": {
+      "provider": "AVFoundation"
+    },
+    "_OBJC_CLASS_$_AVPlayerLayer": {
+      "provider": "AVFoundation"
+    },
+    "_OBJC_CLASS_$_NSMapTable": {
+      "provider": "Foundation"
+    },
+    "_OBJC_CLASS_$_AVPlayer": {
+      "provider": "AVFoundation"
+    },
+    "_OBJC_CLASS_$_AVQueuePlayer": {
+      "provider": "AVFoundation"
+    },
+    "_OBJC_CLASS_$_AVPlayerLooper": {
+      "provider": "AVFoundation"
+    }
+  },
+  "search": {
+    "_OBJC_CLASS_$_AWEDPlayerSearchSceneConfig": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A5DA8"
+    },
+    "_OBJC_CLASS_$_AWEDPlayerSearchSceneManager": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A5E20"
+    },
+    "_OBJC_CLASS_$_IESVideoPreloader": {
+      "provider": "AwemeCore",
+      "offset": "0x3BAF81B0"
+    },
+    "_OBJC_CLASS_$_AWEDPlayerFeedPlayerViewController": {
+      "provider": "AwemeCore",
+      "offset": "0x3BAED288"
+    },
+    "_OBJC_CLASS_$_AWEDPlayerVideoConfig": {
+      "provider": "AwemeCore",
+      "offset": "0x3B7A9518"
+    }
+  },
+  "config": {
+    "path": "AWEPerformanceReversal.json",
+    "sha256": "f1fe530e925a5fc27a054cec52da2436d7a2f060aba0ee3acc7ba68366ebff66",
+    "values": {
+      "optimize_re_create_player_code": 0
+    }
+  },
+  "dictionary": {
+    "path": "AWETrackerAssets-zstd.bundle/vdouyin_20260721.dict",
+    "sha256": "db40242597c3463d50c43842ba0a2d9eb9e5839b6f55350e40b42d4b27656518",
+    "firstByteOffsets": {
+      "player_created_t": 69918,
+      "simplify_player_init": 64977
+    }
+  }
+}
