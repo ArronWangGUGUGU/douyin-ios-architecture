@@ -1,0 +1,52 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82"
+  },
+  "searchImports": {
+    "_kAWEDCFeedListRefreshReasonKey": {
+      "provider": "AwemeCore",
+      "offset": "0x3575D2A0"
+    },
+    "_OBJC_CLASS_$_AWEFeedRequestConfigModel": {
+      "provider": "AwemeCore",
+      "offset": "0x3B818738"
+    },
+    "_OBJC_CLASS_$_AWEDCFeedChunkManagerRequestConfig": {
+      "provider": "AwemeCore",
+      "offset": "0x3B7A1340"
+    },
+    "_OBJC_CLASS_$_AWEDCFeedPlaceholderPreloadPayload": {
+      "provider": "AwemeCore",
+      "offset": "0x3B7A20D8"
+    }
+  },
+  "tokens": {
+    "AWETrackerAssets-zstd.bundle/vdouyin_20260721.dict": {
+      "feed_data_data_source": [
+        108567,
+        168258,
+        201414
+      ],
+      "feed_data_list_index": [
+        168288
+      ],
+      "is_first_video_in_feed": [
+        200477
+      ],
+      "startup_cache": [
+        130801,
+        186046
+      ],
+      "startup_net_speed": [
+        130820,
+        186090
+      ]
+    }
+  },
+  "reversal": {
+    "is_feed_load_cache_v3": 0
+  }
+}

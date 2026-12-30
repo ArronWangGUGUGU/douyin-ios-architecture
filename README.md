@@ -21,6 +21,7 @@
 | [08 · 从搜索看跨模块复用](docs/search-41.7.0.md) | 声明链接了 11 个包内框架，为什么导入表只指向其中一个？ | [2,897 个导入名的比对统计与典型引用](evidence/search-41.7.0.json) |
 | [09 · 冷启动到首条视频出画](docs/startup-41.7.0.md) | 提前创建播放项，首页视频就能更早动起来吗？ | [IPA 启动入口和符号](evidence/startup-41.7.0.json)、[16 次进程重启](examples/FeedPager/Results/startup.json)与[启动录屏](examples/FeedPager/Results/startup.mp4) |
 | [10 · 搜索卡片到详情的播放交接](docs/handoff-41.7.0.md) | 进度一样就能证明复用了播放器吗？ | [转场符号](evidence/handoff-41.7.0.json)与 [AVPlayer 交接实验](examples/Architecture/SearchHandoff.swift) |
+| [11 · 首刷列表缓存与首帧数据](docs/first-feed-41.7.0.md) | 只有视频字节时，为什么还要等首刷？ | [首刷线索](evidence/first-feed-41.7.0.json)与 [7 个缓存用例](examples/Architecture/FirstFeed.py) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 
@@ -30,7 +31,7 @@
 
 | 场景 | 已有线索 | 接下来要验证的问题 |
 | --- | --- | --- |
-| 冷启动 → 首屏 | [启动入口和首条视频实验](docs/startup-41.7.0.md) | 真机上怎样分离首批推荐、可解码数据到达和首帧显示的等待？ |
+| 冷启动 → 首屏 | [首刷列表缓存与首帧数据](docs/first-feed-41.7.0.md) | 如何量化真实推荐返回慢和媒体缺块各占多少？ |
 | 搜索结果 → 视频详情 → 回退 | [搜索卡片到详情的播放交接](docs/handoff-41.7.0.md) | 怎样在授权的运行时记录中区分图层、播放项和解码器的复用？ |
 | 评论、点赞、收藏与消息 | 评论面板参数、通知扩展 | 多入口怎样同步互动状态，操作失败怎样回滚？ |
 | 模板卡片与本地生活 | Lynx 视图、Gecko 内置资源 | 资源版本、渲染失败与原生降级如何协调？ |
