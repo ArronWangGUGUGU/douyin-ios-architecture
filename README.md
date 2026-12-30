@@ -31,12 +31,13 @@
 | [18 · 数据库与本地持久化](docs/persistence-41.7.0.md) | 没有重复写入，翻页时为什么又看见旧记录？ | [包内证据](evidence/persistence-41.7.0.json)与[双连接 SQLite 实验](examples/Architecture/Persistence.py) |
 | [19 · AB 实验注册与曝光](docs/experiments-41.7.0.md) | 从搜索引用能反查到哪些注册入口？ | [包内证据](evidence/experiments-41.7.0.json)与[符号复核和决策回放](examples/Architecture/Experiments.py) |
 | [20 · APM 性能监控与启动指标](docs/apm-41.7.0.md) | 为什么页面出现后少等了，全程却更慢？ | [包内证据](evidence/apm-41.7.0.json)与[四轮启动重算](examples/Architecture/StartupMetrics.py) |
+| [21 · 包体积治理与重复文件](docs/size-41.7.0.md) | 跨扩展合并所有相同文件，最多能省多少？ | [包内证据](evidence/size-41.7.0.json)与[按三种范围去重的扫描脚本](examples/Architecture/PackageSize.py) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 
 ## 从首页继续研究整个客户端
 
-第 10 至 15 章沿用户操作追踪跨模块依赖，配有可复跑的实验或清单扫描。下表最后一列列出仍需运行时记录或真机验证的问题。
+第 10 至 15 章沿用户操作追踪跨模块依赖。第 16 至 21 章继续追查组件、路由、存储、实验、监控和体积成本。下表最后一列列出仍需运行时记录或真机验证的问题。
 
 | 场景 | 专题 | 接下来要验证的问题 |
 | --- | --- | --- |
@@ -51,6 +52,15 @@
 ## 不下载 IPA 也能做的练习
 
 打开[实测摘要](evidence/aweme-41.7.0.json)，找到 `imagesExcludingSwiftDylibs` 下的 `Aweme`，顺着 `directNonSystemExcludingSwift` 中的路径逐层查找。再从 `AWESearchFramework` 反向对照。思考哪些箭头能说明依赖方向，哪些还需要启动时的加载记录才能解释。
+
+也可以直接运行下面四个离线实验。路由实验需要 Swift，另外三个只用 Python 3 标准库。最后一项重算仓库内的模拟器记录。
+
+```sh
+swift examples/Architecture/Routing.swift
+python3 examples/Architecture/Persistence.py
+python3 examples/Architecture/Experiments.py
+python3 examples/Architecture/StartupMetrics.py
+```
 
 ## 用自己的样本复核
 

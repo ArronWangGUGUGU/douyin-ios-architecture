@@ -1,0 +1,100 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "archiveBytes": 1211582778,
+  "nonemptyFiles": 5430,
+  "appBytes": 1392129684,
+  "appCompressedBytes": 1209804809,
+  "limits": {
+    "all": {
+      "groups": 278,
+      "extraCopies": 390,
+      "bytes": 2140151,
+      "compressedBytes": 1445612
+    },
+    "container": {
+      "groups": 271,
+      "extraCopies": 370,
+      "bytes": 2003663,
+      "compressedBytes": 1401169
+    },
+    "directory": {
+      "groups": 122,
+      "extraCopies": 173,
+      "bytes": 865220,
+      "compressedBytes": 694665
+    }
+  },
+  "largestByExtraBytes": [
+    {
+      "extension": ".png",
+      "copies": 4,
+      "eachBytes": 35470,
+      "directories": 2,
+      "containers": 1
+    },
+    {
+      "extension": ".gif",
+      "copies": 2,
+      "eachBytes": 92317,
+      "directories": 2,
+      "containers": 1
+    },
+    {
+      "extension": ".png",
+      "copies": 4,
+      "eachBytes": 30686,
+      "directories": 1,
+      "containers": 1
+    },
+    {
+      "extension": ".mp3",
+      "copies": 2,
+      "eachBytes": 55557,
+      "directories": 2,
+      "containers": 1
+    },
+    {
+      "extension": ".png",
+      "copies": 4,
+      "eachBytes": 15941,
+      "directories": 2,
+      "containers": 1
+    },
+    {
+      "extension": ".metallib",
+      "copies": 2,
+      "eachBytes": 45825,
+      "directories": 2,
+      "containers": 2
+    },
+    {
+      "extension": ".heic",
+      "copies": 2,
+      "eachBytes": 43086,
+      "directories": 1,
+      "containers": 1
+    },
+    {
+      "extension": ".png",
+      "copies": 7,
+      "eachBytes": 7145,
+      "directories": 1,
+      "containers": 1
+    },
+    {
+      "extension": ".webp",
+      "copies": 2,
+      "eachBytes": 41664,
+      "directories": 2,
+      "containers": 1
+    },
+    {
+      "extension": ".png",
+      "copies": 2,
+      "eachBytes": 39892,
+      "directories": 2,
+      "containers": 1
+    }
+  ]
+}
