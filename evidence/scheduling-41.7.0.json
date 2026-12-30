@@ -1,0 +1,104 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82"
+  },
+  "search": {
+    "_awesearch_start_thread_block_monitor_in_mainThread": {
+      "provider": "AwemeCore",
+      "offset": "0x164A670C"
+    },
+    "_awesearch_stop_thread_block_monitor_with_context": {
+      "provider": "AwemeCore",
+      "offset": "0x164A6780"
+    },
+    "_dispatch_group_async": {
+      "provider": "libSystem"
+    },
+    "_dispatch_group_create": {
+      "provider": "libSystem"
+    },
+    "_dispatch_group_enter": {
+      "provider": "libSystem"
+    },
+    "_dispatch_group_leave": {
+      "provider": "libSystem"
+    },
+    "_dispatch_group_notify": {
+      "provider": "libSystem"
+    },
+    "_dispatch_group_wait": {
+      "provider": "libSystem"
+    },
+    "_kAWEPageInPreloadTaskTouchSearchButton": {
+      "provider": "AwemeCore",
+      "offset": "0x35859158"
+    },
+    "_kAWESearchNetworkMonitorStageAckHitCompleteHandledDataInSubthread": {
+      "provider": "AwemeCore",
+      "offset": "0x35880798"
+    },
+    "_kAWESearchNetworkMonitorStageAckHitReadyHandleShowContent": {
+      "provider": "AwemeCore",
+      "offset": "0x358807A8"
+    },
+    "_kAWESearchNetworkMonitorStageAckHitReceivedDataInNetworkThread": {
+      "provider": "AwemeCore",
+      "offset": "0x35880780"
+    },
+    "_kAWESearchNetworkMonitorStageAckHitReceivedDataInSubthread": {
+      "provider": "AwemeCore",
+      "offset": "0x35880790"
+    },
+    "_kAWESearchNetworkMonitorStageAckHitSwitchSubthreadComplete": {
+      "provider": "AwemeCore",
+      "offset": "0x358807A0"
+    },
+    "_kAWESearchNetworkMonitorStageCompleteHandleReplaceDataInMainthread": {
+      "provider": "AwemeCore",
+      "offset": "0x358807E8"
+    },
+    "_kAWESearchNetworkMonitorStageCompleteHandleReplaceDataInSubthread": {
+      "provider": "AwemeCore",
+      "offset": "0x358807D8"
+    },
+    "_kAWESearchNetworkMonitorStageReceiveReplaceDataInSubthread": {
+      "provider": "AwemeCore",
+      "offset": "0x358807D0"
+    },
+    "_kAWESearchNetworkMonitorStageReloadCachalotEndCreateLayoutTaskTS": {
+      "provider": "AwemeCore",
+      "offset": "0x35880918"
+    },
+    "_kAWESearchNetworkMonitorStageReloadCachalotStartCreateLayoutTaskTS": {
+      "provider": "AwemeCore",
+      "offset": "0x35880910"
+    },
+    "_kAWESearchNetworkMonitorStageReplaceSwitchSubthreadComplete": {
+      "provider": "AwemeCore",
+      "offset": "0x358807E0"
+    },
+    "_OBJC_CLASS_$_CachalotLinkedTaskScheduler": {
+      "provider": "AwemeCore",
+      "offset": "0x3BB24A58"
+    },
+    "_OBJC_CLASS_$_AWESearchImagePrefetchTaskScheduler": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A7A18"
+    },
+    "_OBJC_CLASS_$_AWESearchLaunchTaskManager": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A3288"
+    },
+    "_OBJC_CLASS_$_CachalotMainLoopIdleTaskManager": {
+      "provider": "AwemeCore",
+      "offset": "0x3BB24C38"
+    },
+    "_OBJC_CLASS_$_AWESearchThreadBlockMonitor": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A4DB8"
+    }
+  }
+}

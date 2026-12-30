@@ -32,6 +32,7 @@
 | [19 · AB 实验注册与曝光](docs/experiments-41.7.0.md) | 从搜索引用能反查到哪些注册入口？ | [包内证据](evidence/experiments-41.7.0.json)与[符号复核和决策回放](examples/Architecture/Experiments.py) |
 | [20 · APM 性能监控与启动指标](docs/apm-41.7.0.md) | 为什么页面出现后少等了，全程却更慢？ | [包内证据](evidence/apm-41.7.0.json)与[四轮启动重算](examples/Architecture/StartupMetrics.py) |
 | [21 · 包体积治理与重复文件](docs/size-41.7.0.md) | 跨扩展合并所有相同文件，最多能省多少？ | [包内证据](evidence/size-41.7.0.json)与[按三种范围去重的扫描脚本](examples/Architecture/PackageSize.py) |
+| [22 · 多线程调度与任务编排](docs/scheduling-41.7.0.md) | 封面还在下载，标题能先显示吗？ | [包内证据](evidence/scheduling-41.7.0.json)与[Swift 队列实验](examples/Architecture/Scheduling.swift) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 
