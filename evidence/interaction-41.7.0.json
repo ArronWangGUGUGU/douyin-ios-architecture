@@ -1,0 +1,105 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82",
+    "AwemeNotificationService": "6561bae90d75c0f70a24d15093495daf8c21414df9c927a2baa5abc4355bf463",
+    "AwemeVideoNotification": "712ba9e28810313e044b34ecc1fa6eee126958da84df2ef86773d876b5b282a8",
+    "AWEExtensionsFramework": "4235c7fada0d2488d876d489f8c9d13629b5c0133e3e653773e994ad806ab76d"
+  },
+  "search": {
+    "_AWEAwemeDiggNotification": {
+      "provider": "AwemeCore",
+      "offset": "0x35737140"
+    },
+    "_AWEAwemeDiggNotificationAwemeKey": {
+      "provider": "AwemeCore",
+      "offset": "0x35737168"
+    },
+    "_AWEAwemeDiggNotificationDiggIsRepostKey": {
+      "provider": "AwemeCore",
+      "offset": "0x35737178"
+    },
+    "_AWEAwemeDiggNotificationDiggStatusKey": {
+      "provider": "AwemeCore",
+      "offset": "0x35737170"
+    },
+    "_AWEAwemeDiggRequestFailedNotification": {
+      "provider": "AwemeCore",
+      "offset": "0x35737148"
+    },
+    "_AWEAwemeDiggResponseNotification": {
+      "provider": "AwemeCore",
+      "offset": "0x35737150"
+    },
+    "_AWECommentAddNotification": {
+      "provider": "AwemeCore",
+      "offset": "0x357374A0"
+    },
+    "_AWECommentDeleteNotification": {
+      "provider": "AwemeCore",
+      "offset": "0x357374A8"
+    },
+    "_AWECommentLikeActionNotification": {
+      "provider": "AwemeCore",
+      "offset": "0x357374B8"
+    },
+    "_AWECommentNotificationAwemeIDKey": {
+      "provider": "AwemeCore",
+      "offset": "0x357374D0"
+    },
+    "_AWECommentNotificationCommentIDKey": {
+      "provider": "AwemeCore",
+      "offset": "0x357374F8"
+    },
+    "_AWECommentNotificationCommentModelKey": {
+      "provider": "AwemeCore",
+      "offset": "0x35737500"
+    },
+    "_AWECommentNotificationGeneralItemIDKey": {
+      "provider": "AwemeCore",
+      "offset": "0x357374F0"
+    },
+    "_AWECommentNotificationTotalCountKey": {
+      "provider": "AwemeCore",
+      "offset": "0x35737518"
+    },
+    "_AWECommentTotalCountNotification": {
+      "provider": "AwemeCore",
+      "offset": "0x357374B0"
+    }
+  },
+  "extensions": {
+    "AwemeNotificationService": {
+      "_startAccountForExtension": {
+        "provider": "AWEExtensionsFramework",
+        "offset": "0x00015B44"
+      },
+      "_OBJC_CLASS_$_AWEExtensionPushPreviewStorage": {
+        "provider": "AWEExtensionsFramework",
+        "offset": "0x002B1EF8"
+      },
+      "_OBJC_CLASS_$_AWEExtensionIMPushDataStorage": {
+        "provider": "AWEExtensionsFramework",
+        "offset": "0x002B2088"
+      },
+      "_OBJC_METACLASS_$_UNNotificationServiceExtension": {
+        "provider": "UserNotifications"
+      },
+      "_OBJC_CLASS_$_UNNotificationServiceExtension": {
+        "provider": "UserNotifications"
+      }
+    },
+    "AwemeVideoNotification": {
+      "_startAccountForExtension": {
+        "provider": "AWEExtensionsFramework",
+        "offset": "0x00015B44"
+      },
+      "_OBJC_CLASS_$_AWEExtensionPushPreviewStorage": {
+        "provider": "AWEExtensionsFramework",
+        "offset": "0x002B1EF8"
+      }
+    }
+  }
+}

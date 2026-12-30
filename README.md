@@ -22,6 +22,7 @@
 | [09 · 冷启动到首条视频出画](docs/startup-41.7.0.md) | 提前创建播放项，首页视频就能更早动起来吗？ | [IPA 启动入口和符号](evidence/startup-41.7.0.json)、[16 次进程重启](examples/FeedPager/Results/startup.json)与[启动录屏](examples/FeedPager/Results/startup.mp4) |
 | [10 · 搜索卡片到详情的播放交接](docs/handoff-41.7.0.md) | 进度一样就能证明复用了播放器吗？ | [转场符号](evidence/handoff-41.7.0.json)与 [AVPlayer 交接实验](examples/Architecture/SearchHandoff.swift) |
 | [11 · 首刷列表缓存与首帧数据](docs/first-feed-41.7.0.md) | 只有视频字节时，为什么还要等首刷？ | [首刷线索](evidence/first-feed-41.7.0.json)与 [7 个缓存用例](examples/Architecture/FirstFeed.py) |
+| [12 · 评论、点赞和消息同步](docs/interaction-41.7.0.md) | 迟到的回包会让已删除评论复活吗？ | [通知与扩展引用](evidence/interaction-41.7.0.json)及 [SQLite 乱序回放](examples/Architecture/InteractionSync.py) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 
@@ -33,7 +34,7 @@
 | --- | --- | --- |
 | 冷启动 → 首屏 | [首刷列表缓存与首帧数据](docs/first-feed-41.7.0.md) | 如何量化真实推荐返回慢和媒体缺块各占多少？ |
 | 搜索结果 → 视频详情 → 回退 | [搜索卡片到详情的播放交接](docs/handoff-41.7.0.md) | 怎样在授权的运行时记录中区分图层、播放项和解码器的复用？ |
-| 评论、点赞、收藏与消息 | 评论面板参数、通知扩展 | 多入口怎样同步互动状态，操作失败怎样回滚？ |
+| 评论、点赞、收藏与消息 | [评论、点赞和消息同步](docs/interaction-41.7.0.md) | 线上如何分配动作版本，跨设备如何处理撤回和缺口？ |
 | 模板卡片与本地生活 | Lynx 视图、Gecko 内置资源 | 资源版本、渲染失败与原生降级如何协调？ |
 | 拍摄 → 特效 → 剪辑 → 发布 | EffectSDKFramework、创作参数类型 | 草稿、导出、上传分别怎样恢复中断？ |
 | 直播、连麦和屏幕广播 | StreamCore、RTCLive、广播扩展 | 点播与直播能共享哪些组件，切换时谁持有音视频资源？ |
