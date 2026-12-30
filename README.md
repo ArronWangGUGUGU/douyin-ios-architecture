@@ -37,12 +37,13 @@
 | [24 · 图片加载、解码与缓存](docs/images-41.7.0.md) | 48 点的头像为什么需要把最长边设到 256 像素？ | [包内证据](evidence/images-41.7.0.json)与[ImageIO 测量](examples/Architecture/ImageCost.swift) |
 | [25 · 弱网优化与请求调度](docs/weak-network-41.7.0.md) | 只收到 16 KiB，重连后怎样防止拼错版本？ | [包内证据](evidence/weak-network-41.7.0.json)与[五种回环断流场景](examples/Architecture/WeakNetwork.py) |
 | [26 · 崩溃监控与符号化](docs/stability-41.7.0.md) | 同名的 dSYM 为什么不能混用？ | [包内证据](evidence/stability-41.7.0.json)与[本地双构建验证](examples/Architecture/Symbolicate.py) |
+| [27 · 编译优化与二进制组件管理](docs/build-41.7.0.md) | 修改私有实现或公共头文件，哪些模块要重新编译？ | [包内证据](evidence/build-41.7.0.json)与[Clang 增量构建实验](examples/Architecture/IncrementalBuild.py) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 
 ## 从首页继续研究整个客户端
 
-第 10 至 15 章沿用户操作追踪跨模块依赖。第 16 至 21 章继续追查组件、路由、存储、实验、监控和体积成本。下表最后一列列出仍需运行时记录或真机验证的问题。
+第 10 至 15 章沿用户操作追踪跨模块依赖。第 16 至 21 章继续追查组件、路由、存储、实验、监控和体积成本。第 22 至 27 章通过本地实验研究调度、内存、图片、弱网、崩溃定位和增量编译。下表最后一列列出仍需运行时记录或真机验证的问题。
 
 | 场景 | 专题 | 接下来要验证的问题 |
 | --- | --- | --- |
@@ -65,6 +66,17 @@ swift examples/Architecture/Routing.swift
 python3 examples/Architecture/Persistence.py
 python3 examples/Architecture/Experiments.py
 python3 examples/Architecture/StartupMetrics.py
+```
+
+第 22 至 27 章也能离线运行。在安装了 Xcode 命令行工具的 macOS 上，从仓库根目录执行。播放器和图片实验使用现有示例媒体，断流实验只连接本机，最后两项在临时目录编译测试程序。
+
+```sh
+swift examples/Architecture/Scheduling.swift
+swift examples/Architecture/Memory.swift
+swift examples/Architecture/ImageCost.swift
+python3 examples/Architecture/WeakNetwork.py
+python3 examples/Architecture/Symbolicate.py
+python3 examples/Architecture/IncrementalBuild.py
 ```
 
 ## 用自己的样本复核
