@@ -1,0 +1,50 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "files": 1002,
+  "expandedBytes": 7032575,
+  "namespaces": 36,
+  "largestByCount": {
+    "com.bytedance.kmp.open_platform.kmp_miniapp_business_api.generated.resources": 211,
+    "douyin.dux_icon.resources": 86,
+    "com.ss.android.ugc.aweme.search": 78,
+    "com.ss.android.ugc.aweme.tools.detail.generated.resources": 71,
+    "com.ss.android.ugc.aweme.search.ai": 61,
+    "com.ss.kmp.ugc.aweme.ec_live_impl.generated.resources": 50
+  },
+  "folders": {
+    "drawable": 629,
+    "drawable-dark": 8,
+    "drawable-dark-xxhdpi": 52,
+    "drawable-light-xxhdpi": 55,
+    "drawable-xhdpi": 2,
+    "drawable-xxhdpi": 175,
+    "drawable-xxxhdpi": 6,
+    "files": 60,
+    "font": 1,
+    "values": 14
+  },
+  "drawableGroups": 865,
+  "qualifierGroups": {
+    "drawable": 619,
+    "drawable + drawable-dark": 8,
+    "drawable + drawable-dark-xxhdpi": 1,
+    "drawable + drawable-dark-xxhdpi + drawable-light-xxhdpi": 1,
+    "drawable-dark-xxhdpi": 1,
+    "drawable-dark-xxhdpi + drawable-light-xxhdpi": 47,
+    "drawable-dark-xxhdpi + drawable-xxhdpi": 2,
+    "drawable-light-xxhdpi": 7,
+    "drawable-xhdpi + drawable-xxhdpi": 2,
+    "drawable-xxhdpi": 171,
+    "drawable-xxxhdpi": 6
+  },
+  "distinctStems": 849,
+  "crossNamespaceStems": 16,
+  "pairedXX": 48,
+  "identicalXX": 1,
+  "collisions": {
+    "differentAtCommonQualifier": 1,
+    "disjoint": 1,
+    "sameAtCommonQualifiers": 14
+  }
+}
