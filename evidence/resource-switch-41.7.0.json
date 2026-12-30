@@ -1,0 +1,86 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82"
+  },
+  "classes": {
+    "_OBJC_CLASS_$_AWEBasicGeckoResourcesHelper": {
+      "provider": "AwemeCore",
+      "offset": "0x3B7DB3D8",
+      "searchClassRefs": [
+        "0x01A27238"
+      ],
+      "parentSlot": "0x3B7DB3E0",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    },
+    "_OBJC_CLASS_$_AWEEcommerceSearchGeckoResourcesHelper": {
+      "provider": "AwemeCore",
+      "offset": "0x3B7DB568",
+      "searchClassRefs": [
+        "0x01A269A8"
+      ],
+      "parentSlot": "0x3B7DB570",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    },
+    "_OBJC_CLASS_$_AWEGurdLynxBusinessModule": {
+      "provider": "AwemeCore",
+      "offset": "0x3B8C7198",
+      "searchClassRefs": [
+        "0x01A25040"
+      ],
+      "parentSlot": "0x3B8C71A0",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    },
+    "_OBJC_CLASS_$_AWEGurdSyncResourcesTask": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9BC2D8",
+      "searchClassRefs": [
+        "0x01A24D48"
+      ],
+      "parentSlot": "0x3B9BC2E0",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    },
+    "_OBJC_CLASS_$_AWESearchGurdTool": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A2A68",
+      "searchClassRefs": [
+        "0x01A270A8"
+      ],
+      "parentSlot": "0x3B9A2A70",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    },
+    "_OBJC_CLASS_$_IESGurdKit": {
+      "provider": "AwemeCore",
+      "offset": "0x3BC22E28",
+      "searchClassRefs": [
+        "0x01A23D48"
+      ],
+      "parentSlot": "0x3BC22E30",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    }
+  },
+  "search": {
+    "_LynxErrorCodeLoadTemplate": {
+      "provider": "AwemeCore",
+      "offset": "0x2B725B30"
+    },
+    "_LynxErrorCodeReloadTemplate": {
+      "provider": "AwemeCore",
+      "offset": "0x2B725B40"
+    }
+  }
+}
