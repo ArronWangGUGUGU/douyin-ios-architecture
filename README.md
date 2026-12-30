@@ -61,6 +61,7 @@
 | [48 · 音频缓冲与主时钟](docs/audio-master-41.7.0.md) | 同样的 100 毫秒静音，视频应该继续走吗？ | [包内证据](evidence/audio-master-41.7.0.json)与[六轮离线音频渲染](examples/Architecture/AudioMaster.swift) |
 | [49 · 视频帧调度与追帧策略](docs/frame-pacing-41.7.0.md) | 断供 200 ms 后该显示第 10 帧还是第 15 帧？ | [包内证据](evidence/frame-pacing-41.7.0.json)与[时间戳回放](examples/Architecture/FramePacing.py) |
 | [50 · 多播放器并发与解码资源竞争](docs/decoder-budget-41.7.0.md) | 三个硬解会话同时存在，如何让当前视频先拿到画面？ | [包内证据](evidence/decoder-budget-41.7.0.json)与[多路硬解对照](examples/Architecture/DecoderBudget.swift) |
+| [51 · 播放器预热与首帧交接](docs/first-display-41.7.0.md) | 播放项已经 ready，为什么还不能撤掉封面？ | [包内证据](evidence/first-display-41.7.0.json)与[图层与像素交接实验](examples/Architecture/FirstDisplay.swift) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 
