@@ -1,0 +1,109 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "Aweme": "5376b36eda82161e75a000567af8c042c1815468bf68cc64af4a3999fef599f9",
+    "AAAWELoadManager": "1d04532c691eb89dddfef60fd54b0f3afc2e74de4509ee277d02c51ea9cb88b6",
+    "AWEExtensionsFramework": "4235c7fada0d2488d876d489f8c9d13629b5c0133e3e653773e994ad806ab76d",
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892",
+    "AudioXAAC": "94452d338c5ad36cc1eb55d458459a0f289d01d3814ae38944fec036046e9b04",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82",
+    "ByteRtsEngineKit": "0576b4e84ff728a17808de080aa9225ad89caef6995cfc7316111e9134a8c78f",
+    "EffectSDKFramework": "7c82f2f428eb689a765b95f54ac3cd103b382934e2173fe5b286174c1acb6998",
+    "OmniStream": "c870ec3c6c102f86c07b7707a989a7abc07e7e7ee64ae532cde9e19ccf67e8b3",
+    "RTCLive": "a3e20e9609f6e964c89b354b3a03bf3910e835df59fac8d71c86756d3bbfa536",
+    "RTCLiveNICOExtension": "1f762a3dc8a73cd9db251944018b5eee9defb2550ef2d60dd1b56edf27581a82",
+    "RTCLiveScreenCapturer": "3777dbbd48c169501fe06177896d084361aaeec9363b89961911a817e5369b3f",
+    "StreamCore": "2d837da708e6b2b3f28acae87de679bbe31ee09d61c3ed8549422838dd4f8ff7",
+    "TTFFmpeg": "a0cd9316eb4913847eab66d6c450a6d241da4be39eef91d5c167d0d186b4127d",
+    "TXStartSDK": "9d6ba6bf1d834364c9b3c78fa135ada15cedc1d0872d5ac358fbb0390c98e228",
+    "boringssl": "8199ffec97977a32166a6bf155192ba02107e490749cbb3b460ae6dd10150292",
+    "byteaudio": "fcf96388ef180aa1c80226f788ee7340879d4a92b5d4e2613be236f303f2396c",
+    "bytevc0": "463522f37b1953864690119242662a9e1a0cf6d0959a102551d5c33840cd1550",
+    "bytevc1enc": "3a82f97845215cd37aed474ae7cd957f13330293587b73b554206a6b061a5076",
+    "isecgm": "2a612905d3a6a224dfbfded18ace463e8a9f8be7f2e2485965018082f4b755b0",
+    "libvcn": "f77a9a4493ec1dc325c5d5858bf2b0e3066da631176fb485fff5c94bb3fea2f3",
+    "nativeserver": "324d173360a8d6771f1ff0d7beeb8e9dfd825cfc0390b4c150fe1bc07a6f9231",
+    "AWEVideoWidget": "981af9f79ba593ff6cfc53348dca4ddc786a20997cc82e4c872500198fbbb729",
+    "AwemeBroadcastExtension": "571b4156345ad5d56a9d62f680e64bb8bb81f2b77c03df3ea6cab08b778f3d06",
+    "AwemeDYShareExtension": "60168a072a690b68521d2b3a9d0ef15b29d7db6eafe7e6d1ca83a8a22bd13f27",
+    "AwemeNotificationService": "6561bae90d75c0f70a24d15093495daf8c21414df9c927a2baa5abc4355bf463",
+    "AwemeSiriExtension": "382834084f39693a1ae759adeeb0e354dcd099d5b995d8d9143b39b1fe662d00",
+    "AwemeVideoNotification": "712ba9e28810313e044b34ecc1fa6eee126958da84df2ef86773d876b5b282a8",
+    "AwemeWidgetExtension": "5dd0505107df29c4d5ff776a2ee4d989bf9f0cd7bd45533d2db5890b437094f5",
+    "AwemeWidgetIntentsExtension": "bd4d344432d3fbecc716192ac41be38f6f94e46b56ac25fe3c69f6457880df8d"
+  },
+  "search": {
+    "_OBJC_CLASS_$_HMDUserExceptionTracker": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5C0880"
+    },
+    "_OBJC_CLASS_$_HMDUserExceptionParameter": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5C0790"
+    },
+    "_OBJC_CLASS_$_AWESearchCustomCrashInfoHelper": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A1AF0"
+    },
+    "_OBJC_CLASS_$_HMDAppleBacktracesParameter": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5BCE60"
+    },
+    "_OBJC_CLASS_$_HMDAppleBacktracesLog": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5BCE38"
+    },
+    "_OBJC_CLASS_$_AWESearchABTestServiceStabilityObjc": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A9250"
+    },
+    "_OBJC_CLASS_$_AWEFixGaussCrashManager": {
+      "provider": "AwemeCore",
+      "offset": "0x3BAB2070"
+    }
+  },
+  "coreImports": {
+    "_NSGetUncaughtExceptionHandler": "Foundation",
+    "_NSSetUncaughtExceptionHandler": "Foundation",
+    "__Unwind_Backtrace": "libSystem",
+    "_backtrace": "libSystem",
+    "_backtrace_symbols": "libSystem",
+    "_sigaction": "libSystem",
+    "_signal": "libSystem",
+    "_task_get_exception_ports": "libSystem",
+    "_task_set_exception_ports": "libSystem"
+  },
+  "arm64UUID": {
+    "Aweme": "082F9395-BD54-347A-9648-4D57EC4DF7EA",
+    "AAAWELoadManager": "6AD44BC6-EFE8-3241-830C-F9B06EB8D903",
+    "AWEExtensionsFramework": "ADD27121-6DD2-3D34-882E-E08367A7E7B7",
+    "AWESearchFramework": "4BB2FCFB-2F17-318D-9938-E198B5101E2E",
+    "AudioXAAC": "3F0183D2-6671-3033-A83C-B55222E329A1",
+    "AwemeCore": "C9A94C09-0D4E-3DEE-B133-6DBED33AE6F9",
+    "ByteRtsEngineKit": "35D4321C-6A1C-36EB-89D1-F377BCBEC2B5",
+    "EffectSDKFramework": "E7788DFD-E8D5-3CD5-B34E-46016F902F9F",
+    "OmniStream": "76633DF6-70FB-368F-8EEC-094A807B9AD4",
+    "RTCLive": "EA3D6BD9-3B16-3A30-B2FC-A6C468ECD78D",
+    "RTCLiveNICOExtension": "15BCE8BE-D850-3895-9709-37857F412FDD",
+    "RTCLiveScreenCapturer": "14191CAE-D5A0-3CD7-A6B2-654633476251",
+    "StreamCore": "85E239BF-9E44-36A8-8CCE-E3B953044E9F",
+    "TTFFmpeg": "7267F428-BBD0-30C0-8887-28AA03328B3D",
+    "TXStartSDK": "FF853CBE-557D-381E-BBBC-46003B411177",
+    "boringssl": "FD3892FD-E204-3D8F-B610-6567B57D2F04",
+    "byteaudio": "BF6E9B7E-FA2B-38A8-89D1-E3EDC0A3B98B",
+    "bytevc0": "43B662F9-C640-3729-9A7C-D000A4EA1E92",
+    "bytevc1enc": "1668BDB1-40A9-32D1-B94D-C416C7BD80F2",
+    "isecgm": "D70DF627-06DB-38F8-BAAC-DD3D766F8ABB",
+    "libvcn": "FF303B30-79D1-3825-A48B-5B769C4A8944",
+    "nativeserver": "FECC835B-564F-3554-B65B-B7FFE78AF713",
+    "AWEVideoWidget": "01D7F98D-8940-3495-AC9D-CBAFB2B949A7",
+    "AwemeBroadcastExtension": "5399C323-EA5B-363F-BBBF-B79D1B2FC592",
+    "AwemeDYShareExtension": "EC38471D-6E3F-3396-8F9C-4704202EEFB6",
+    "AwemeNotificationService": "AA06A921-7D9A-3250-8437-94DCE6E6BD35",
+    "AwemeSiriExtension": "5DBEA791-6F3B-3C42-A212-0190DFD96F0C",
+    "AwemeVideoNotification": "E40CA32C-1D70-3A81-A3F9-B9A00F52D728",
+    "AwemeWidgetExtension": "7512D480-57E6-361B-9582-26690985F9AD",
+    "AwemeWidgetIntentsExtension": "48324F22-3882-3396-A295-50AA7FCC89FA"
+  }
+}

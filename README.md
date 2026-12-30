@@ -36,6 +36,7 @@
 | [23 · 内存治理与播放器复用](docs/memory-41.7.0.md) | 播放队列已经空了，谁还留着旧播放项？ | [包内证据](evidence/memory-41.7.0.json)与[AVQueuePlayer 释放实验](examples/Architecture/Memory.swift) |
 | [24 · 图片加载、解码与缓存](docs/images-41.7.0.md) | 48 点的头像为什么需要把最长边设到 256 像素？ | [包内证据](evidence/images-41.7.0.json)与[ImageIO 测量](examples/Architecture/ImageCost.swift) |
 | [25 · 弱网优化与请求调度](docs/weak-network-41.7.0.md) | 只收到 16 KiB，重连后怎样防止拼错版本？ | [包内证据](evidence/weak-network-41.7.0.json)与[五种回环断流场景](examples/Architecture/WeakNetwork.py) |
+| [26 · 崩溃监控与符号化](docs/stability-41.7.0.md) | 同名的 dSYM 为什么不能混用？ | [包内证据](evidence/stability-41.7.0.json)与[本地双构建验证](examples/Architecture/Symbolicate.py) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 
