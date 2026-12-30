@@ -43,12 +43,13 @@
 | [30 · 清晰度自适应与码率切换](docs/adaptive-41.7.0.md) | 第四段卡不卡，为什么第二段的选择就能改变结果？ | [包内证据](evidence/adaptive-41.7.0.json)与[三档实片切换与带宽模拟](examples/Architecture/Adaptive.py) |
 | [31 · 广告插入与普通 Feed 混排](docs/ad-mix-41.7.0.md) | 素材相同，怎样区分展示位置、复用回调和曝光？ | [包内证据](evidence/ad-mix-41.7.0.json)与[混排与可见性回放](examples/Architecture/AdMix.py) |
 | [32 · 个人主页与嵌套滚动](docs/profile-41.7.0.md) | 头部刚好吸顶，剩下的滚动距离给谁？ | [包内证据](evidence/profile-41.7.0.json)与[810 组位移对照](examples/Architecture/ProfileScroll.py) |
+| [33 · 电商与本地生活的跨业务复用](docs/commerce-41.7.0.md) | 商品标识相同，门店和直播卡片能共享哪些数据？ | [包内证据](evidence/commerce-41.7.0.json)与[模型核对与门店切换回放](examples/Architecture/Commerce.py) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 
 ## 从首页继续研究整个客户端
 
-第 10 至 15 章沿用户操作追踪跨模块依赖。第 16 至 21 章继续追查组件、路由、存储、实验、监控和体积成本。第 22 至 27 章通过本地实验研究调度、内存、图片、弱网、崩溃定位和增量编译。下表最后一列列出仍需运行时记录或真机验证的问题。
+第 10 至 15 章沿用户操作追踪跨模块依赖。第 16 至 21 章继续追查组件、路由、存储、实验、监控和体积成本。第 22 至 27 章通过本地实验研究调度、内存、图片、弱网、崩溃定位和增量编译。第 28 至 33 章回到推荐流与播放，延伸到广告、主页和商品卡片。下表最后一列列出仍需运行时记录或真机验证的问题。
 
 | 场景 | 专题 | 接下来要验证的问题 |
 | --- | --- | --- |
@@ -82,6 +83,17 @@ swift examples/Architecture/ImageCost.swift
 python3 examples/Architecture/WeakNetwork.py
 python3 examples/Architecture/Symbolicate.py
 python3 examples/Architecture/IncrementalBuild.py
+```
+
+第 28 至 33 章的实验也可在仓库根目录运行。音视频同步和码率切换需要带 libx264 的 FFmpeg 与 ffprobe。两项都会使用仓库里的海浪视频，临时编码文件在运行后清理。包内证据、编码实测与模拟网络结果分别见对应章节。
+
+```sh
+swift examples/Architecture/FeedUpdates.swift
+python3 examples/Architecture/AVSync.py
+python3 examples/Architecture/Adaptive.py
+python3 examples/Architecture/AdMix.py
+python3 examples/Architecture/ProfileScroll.py
+python3 examples/Architecture/Commerce.py
 ```
 
 ## 用自己的样本复核

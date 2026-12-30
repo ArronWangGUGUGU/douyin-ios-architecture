@@ -1,0 +1,150 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82"
+  },
+  "search": {
+    "_AWEAwemeModelNearbyC2FeedCardType": {
+      "provider": "AwemeCore",
+      "offset": "0x1523E818"
+    },
+    "_AWEAwemeModelNearbyC2FeedPoiId": {
+      "provider": "AwemeCore",
+      "offset": "0x1523E9A4"
+    },
+    "_AWEAwemeModelNearbyC2FeedProductId": {
+      "provider": "AwemeCore",
+      "offset": "0x1523E9C0"
+    },
+    "_AWEAwemeModelNearbyC2FeedRoomId": {
+      "provider": "AwemeCore",
+      "offset": "0x1523E9DC"
+    },
+    "_AWESearchResultEcomContent": {
+      "provider": "AwemeCore",
+      "offset": "0x35881108"
+    },
+    "_AWESearchResultEcomInstant": {
+      "provider": "AwemeCore",
+      "offset": "0x35881138"
+    },
+    "_AWESearchResultEcomLive": {
+      "provider": "AwemeCore",
+      "offset": "0x35881100"
+    },
+    "_AWESearchResultLifeServiceFood": {
+      "provider": "AwemeCore",
+      "offset": "0x35881158"
+    },
+    "_AWESearchResultLifeServiceHotel": {
+      "provider": "AwemeCore",
+      "offset": "0x35881150"
+    },
+    "_AWESearchResultLifeServiceLive": {
+      "provider": "AwemeCore",
+      "offset": "0x35881140"
+    },
+    "_AWESearchResultLifeServicePlay": {
+      "provider": "AwemeCore",
+      "offset": "0x35881168"
+    },
+    "_AWESearchResultLifeServiceTourist": {
+      "provider": "AwemeCore",
+      "offset": "0x35881160"
+    },
+    "_AWESearchResultLifeServiceVideo": {
+      "provider": "AwemeCore",
+      "offset": "0x35881148"
+    },
+    "_OBJC_CLASS_$_AWESearchPreLayoutProductCache": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A9E30"
+    },
+    "_OBJC_CLASS_$_AWEEcomSearchViewModel": {
+      "provider": "AwemeCore",
+      "offset": "0x3B7DC698"
+    },
+    "_OBJC_CLASS_$_AWELiveAnnouncementProductInfo": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9B4B50"
+    },
+    "_OBJC_CLASS_$_AWEEcomSearchSugLynxCellDataProvider": {
+      "provider": "AwemeCore",
+      "offset": "0x3B7DC440"
+    },
+    "_OBJC_CLASS_$_AWEPOIPrefetchModel": {
+      "provider": "AwemeCore",
+      "offset": "0x3B98D2F8"
+    },
+    "_OBJC_CLASS_$_BDXBridgeGetPoiPatchDataMethodResultModel": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A5A60"
+    },
+    "_OBJC_CLASS_$_AWESearchPOIFilterPatchModel": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9B81B0"
+    },
+    "_OBJC_CLASS_$_AWESearchLifeServiceVideoPlayRule": {
+      "provider": "AwemeCore",
+      "offset": "0x3BAEAD08"
+    }
+  },
+  "models": [
+    {
+      "path": "AWEBaseModel.bundle/AWELiveAnnouncementProductInfo.json",
+      "sha256": "d6bdc52ba9b6dd57259edca36428f1b98b26d9d28b391b6da3bf63a774b33b7b",
+      "property": "productId",
+      "keyPath": "product_id"
+    },
+    {
+      "path": "AWEBaseModel.bundle/AWESearchLiveGoodModel.json",
+      "sha256": "4e2676425782e084a9a3fbf1003e3f300a35e0a27bde31e9039b0f95365db71a",
+      "property": "productID",
+      "keyPath": "product_id"
+    },
+    {
+      "path": "AWEBaseModel.bundle/AWEPOIServiceButtonModel.json",
+      "sha256": "fea396dc7c727b23e8888da226d3e71adddf81bab1484e276fe14432eba96fea",
+      "property": "productID",
+      "keyPath": "product_id"
+    },
+    {
+      "path": "AWEBaseModel.bundle/AWEPOIDouDiscountItemCard.json",
+      "sha256": "d1edabd5103da72b74b3ffa3c06e968415e12682208e4caf6d71b9547069d3f7",
+      "property": "poiID",
+      "keyPath": "poi_id"
+    }
+  ],
+  "superclassSlots": {
+    "AWEEcomSearchSugLynxCellDataProvider": {
+      "classVM": "0x3B7DC440",
+      "slot": "0x3B7DC448",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    },
+    "AWEEcomSearchViewModel": {
+      "classVM": "0x3B7DC698",
+      "slot": "0x3B7DC6A0",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    },
+    "AWEPOIPrefetchModel": {
+      "classVM": "0x3B98D2F8",
+      "slot": "0x3B98D300",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    },
+    "AWESearchPreLayoutProductCache": {
+      "classVM": "0x3B9A9E30",
+      "slot": "0x3B9A9E38",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    }
+  }
+}
