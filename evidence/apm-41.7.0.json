@@ -1,0 +1,47 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82",
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892"
+  },
+  "search": {
+    "_OBJC_CLASS_$_HMDUserExceptionTracker": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5C0880"
+    },
+    "_OBJC_CLASS_$_HMDTTMonitor": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5BF1B0"
+    },
+    "_OBJC_CLASS_$_HMDUserExceptionParameter": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5C0790"
+    },
+    "_OBJC_CLASS_$_HMDThreadSafeDictionary": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5C0C40"
+    },
+    "_OBJC_CLASS_$_HMDAppleBacktracesParameter": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5BCE60"
+    },
+    "_OBJC_CLASS_$_HMDAppleBacktracesLog": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5BCE38"
+    }
+  },
+  "coreImports": {
+    "_CFRunLoopAddObserver": "CoreFoundation",
+    "_CFRunLoopObserverCreate": "CoreFoundation",
+    "_CFRunLoopObserverCreateWithHandler": "CoreFoundation",
+    "_CFRunLoopRemoveObserver": "CoreFoundation",
+    "__os_signpost_emit_with_name_impl": "libSystem",
+    "_mach_absolute_time": "libSystem",
+    "_mach_continuous_time": "libSystem",
+    "_os_signpost_enabled": "libSystem",
+    "_os_signpost_id_generate": "libSystem",
+    "_OBJC_CLASS_$_CADisplayLink": "QuartzCore",
+    "_OBJC_CLASS_$_MXMetricManager": "MetricKit"
+  }
+}
