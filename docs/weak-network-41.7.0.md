@@ -6,7 +6,7 @@
 
 [41.7.0 构建 417015 的记录](../evidence/weak-network-41.7.0.json)对照了搜索模块的 11 项引用和本地 TNC 配置。搜索从 AwemeCore 引用了 `TTNetworkManager`、`TTNetRequestLevelController`、请求最高和最低优先级键，以及与刷新分块高优先级有关的实验名。另有 `TTReachability`、`BTDReachabilityManager` 和首字节、内部耗时、网络耗时、总耗时等名称。
 
-配置的 12 条动作均有 act_priority，只有下标 4、5 还设置了 set_req_priority，值均为 199。[包含 Feed 匹配规则的第 7 项](network-41.7.0.md)没有设置后一个字段。由此可以把排查分成三层。
+配置的 12 条动作均有 act_priority，只有第 5 项（下标 4）还设置了 set_req_priority，值为 199。相邻的第 6 项只有 act_priority 为 102，缺少请求优先级字段。[包含 Feed 匹配规则的第 7 项](network-41.7.0.md)没有设置后一个字段。由此可以把排查分成三层。
 
 1. 业务是否还需要这条视频？切换作品后，旧请求即便成功，也可能已过期。
 2. 请求何时被允许占用连接？若只是排队慢，重复提交还会增加队列压力。验证时应分别记录入队、发出、首字节、收完与交给播放器的时间。
