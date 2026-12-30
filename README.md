@@ -24,6 +24,7 @@
 | [11 · 首刷列表缓存与首帧数据](docs/first-feed-41.7.0.md) | 只有视频字节时，为什么还要等首刷？ | [首刷线索](evidence/first-feed-41.7.0.json)与 [7 个缓存用例](examples/Architecture/FirstFeed.py) |
 | [12 · 评论、点赞和消息同步](docs/interaction-41.7.0.md) | 迟到的回包会让已删除评论复活吗？ | [通知与扩展引用](evidence/interaction-41.7.0.json)及 [SQLite 乱序回放](examples/Architecture/InteractionSync.py) |
 | [13 · Lynx 模板与 Gecko 资源选择](docs/lynx-41.7.0.md) | 两个包的渠道名完全相同，能否互换？ | [清单盘点](evidence/gecko-41.7.0.json)、[归档对比](evidence/lynx-41.7.0.json)与[扫描脚本](examples/Architecture/GeckoInventory.py) |
+| [14 · 拍摄、特效、剪辑与发布](docs/studio-41.7.0.md) | 导出成功、上传完成和作品发布有什么区别？ | [创作接口](evidence/studio-41.7.0.json)、[时间线实验](examples/Architecture/Studio.py)与[成片](examples/Architecture/studio-demo.mp4) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 
@@ -37,7 +38,7 @@
 | 搜索结果 → 视频详情 → 回退 | [搜索卡片到详情的播放交接](docs/handoff-41.7.0.md) | 怎样在授权的运行时记录中区分图层、播放项和解码器的复用？ |
 | 评论、点赞、收藏与消息 | [评论、点赞和消息同步](docs/interaction-41.7.0.md) | 线上如何分配动作版本，跨设备如何处理撤回和缺口？ |
 | 模板卡片与本地生活 | [Lynx 模板与 Gecko 资源选择](docs/lynx-41.7.0.md) | 线上版本回退与模板渲染失败分别走哪条路径？ |
-| 拍摄 → 特效 → 剪辑 → 发布 | EffectSDKFramework、创作参数类型 | 草稿、导出、上传分别怎样恢复中断？ |
+| 拍摄 → 特效 → 剪辑 → 发布 | [拍摄、特效、剪辑与发布](docs/studio-41.7.0.md) | 真机预览掉帧和服务端发布确认如何观测？ |
 | 直播、连麦和屏幕广播 | StreamCore、RTCLive、广播扩展 | 点播与直播能共享哪些组件，切换时谁持有音视频资源？ |
 | 分享、通知和桌面组件 | [扩展与共享库](docs/ipa-41.7.0.md) | 主程序未启动时，扩展怎样传递数据和恢复上下文？ |
 
