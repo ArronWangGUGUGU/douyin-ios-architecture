@@ -41,6 +41,7 @@
 | [28 · 推荐流数据模型与增量更新](docs/feed-updates-41.7.0.md) | 隐藏作品后，迟到的分页还能把它插回来吗？ | [包内证据](evidence/feed-updates-41.7.0.json)与[Swift 列表回放](examples/Architecture/FeedUpdates.swift) |
 | [29 · 播放器内核与音视频同步](docs/av-sync-41.7.0.md) | 解码顺序和显示顺序不同，播放器该等还是丢帧？ | [包内证据](evidence/av-sync-41.7.0.json)与[FFmpeg 时间戳实验](examples/Architecture/AVSync.py) |
 | [30 · 清晰度自适应与码率切换](docs/adaptive-41.7.0.md) | 第四段卡不卡，为什么第二段的选择就能改变结果？ | [包内证据](evidence/adaptive-41.7.0.json)与[三档实片切换与带宽模拟](examples/Architecture/Adaptive.py) |
+| [31 · 广告插入与普通 Feed 混排](docs/ad-mix-41.7.0.md) | 素材相同，怎样区分展示位置、复用回调和曝光？ | [包内证据](evidence/ad-mix-41.7.0.json)与[混排与可见性回放](examples/Architecture/AdMix.py) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 

@@ -1,0 +1,121 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82"
+  },
+  "search": {
+    "_AWEAdSearchCPMToFeedFromAnchorId": {
+      "provider": "AwemeCore",
+      "offset": "0x35751C70"
+    },
+    "_AWEAdSearchCPMToFeedFromRoomId": {
+      "provider": "AwemeCore",
+      "offset": "0x35751C68"
+    },
+    "_AWEAdSearchCPMToFeedLinkListKey": {
+      "provider": "AwemeCore",
+      "offset": "0x35751C20"
+    },
+    "_AWEAdSearchCPMToFeedQueryKey": {
+      "provider": "AwemeCore",
+      "offset": "0x35751C08"
+    },
+    "_AWEAdSearchCPMToFeedSearchIDKey": {
+      "provider": "AwemeCore",
+      "offset": "0x35751C18"
+    },
+    "_AWEAdSearchCPMToFeedSearchSourceKey": {
+      "provider": "AwemeCore",
+      "offset": "0x35751C10"
+    },
+    "_AWEAdSearchCPMToFeedVideoDescriptionKey": {
+      "provider": "AwemeCore",
+      "offset": "0x35751C48"
+    },
+    "_AWEAdSearchCPMToFeedfeedExtra": {
+      "provider": "AwemeCore",
+      "offset": "0x35751C60"
+    },
+    "_AWEAdShowInSearchNotification": {
+      "provider": "AwemeCore",
+      "offset": "0x35751CE8"
+    },
+    "_AWEFeedAdClientAICacheSearchFeedScene": {
+      "provider": "AwemeCore",
+      "offset": "0x35751BB0"
+    },
+    "_AWESearchFeedAdPitayaReRankEnable": {
+      "provider": "AwemeCore",
+      "offset": "0x10FA07E8"
+    },
+    "_AWESearchFeedAdPitayaReRankRecordAwemeCount": {
+      "provider": "AwemeCore",
+      "offset": "0x10FA0974"
+    },
+    "_OBJC_CLASS_$_AWEAdTagView": {
+      "provider": "AwemeCore",
+      "offset": "0x3B775DA8"
+    },
+    "_OBJC_CLASS_$_AWEAdTrackContext": {
+      "provider": "AwemeCore",
+      "offset": "0x3B78F5A0"
+    },
+    "_OBJC_CLASS_$_AWEAdSearchLiveECommerceProductCard": {
+      "provider": "AwemeCore",
+      "offset": "0x3B775CB8"
+    },
+    "_OBJC_CLASS_$_AWEAdSearchLiveInfoCard": {
+      "provider": "AwemeCore",
+      "offset": "0x3B775D08"
+    },
+    "_OBJC_CLASS_$_AWEAdSearchData": {
+      "provider": "AwemeCore",
+      "offset": "0x3B78CDC8"
+    }
+  },
+  "models": [
+    {
+      "path": "AWEBaseModel.bundle/AWEBanneraAdDataModel.json",
+      "sha256": "f5bebd10f6019d04916d8457d573fa1a89f9d440909de17c09e685a56332eb91",
+      "property": "sponsorData",
+      "keyPath": "ad_label"
+    },
+    {
+      "path": "AWEBaseModel.bundle/AWELVideoAdInfoModel.json",
+      "sha256": "43742b83534b60ea1773e5c89bd049efd6dd760a996f71e1eba422a4f3430d53",
+      "property": "adMid",
+      "keyPath": "ad_mid"
+    },
+    {
+      "path": "AWEBaseModel.bundle/AWELVideoAdInfoModel.json",
+      "sha256": "43742b83534b60ea1773e5c89bd049efd6dd760a996f71e1eba422a4f3430d53",
+      "property": "adAfter",
+      "keyPath": "ad_after"
+    }
+  ],
+  "superclassSlots": {
+    "AWEAdSearchLiveECommerceProductCard": {
+      "classVM": "0x3B775CB8",
+      "slot": "0x3B775CC0",
+      "kind": "bind",
+      "target": "UIKit/_OBJC_CLASS_$_UIView",
+      "parent": "UIView"
+    },
+    "AWEAdSearchLiveInfoCard": {
+      "classVM": "0x3B775D08",
+      "slot": "0x3B775D10",
+      "kind": "bind",
+      "target": "UIKit/_OBJC_CLASS_$_UIView",
+      "parent": "UIView"
+    },
+    "AWEAdTagView": {
+      "classVM": "0x3B775DA8",
+      "slot": "0x3B775DB0",
+      "kind": "bind",
+      "target": "UIKit/_OBJC_CLASS_$_UILabel",
+      "parent": "UILabel"
+    }
+  }
+}
