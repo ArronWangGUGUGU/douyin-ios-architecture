@@ -1,0 +1,109 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "Aweme": "5376b36eda82161e75a000567af8c042c1815468bf68cc64af4a3999fef599f9",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82",
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892"
+  },
+  "main": {
+    "_bridgeOpenURLForControlWidgets": {
+      "provider": "AwemeCore",
+      "offset": "0x1083DCB4"
+    },
+    "_bridgeOpenURLForIntent": {
+      "provider": "AwemeCore",
+      "offset": "0x1083DC44"
+    },
+    "_bridgePreformClickForIntent": {
+      "provider": "AwemeCore",
+      "offset": "0x120232B4"
+    }
+  },
+  "search": {
+    "_$s18AWEServiceKitSwift15ServiceRegistryC6sharedACvau": {
+      "provider": "AwemeCore",
+      "offset": "0x210DC28C"
+    },
+    "_$sSo8ProtocolC18AWEServiceKitSwiftE3getyxSgxmSo8NSObjectRzlFZ": {
+      "provider": "AwemeCore",
+      "offset": "0x21113970"
+    },
+    "_AWEIMMessageRouterKeyNeedFloatMode": {
+      "provider": "AwemeCore",
+      "offset": "0x35A574A0"
+    },
+    "_AWEIMMessageRouterKeyShowKeyboard": {
+      "provider": "AwemeCore",
+      "offset": "0x35A57460"
+    },
+    "_AWERouterTopViewController": {
+      "provider": "AwemeCore",
+      "offset": "0x162FF8D0"
+    },
+    "_htsGetService": {
+      "provider": "AwemeCore",
+      "offset": "0x20E13574"
+    },
+    "_hts_get_class": {
+      "provider": "AwemeCore",
+      "offset": "0x21035BD0"
+    },
+    "_hts_get_class_or_nil": {
+      "provider": "AwemeCore",
+      "offset": "0x212F90C8"
+    },
+    "_hts_get_protocol": {
+      "provider": "AwemeCore",
+      "offset": "0x20F065A4"
+    },
+    "_hts_get_protocol_or_nil": {
+      "provider": "AwemeCore",
+      "offset": "0x2102EE04"
+    },
+    "_hts_get_service": {
+      "provider": "AwemeCore",
+      "offset": "0x20DA36EC"
+    },
+    "_hts_register_key_message": {
+      "provider": "AwemeCore",
+      "offset": "0x2187F8C0"
+    },
+    "_hts_register_message": {
+      "provider": "AwemeCore",
+      "offset": "0x20DA364C"
+    },
+    "_hts_unregister_key_message": {
+      "provider": "AwemeCore",
+      "offset": "0x1C977B24"
+    },
+    "_hts_unregister_message": {
+      "provider": "AwemeCore",
+      "offset": "0x216CE728"
+    },
+    "_lc_getObjectWithProtocol": {
+      "provider": "AwemeCore",
+      "offset": "0x2120B434"
+    },
+    "_OBJC_CLASS_$_AWERouter": {
+      "provider": "AwemeCore",
+      "offset": "0x3B99A660"
+    },
+    "_OBJC_CLASS_$_AWERouteTransitionInfo": {
+      "provider": "AwemeCore",
+      "offset": "0x3B99A7C8"
+    },
+    "_OBJC_CLASS_$_AWEBulletRouterService": {
+      "provider": "AwemeCore",
+      "offset": "0x3B73A208"
+    },
+    "_OBJC_CLASS_$_AWEWebRouterParam": {
+      "provider": "AwemeCore",
+      "offset": "0x3B73B518"
+    },
+    "_OBJC_CLASS_$_AWESearchArticleRoute": {
+      "provider": "AwemeCore",
+      "offset": "0x3B99FB60"
+    }
+  }
+}
