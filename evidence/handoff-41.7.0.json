@@ -1,0 +1,66 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82"
+  },
+  "searchImports": {
+    "_AWEAwemeModelDCSearchBehaviorContext": {
+      "provider": "AwemeCore",
+      "offset": "0x167791A0"
+    },
+    "_AWEAwemeModelSetDCSearchBehaviorContext": {
+      "provider": "AwemeCore",
+      "offset": "0x16779228"
+    },
+    "_awe_transition_snapshot_opt": {
+      "provider": "AwemeCore",
+      "offset": "0x10997E2C"
+    },
+    "_kAWESearchVideoExperienceTrackSceneAlbumDisplayCost": {
+      "provider": "AwemeCore",
+      "offset": "0x35881A08"
+    },
+    "_kAWESearchVideoExperienceTrackSceneClickTransitionCost": {
+      "provider": "AwemeCore",
+      "offset": "0x35881A00"
+    },
+    "_kAWESearchVideoExperienceTrackSceneScrollPlay": {
+      "provider": "AwemeCore",
+      "offset": "0x358819F8"
+    },
+    "_OBJC_CLASS_$_AWEPlayVideoStatusChecker": {
+      "provider": "AwemeCore",
+      "offset": "0x3BAF6068"
+    },
+    "_OBJC_CLASS_$_AWEDPlayerSearchSceneConfig": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A5DA8"
+    },
+    "_OBJC_CLASS_$_AWEDPlayerSearchSceneManager": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A5E20"
+    },
+    "_OBJC_CLASS_$_AWETransitionManager": {
+      "provider": "AwemeCore",
+      "offset": "0x3BAA54D8"
+    },
+    "_OBJC_CLASS_$_AWESearchFeedVideoPlayAddrUriRecorder": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A24C8"
+    },
+    "_OBJC_CLASS_$_AWESearchElementReusePool": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A7428"
+    },
+    "_OBJC_CLASS_$_AWEDPlayerFeedPlayerViewController": {
+      "provider": "AwemeCore",
+      "offset": "0x3BAED288"
+    },
+    "_OBJC_CLASS_$_AWESearchImageDataStateSnapshot": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A2D38"
+    }
+  }
+}
