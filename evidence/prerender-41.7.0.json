@@ -1,0 +1,94 @@
+{
+  "app": {
+    "CFBundleIdentifier": "com.ss.iphone.ugc.Aweme",
+    "CFBundleShortVersionString": "41.7.0",
+    "CFBundleVersion": "417015"
+  },
+  "pathsRelativeTo": "Payload/Aweme.app/",
+  "sha256": {
+    "Frameworks/AwemeCore.framework/AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82",
+    "Frameworks/AWESearchFramework.framework/AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892"
+  },
+  "allCoreExportsContainingPreRenderIgnoringCase": [
+    {
+      "symbol": "_kAWESearchNetworkMonitorStageAckMissClearPreRenderCompleteAll",
+      "coreExportOffset": "0x358807C8",
+      "searchImportOrdinal": "0x06B7"
+    },
+    {
+      "symbol": "_kAWESearchNetworkMonitorStageAckMissReadyHandleClearPreRender",
+      "coreExportOffset": "0x358807C0",
+      "searchImportOrdinal": "0x06B9"
+    },
+    {
+      "symbol": "_kAWESearchNetworkMonitorStagePredictDataReadyPreRenderAll",
+      "coreExportOffset": "0x35880760",
+      "searchImportOrdinal": "0x06D0"
+    }
+  ],
+  "selectedSharedClasses": [
+    {
+      "symbol": "_OBJC_CLASS_$_AWEDPlayerFeedPlayerViewController",
+      "coreExportOffset": "0x3BAED288",
+      "searchImportOrdinal": "0x0B29"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_AWEDPlayerVideoConfig",
+      "coreExportOffset": "0x3B7A9518",
+      "searchImportOrdinal": "0x0BCF"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_IESVideoPreloader",
+      "coreExportOffset": "0x3BAF81B0",
+      "searchImportOrdinal": "0x0A61"
+    }
+  ],
+  "selectedCoreWeakImports": [
+    {
+      "ordinal": "0x1273",
+      "symbol": "_CVMetalTextureCacheCreateTextureFromImage",
+      "provider": "CoreVideo"
+    },
+    {
+      "ordinal": "0x177A",
+      "symbol": "_VTDecompressionSessionCreate",
+      "provider": "VideoToolbox"
+    },
+    {
+      "ordinal": "0x177B",
+      "symbol": "_VTDecompressionSessionDecodeFrame",
+      "provider": "VideoToolbox"
+    },
+    {
+      "ordinal": "0x27F0",
+      "symbol": "_OBJC_CLASS_$_AVPlayerLayer",
+      "provider": "AVFoundation"
+    },
+    {
+      "ordinal": "0x2955",
+      "symbol": "_OBJC_CLASS_$_AVSampleBufferDisplayLayer",
+      "provider": "AVFoundation"
+    },
+    {
+      "ordinal": "0x295D",
+      "symbol": "_OBJC_CLASS_$_AVPlayerItemVideoOutput",
+      "provider": "AVFoundation"
+    }
+  ],
+  "dictionaryTokenByteOffsets": {
+    "AWETrackerAssets-zstd.bundle/vdouyin_20260721.dict": {
+      "first_video_frame_decode_end": [
+        20582
+      ],
+      "first_frame_render_end": [
+        20520
+      ],
+      "timestamp_on_render_first_frame": [
+        143106
+      ],
+      "AD_LAND_PAGE_PRERENDER": [
+        95805
+      ]
+    }
+  }
+}

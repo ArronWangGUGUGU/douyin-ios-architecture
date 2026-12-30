@@ -1,0 +1,277 @@
+{
+  "app": {
+    "CFBundleIdentifier": "com.ss.iphone.ugc.Aweme",
+    "CFBundleShortVersionString": "41.7.0",
+    "CFBundleVersion": "417015"
+  },
+  "sha256": {
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82",
+    "libvcn": "f77a9a4493ec1dc325c5d5858bf2b0e3066da631176fb485fff5c94bb3fea2f3",
+    "TTFFmpeg": "a0cd9316eb4913847eab66d6c450a6d241da4be39eef91d5c167d0d186b4127d"
+  },
+  "AwemeCoreSelectedExports": {
+    "_OBJC_CLASS_$_IESVideoPreloader": "0x3BAF81B0",
+    "_OBJC_CLASS_$_TTNetRequestLevelController": "0x3B5E8470",
+    "_OBJC_CLASS_$_TTNetworkManager": "0x3B5E89C0"
+  },
+  "AwemeCoreImports": {
+    "libvcn": {
+      "importCount": 77,
+      "exactNameMatchesInProviderExports": 77,
+      "selected": [
+        {
+          "symbol": "__ZN3com2ss8mediakit3vcn13VCNSocketInfo12isAllowReuseEPKciixb",
+          "importOrdinal": "0x17CB",
+          "providerExportOffset": "0x0000B990"
+        },
+        {
+          "symbol": "__ZN3com2ss8mediakit3vcn13VCNSocketInfo31compareByIdleStartTAndUsedStateEPKS3_S5_",
+          "importOrdinal": "0x17CD",
+          "providerExportOffset": "0x0000B960"
+        },
+        {
+          "symbol": "__ZN3com2ss8mediakit3vcn22httpParserGetShortSeekEPNS2_14VCNHttpContextE",
+          "importOrdinal": "0x17E2",
+          "providerExportOffset": "0x00007088"
+        },
+        {
+          "symbol": "__ZN3com2ss8mediakit3vcn27httpParserParseContentRangeEPNS2_14VCNHttpContextEPKc",
+          "importOrdinal": "0x17E4",
+          "providerExportOffset": "0x0000578C"
+        },
+        {
+          "symbol": "_vcnConfigSetCronetEngine",
+          "importOrdinal": "0x23E9",
+          "providerExportOffset": "0x0000BEFC"
+        },
+        {
+          "symbol": "_vcn_url_read_async",
+          "importOrdinal": "0x240C",
+          "providerExportOffset": "0x00015A50"
+        },
+        {
+          "symbol": "_vcn_url_set_rw_sync",
+          "importOrdinal": "0x240D",
+          "providerExportOffset": "0x00015850"
+        },
+        {
+          "symbol": "_vcn_url_socket_ssl_connect",
+          "importOrdinal": "0x240F",
+          "providerExportOffset": "0x00015884"
+        },
+        {
+          "symbol": "_vcn_url_socket_tcp_connect",
+          "importOrdinal": "0x2411",
+          "providerExportOffset": "0x00015800"
+        }
+      ]
+    },
+    "TTFFmpeg": {
+      "importCount": 302,
+      "exactNameMatchesInProviderExports": 302,
+      "selected": [
+        {
+          "symbol": "_av_read_frame",
+          "importOrdinal": "0x1B3C",
+          "providerExportOffset": "0x00188670"
+        },
+        {
+          "symbol": "_av_set_demux_buffer_cb",
+          "importOrdinal": "0x1B4F",
+          "providerExportOffset": "0x0010B9AC"
+        },
+        {
+          "symbol": "_avcodec_receive_frame",
+          "importOrdinal": "0x1B79",
+          "providerExportOffset": "0x0003A124"
+        },
+        {
+          "symbol": "_avcodec_send_packet",
+          "importOrdinal": "0x1B7E",
+          "providerExportOffset": "0x000397F0"
+        },
+        {
+          "symbol": "_avformat_find_stream_info",
+          "importOrdinal": "0x1B8E",
+          "providerExportOffset": "0x0018AF44"
+        },
+        {
+          "symbol": "_avformat_open_input",
+          "importOrdinal": "0x1B93",
+          "providerExportOffset": "0x00187368"
+        },
+        {
+          "symbol": "_avio_get_download_offset",
+          "importOrdinal": "0x1B9C",
+          "providerExportOffset": "0x0011C518"
+        },
+        {
+          "symbol": "_avio_read_partial",
+          "importOrdinal": "0x1BA3",
+          "providerExportOffset": "0x0011CFC4"
+        },
+        {
+          "symbol": "_tt_register_3rd_protocol",
+          "importOrdinal": "0x235A",
+          "providerExportOffset": "0x0017FC44"
+        },
+        {
+          "symbol": "_tt_register_dnsparser",
+          "importOrdinal": "0x235E",
+          "providerExportOffset": "0x0016E354"
+        }
+      ]
+    },
+    "VideoToolboxWeakImports": [
+      "_VTDecompressionSessionCreate",
+      "_VTDecompressionSessionDecodeFrame",
+      "_VTDecompressionSessionInvalidate",
+      "_VTDecompressionSessionWaitForAsynchronousFrames"
+    ]
+  },
+  "crossImports": {
+    "TTFFmpeg": [],
+    "libvcn": []
+  },
+  "filesRelativeToApp": {
+    "AWENetworkBusiness.bundle/douyin_tnc.json": {
+      "selectedData": {
+        "chromium_open": 1,
+        "ttnet_h2_enabled": 1,
+        "ttnet_enable_br": 1,
+        "ttnet_url_dispatcher_enabled": 1,
+        "ttnet_http_dns_enabled": 1,
+        "ttnet_http_dns_prefer": 1,
+        "ttnet_http_dns_timeout": 2,
+        "ttnet_local_dns_time_out": 120
+      },
+      "dispatchRuleCount": 12,
+      "dispatchRuleIndex6": {
+        "action": "tc",
+        "act_priority": 1000,
+        "hostGroupSize": 1,
+        "hasHostReplace": true,
+        "feedPatterns": [
+          "/aweme/v\\d+/feed/",
+          "/aweme/v\\d+/follow/feed/",
+          "/aweme/v\\d+/nearby/feed/"
+        ],
+        "hasSetReqPriority": false
+      }
+    },
+    "AWEPerformanceReversal.json": {
+      "video_feed_optimize_config": {
+        "select_once": 0,
+        "change_optimize": 0,
+        "use_update_config": 0,
+        "bitrate_select_safe_rw": 1,
+        "ban_cancel_when_complete": 0,
+        "ban_preload_when_complete": 0,
+        "preload_after_load_more": 0,
+        "preload_after_init_refresh": 0
+      },
+      "VEMDLKeyIsEnableReqWaitNetReachable_BOOL": 0,
+      "enable_player_range": 0,
+      "ttplayer_post_prepare_msg_config": {
+        "enable": 0,
+        "enable_first_video": 0
+      },
+      "enable_ttplayer_cancel_group_fix": 0,
+      "optimize_re_create_player_code": 0
+    },
+    "AWETrackerAssets-zstd.bundle/vdouyin_20260721.dict": {
+      "tokenByteOffsets": {
+        "feed_preload_task_statistics": [
+          186724
+        ],
+        "dns_reuse": [
+          182650
+        ],
+        "socket_reuse": [
+          75714,
+          194887
+        ],
+        "socket_sub_domain_reuse": [
+          75733,
+          194906
+        ],
+        "first_range_speed": [
+          195121
+        ],
+        "short_speed": [
+          41900,
+          48104,
+          82112,
+          89391,
+          180262,
+          195341
+        ],
+        "long_speed": [
+          41816,
+          48022,
+          179843,
+          195159
+        ],
+        "st_adaptive_range": [
+          70377
+        ],
+        "range_size": [
+          166493,
+          178668,
+          198644
+        ],
+        "range_dynamic": [
+          25286
+        ],
+        "range_count_from_mdl": [
+          61199
+        ],
+        "min_cache_size_ahead_parse_header": [
+          105625
+        ],
+        "st_remaining_buf_dur": [
+          166717,
+          198721
+        ],
+        "startup_cache": [
+          130801,
+          186046
+        ],
+        "startup_net_speed": [
+          130820,
+          186090
+        ],
+        "startup_buf_dur": [
+          130753
+        ],
+        "startup_buf_dur_nonpreloaded_max": [
+          115769
+        ],
+        "rebuf_dur_max": [
+          115658
+        ],
+        "bitrate_select_records": [
+          200056
+        ],
+        "bandwidth_danger_factor": [
+          105672
+        ],
+        "first_video_frame_decode_end": [
+          20582
+        ],
+        "first_frame_render_end": [
+          20520
+        ],
+        "quic_protocol_downgraded": [
+          195233
+        ],
+        "quic_fallback_reason": [
+          1559,
+          22401,
+          163107,
+          194804
+        ]
+      }
+    }
+  }
+}

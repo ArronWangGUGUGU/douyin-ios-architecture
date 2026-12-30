@@ -1,0 +1,217 @@
+{
+  "app": {
+    "CFBundleIdentifier": "com.ss.iphone.ugc.Aweme",
+    "CFBundleShortVersionString": "41.7.0",
+    "CFBundleVersion": "417015"
+  },
+  "pathsRelativeTo": "Payload/Aweme.app/",
+  "sha256": {
+    "Frameworks/AwemeCore.framework/AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82",
+    "Frameworks/AWESearchFramework.framework/AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892"
+  },
+  "AwemeCore": {
+    "encryptionCommand": {
+      "cryptoff": 32768,
+      "cryptsize": 852246528,
+      "cryptid": 1
+    },
+    "sections": {
+      "__text": {
+        "segment": "__TEXT",
+        "fileOffset": 32768,
+        "endExclusive": 679436492,
+        "fullyInDeclaredRange": true
+      },
+      "__objc_methlist": {
+        "segment": "__TEXT",
+        "fileOffset": 680115176,
+        "endExclusive": 710746588,
+        "fullyInDeclaredRange": true
+      },
+      "__objc_classname": {
+        "segment": "__TEXT",
+        "fileOffset": 802790656,
+        "endExclusive": 808397972,
+        "fullyInDeclaredRange": true
+      },
+      "__objc_methname": {
+        "segment": "__TEXT",
+        "fileOffset": 760980048,
+        "endExclusive": 802790652,
+        "fullyInDeclaredRange": true
+      },
+      "__objc_data": {
+        "segment": "__DATA",
+        "fileOffset": 991959328,
+        "endExclusive": 1005251864,
+        "fullyInDeclaredRange": false
+      }
+    },
+    "selectedObjCClasses": [
+      {
+        "class": "AWEUIListTableViewCell",
+        "classVM": "0x3B7655E8",
+        "superclassSlotVM": "0x3B7655F0",
+        "kind": "bind",
+        "superclass": "UITableViewCell",
+        "importedByAWESearchFramework": true
+      },
+      {
+        "class": "AWEBaseController",
+        "classVM": "0x3B79CB10",
+        "superclassSlotVM": "0x3B79CB18",
+        "kind": "bind",
+        "superclass": "NSObject",
+        "importedByAWESearchFramework": true
+      },
+      {
+        "class": "AWEDCFeedBaseCell",
+        "classVM": "0x3B7A0918",
+        "superclassSlotVM": "0x3B7A0920",
+        "kind": "bind",
+        "superclass": "UICollectionViewCell",
+        "importedByAWESearchFramework": true
+      },
+      {
+        "class": "AWEDCFeedBaseController",
+        "classVM": "0x3B7A0B20",
+        "superclassSlotVM": "0x3B7A0B28",
+        "kind": "rebase",
+        "superclass": "AWEBaseController",
+        "importedByAWESearchFramework": true
+      },
+      {
+        "class": "AWEAwemeFeedBaseController",
+        "classVM": "0x3B7FA4E0",
+        "superclassSlotVM": "0x3B7FA4E8",
+        "kind": "rebase",
+        "superclass": "AWEBaseController",
+        "importedByAWESearchFramework": true
+      },
+      {
+        "class": "AWESlidingScrollView",
+        "classVM": "0x3B7FBE30",
+        "superclassSlotVM": "0x3B7FBE38",
+        "kind": "bind",
+        "superclass": "UIScrollView",
+        "importedByAWESearchFramework": true
+      },
+      {
+        "class": "AWEModernFeedCellManager",
+        "classVM": "0x3BAEA858",
+        "superclassSlotVM": "0x3BAEA860",
+        "kind": "bind",
+        "superclass": "NSObject",
+        "importedByAWESearchFramework": true
+      },
+      {
+        "class": "AWEDPlayerFeedPlayerViewController",
+        "classVM": "0x3BAED288",
+        "superclassSlotVM": "0x3BAED290",
+        "kind": "bind",
+        "superclass": "UIViewController",
+        "importedByAWESearchFramework": true
+      },
+      {
+        "class": "AWEPlayVideoViewController",
+        "classVM": "0x3BAF62E8",
+        "superclassSlotVM": "0x3BAF62F0",
+        "kind": "bind",
+        "superclass": "UIViewController",
+        "importedByAWESearchFramework": true
+      }
+    ]
+  },
+  "AWESearchFramework": {
+    "slidingScrollViewFixups": [
+      "__DATA __objc_classrefs 0x01A28700 bind AwemeCore/_OBJC_CLASS_$_AWESlidingScrollView",
+      "__DATA __objc_data 0x01A5D250 bind AwemeCore/_OBJC_CLASS_$_AWESlidingScrollView",
+      "__DATA __objc_data 0x01A5D278 bind AwemeCore/_OBJC_METACLASS_$_AWESlidingScrollView"
+    ]
+  },
+  "files": {
+    "AWEPerformanceReversal.json": {
+      "selectedValues": {
+        "is_feed_load_cache_v3": 0,
+        "optimize_feed_get_current_index": 0,
+        "optimize_play_flow": 0,
+        "feed_detail_play_optimize_type": 0,
+        "feed_play_optimize_type": 0,
+        "feed_play_optimize_support_all_scene": 0,
+        "feed_play_cost_cut": 0,
+        "enable_ttplayer_cancel_group_fix": 0,
+        "ttplayer_post_prepare_msg_config": {
+          "enable": 0,
+          "enable_first_video": 0
+        },
+        "video_feed_optimize_config": {
+          "select_once": 0,
+          "change_optimize": 0,
+          "use_update_config": 0,
+          "bitrate_select_safe_rw": 1,
+          "ban_cancel_when_complete": 0,
+          "ban_preload_when_complete": 0,
+          "preload_after_load_more": 0,
+          "preload_after_init_refresh": 0
+        },
+        "optimize_re_create_player_code": 0,
+        "enable_refresh_with_unconsumed_videos": 0,
+        "refresh_with_unconsumed_videos_loadmore_count": 3
+      },
+      "optimize_play_flow_occurrences": 2
+    },
+    "jato_preload_cls.json": {
+      "initializeCount": 112,
+      "zeroBasedPositions": {
+        "UITableViewCell": 0,
+        "UITableView": 1,
+        "AWEHPHomeContainerViewControllerManager": 56,
+        "AWEPerfLoadRequest": 58,
+        "AWEPerfLoadVideo": 59,
+        "AWEPerfLoadImage": 60,
+        "UITableViewCellLayoutManager": 69,
+        "UICollectionViewData": 75
+      }
+    },
+    "AWETrackerAssets-zstd.bundle/vdouyin_20260721.dict": {
+      "tokenByteOffsets": {
+        "AWEFeedRootViewController": [
+          120636
+        ],
+        "AWEFeedCellViewController": [
+          59577,
+          59731
+        ],
+        "AWEAwemeDetailTableViewController": [
+          49708
+        ],
+        "VideoPlayerViewClicked": [
+          59544
+        ],
+        "user_scroll_velocity": [
+          77233,
+          119644,
+          196175
+        ],
+        "is_scroll_back": [
+          23533
+        ],
+        "feed_thermal_level": [
+          103156
+        ],
+        "feed_preload_task_statistics": [
+          186724
+        ],
+        "feed_quality_monitor": [
+          167524
+        ]
+      }
+    },
+    "AWESearchCommonImpl.bundle/search_cards_configuration_list.plist": {
+      "62.className": "AWEModernFeedVideoCellController"
+    },
+    "AWEBaseModel.bundle/AWEAwemePreloadModel.json": {
+      "commentPreloadTime.keyPath": "comment"
+    }
+  }
+}

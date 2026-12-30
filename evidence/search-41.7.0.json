@@ -1,0 +1,92 @@
+{
+  "app": {
+    "CFBundleIdentifier": "com.ss.iphone.ugc.Aweme",
+    "CFBundleShortVersionString": "41.7.0",
+    "CFBundleVersion": "417015"
+  },
+  "pathsRelativeTo": "Payload/Aweme.app/",
+  "sha256": {
+    "Frameworks/AwemeCore.framework/AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82",
+    "Frameworks/AWESearchFramework.framework/AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892"
+  },
+  "searchToCore": {
+    "uniqueImportsFromCore": 2897,
+    "exactExportMatches": 2897,
+    "objcClassNames": 1137,
+    "caseSensitiveSubstringCounts": {
+      "Player": 20,
+      "Feed": 34,
+      "Lynx": 32,
+      "Video": 41,
+      "Comment": 25,
+      "Camera": 5,
+      "Live": 14,
+      "Publish": 4
+    },
+    "uniqueImportNamesByLinkedAppFramework": {
+      "AwemeCore": 2897,
+      "RTCLive": 0,
+      "RTCLiveNICOExtension": 0,
+      "RTCLiveScreenCapturer": 0,
+      "StreamCore": 0,
+      "TTFFmpeg": 0,
+      "boringssl": 0,
+      "byteaudio": 0,
+      "bytevc0": 0,
+      "bytevc1enc": 0,
+      "libvcn": 0
+    },
+    "selectedClassReferences": [
+      {
+        "symbol": "_OBJC_CLASS_$_AWEDPlayerSearchSceneManager",
+        "coreExportOffset": "0x3B9A5E20",
+        "searchImportOrdinal": "0x08F6"
+      },
+      {
+        "symbol": "_OBJC_CLASS_$_AWEDPlayerFeedPlayerViewController",
+        "coreExportOffset": "0x3BAED288",
+        "searchImportOrdinal": "0x0B29"
+      },
+      {
+        "symbol": "_OBJC_CLASS_$_AWEModernFeedCellManager",
+        "coreExportOffset": "0x3BAEA858",
+        "searchImportOrdinal": "0x08B6"
+      },
+      {
+        "symbol": "_OBJC_CLASS_$_AWEPlayVideoStatusChecker",
+        "coreExportOffset": "0x3BAF6068",
+        "searchImportOrdinal": "0x08D4"
+      },
+      {
+        "symbol": "_OBJC_CLASS_$_AWECommentPanelParams",
+        "coreExportOffset": "0x3B7743B8",
+        "searchImportOrdinal": "0x091C"
+      },
+      {
+        "symbol": "_OBJC_CLASS_$_LynxView",
+        "coreExportOffset": "0x3BE2C0E8",
+        "searchImportOrdinal": "0x0901"
+      },
+      {
+        "symbol": "_OBJC_CLASS_$_LynxTemplateData",
+        "coreExportOffset": "0x3BE2A1F8",
+        "searchImportOrdinal": "0x0A07"
+      },
+      {
+        "symbol": "_OBJC_CLASS_$_AWELiveStreamURLModel",
+        "coreExportOffset": "0x3B8C0E60",
+        "searchImportOrdinal": "0x0A99"
+      },
+      {
+        "symbol": "_OBJC_CLASS_$_APCDTOCameraComposer",
+        "coreExportOffset": "0x3B93F580",
+        "searchImportOrdinal": "0x0972"
+      },
+      {
+        "symbol": "_OBJC_CLASS_$_APCDTOPublishComposer",
+        "coreExportOffset": "0x3B941420",
+        "searchImportOrdinal": "0x0C94"
+      }
+    ]
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "unit": "ms",
+  "origin": "App.init",
+  "medians": {
+    "layout": {
+      "appeared": 164.5,
+      "bound": 99.0,
+      "motion": 267.0,
+      "play": 165.5,
+      "prepare": 99.0,
+      "ready": 203.5,
+      "scene": 21.5,
+      "motionMinusAppeared": 109.5
+    },
+    "late": {
+      "appeared": 155.5,
+      "bound": 98.5,
+      "motion": 270.0,
+      "play": 158.5,
+      "prepare": 158.0,
+      "ready": 206.0,
+      "scene": 22.0,
+      "motionMinusAppeared": 113.5
+    }
+  },
+  "samples": [
+    {
+      "mode": "layout",
+      "ms": {
+        "appeared": 197,
+        "bound": 122,
+        "motion": 311,
+        "play": 199,
+        "prepare": 123,
+        "ready": 247,
+        "scene": 28
+      }
+    },
+    {
+      "mode": "late",
+      "ms": {
+        "appeared": 155,
+        "bound": 97,
+        "motion": 270,
+        "play": 158,
+        "prepare": 157,
+        "ready": 204,
+        "scene": 21
+      }
+    },
+    {
+      "mode": "late",
+      "ms": {
+        "appeared": 156,
+        "bound": 98,
+        "motion": 270,
+        "play": 159,
+        "prepare": 159,
+        "ready": 207,
+        "scene": 22
+      }
+    },
+    {
+      "mode": "layout",
+      "ms": {
+        "appeared": 154,
+        "bound": 98,
+        "motion": 263,
+        "play": 156,
+        "prepare": 98,
+        "ready": 200,
+        "scene": 21
+      }
+    },
+    {
+      "mode": "layout",
+      "ms": {
+        "appeared": 157,
+        "bound": 100,
+        "motion": 267,
+        "play": 159,
+        "prepare": 100,
+        "ready": 205,
+        "scene": 23
+      }
+    },
+    {
+      "mode": "late",
+      "ms": {
+        "appeared": 155,
+        "bound": 98,
+        "motion": 266,
+        "play": 158,
+        "prepare": 157,
+        "ready": 205,
+        "scene": 23
+      }
+    },
+    {
+      "mode": "late",
+      "ms": {
+        "appeared": 154,
+        "bound": 97,
+        "motion": 267,
+        "play": 157,
+        "prepare": 156,
+        "ready": 205,
+        "scene": 22
+      }
+    },
+    {
+      "mode": "layout",
+      "ms": {
+        "appeared": 161,
+        "bound": 97,
+        "motion": 264,
+        "play": 161,
+        "prepare": 98,
+        "ready": 201,
+        "scene": 21
+      }
+    },
+    {
+      "mode": "layout",
+      "ms": {
+        "appeared": 168,
+        "bound": 104,
+        "motion": 282,
+        "play": 170,
+        "prepare": 104,
+        "ready": 219,
+        "scene": 22
+      }
+    },
+    {
+      "mode": "late",
+      "ms": {
+        "appeared": 163,
+        "bound": 104,
+        "motion": 278,
+        "play": 166,
+        "prepare": 165,
+        "ready": 214,
+        "scene": 23
+      }
+    },
+    {
+      "mode": "late",
+      "ms": {
+        "appeared": 157,
+        "bound": 100,
+        "motion": 270,
+        "play": 160,
+        "prepare": 159,
+        "ready": 207,
+        "scene": 22
+      }
+    },
+    {
+      "mode": "layout",
+      "ms": {
+        "appeared": 194,
+        "bound": 98,
+        "motion": 267,
+        "play": 194,
+        "prepare": 98,
+        "ready": 202,
+        "scene": 21
+      }
+    },
+    {
+      "mode": "layout",
+      "ms": {
+        "appeared": 161,
+        "bound": 97,
+        "motion": 263,
+        "play": 161,
+        "prepare": 98,
+        "ready": 202,
+        "scene": 21
+      }
+    },
+    {
+      "mode": "late",
+      "ms": {
+        "appeared": 157,
+        "bound": 100,
+        "motion": 271,
+        "play": 160,
+        "prepare": 159,
+        "ready": 208,
+        "scene": 22
+      }
+    },
+    {
+      "mode": "late",
+      "ms": {
+        "appeared": 155,
+        "bound": 99,
+        "motion": 268,
+        "play": 157,
+        "prepare": 157,
+        "ready": 205,
+        "scene": 22
+      }
+    },
+    {
+      "mode": "layout",
+      "ms": {
+        "appeared": 168,
+        "bound": 104,
+        "motion": 282,
+        "play": 171,
+        "prepare": 105,
+        "ready": 218,
+        "scene": 22
+      }
+    }
+  ]
+}

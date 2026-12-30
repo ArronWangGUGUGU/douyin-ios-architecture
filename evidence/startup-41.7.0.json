@@ -1,0 +1,90 @@
+{
+  "app": {
+    "CFBundleIdentifier": "com.ss.iphone.ugc.Aweme",
+    "CFBundleShortVersionString": "41.7.0",
+    "CFBundleVersion": "417015"
+  },
+  "launchStoryboard": "Launch Screen",
+  "scene": {
+    "UISceneConfigurationName": "Main",
+    "UISceneDelegateClassName": "SceneDelegate"
+  },
+  "sha256": {
+    "Aweme": "5376b36eda82161e75a000567af8c042c1815468bf68cc64af4a3999fef599f9",
+    "Frameworks/AwemeCore.framework/AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82",
+    "Frameworks/AAAWELoadManager.framework/AAAWELoadManager": "1d04532c691eb89dddfef60fd54b0f3afc2e74de4509ee277d02c51ea9cb88b6",
+    "Frameworks/AWESearchFramework.framework/AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892"
+  },
+  "executable": {
+    "entryoff": 31948,
+    "cryptoff": 16384,
+    "cryptsize": 114688,
+    "cryptid": 1
+  },
+  "bindings": [
+    {
+      "consumer": "Aweme",
+      "importRow": "0x0075  _awemeMain  (from AwemeCore)",
+      "providerOffset": "0x2101E5C8"
+    },
+    {
+      "consumer": "AwemeCore",
+      "importRow": "0x29C0  _OBJC_CLASS_$_AAAWELoadManager  (from AAAWELoadManager)",
+      "providerOffset": "0x000090E0"
+    },
+    {
+      "consumer": "AWESearchFramework",
+      "importRow": "0x03BD  _HTSBootRunFeedReady  (from AwemeCore)",
+      "providerOffset": "0x211CC6FC"
+    },
+    {
+      "consumer": "AWESearchFramework",
+      "importRow": "0x0946  _OBJC_CLASS_$_AWEStartUpManager  (from AwemeCore)",
+      "providerOffset": "0x3B8207F8"
+    },
+    {
+      "consumer": "AWESearchFramework",
+      "importRow": "0x0B33  _OBJC_CLASS_$_AWELaunchMetric  (from AwemeCore)",
+      "providerOffset": "0x3B2AA658"
+    }
+  ],
+  "coreUIKitImport": "0x16A1  _UIApplicationMain [weak-import] (from UIKit)",
+  "swiftStartupExports": {
+    "total": 1047,
+    "baseNames": 524,
+    "pairs": 523,
+    "unpaired": [
+      "_AWESwiftStartup.SwiftInfraSetup"
+    ],
+    "baseEndingCaCABTestRegister": 411
+  },
+  "AWEPerformanceReversal.json": {
+    "is_feed_load_cache_v3": 0,
+    "feed_play_cost_cut": 0,
+    "feed_play_optimize_type": 0
+  },
+  "dictionaryTokenByteOffsets": {
+    "AWETrackerAssets-zstd.bundle/vdouyin_20260721.dict": {
+      "cold_launch_duration": [
+        120354
+      ],
+      "is_first_video_in_feed": [
+        200477
+      ],
+      "duration_first_video_package": [
+        90690,
+        167646
+      ],
+      "duration_first_video_decode": [
+        90654,
+        124895
+      ],
+      "first_video_frame_decode_end": [
+        20582
+      ],
+      "first_frame_render_end": [
+        20520
+      ]
+    }
+  }
+}
