@@ -1,0 +1,51 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82",
+    "TTFFmpeg": "a0cd9316eb4913847eab66d6c450a6d241da4be39eef91d5c167d0d186b4127d"
+  },
+  "core": {
+    "_CMSyncConvertTime": {
+      "provider": "CoreMedia"
+    },
+    "_CMTimebaseGetRate": {
+      "provider": "CoreMedia"
+    },
+    "_CMTimebaseGetTime": {
+      "provider": "CoreMedia"
+    },
+    "_CMTimebaseSetRate": {
+      "provider": "CoreMedia"
+    },
+    "_CMTimebaseSetTime": {
+      "provider": "CoreMedia"
+    },
+    "_av_frame_get_best_effort_timestamp": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0019C36C"
+    },
+    "_av_gettime_relative": {
+      "provider": "TTFFmpeg",
+      "offset": "0x001A8844"
+    },
+    "_OBJC_CLASS_$_CADisplayLink": {
+      "provider": "QuartzCore"
+    },
+    "_OBJC_CLASS_$_AVSampleBufferDisplayLayer": {
+      "provider": "AVFoundation"
+    },
+    "_OBJC_CLASS_$_AVPlayerItemVideoOutput": {
+      "provider": "AVFoundation"
+    }
+  },
+  "dictionary": {
+    "path": "AWETrackerAssets-zstd.bundle/vdouyin_20260721.dict",
+    "sha256": "db40242597c3463d50c43842ba0a2d9eb9e5839b6f55350e40b42d4b27656518",
+    "firstByteOffsets": {
+      "stall_drop_frame": 40915,
+      "stall_ui_count": 100062,
+      "stall_video_count": 100080
+    }
+  }
+}

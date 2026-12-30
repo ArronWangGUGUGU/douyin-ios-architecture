@@ -59,6 +59,7 @@
 | [46 · 解封装与 Packet 环形队列](docs/packet-queue-41.7.0.md) | 为什么文件已经读完，画面还少了两帧？ | [包内证据](evidence/packet-queue-41.7.0.json)与[libavformat 与 libavcodec 实验](examples/Architecture/PacketQueue.c) |
 | [47 · VideoToolbox 硬解与控制标记](docs/vt-decode-41.7.0.md) | 第一份样本没有视频字节，怎样确认硬解真的工作？ | [包内证据](evidence/vt-decode-41.7.0.json)与[225 帧硬件解码实验](examples/Architecture/VTDecode.swift) |
 | [48 · 音频缓冲与主时钟](docs/audio-master-41.7.0.md) | 同样的 100 毫秒静音，视频应该继续走吗？ | [包内证据](evidence/audio-master-41.7.0.json)与[六轮离线音频渲染](examples/Architecture/AudioMaster.swift) |
+| [49 · 视频帧调度与追帧策略](docs/frame-pacing-41.7.0.md) | 断供 200 ms 后该显示第 10 帧还是第 15 帧？ | [包内证据](evidence/frame-pacing-41.7.0.json)与[时间戳回放](examples/Architecture/FramePacing.py) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 
