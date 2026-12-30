@@ -1,0 +1,50 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82"
+  },
+  "search": {
+    "_OBJC_CLASS_$_IESVideoBSController": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5CB5A0"
+    },
+    "_OBJC_CLASS_$_IESVideoBSNetworkProfiler": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5CB870"
+    },
+    "_OBJC_CLASS_$_IESVideoPreloader": {
+      "provider": "AwemeCore",
+      "offset": "0x3BAF81B0"
+    },
+    "_OBJC_CLASS_$_AWEVideoBSModel": {
+      "provider": "AwemeCore",
+      "offset": "0x3B751250"
+    },
+    "_OBJC_CLASS_$_AWEDPlayerVideoConfig": {
+      "provider": "AwemeCore",
+      "offset": "0x3B7A9518"
+    }
+  },
+  "dictionary": {
+    "path": "AWETrackerAssets-zstd.bundle/vdouyin_20260721.dict",
+    "sha256": "db40242597c3463d50c43842ba0a2d9eb9e5839b6f55350e40b42d4b27656518",
+    "firstByteOffsets": {
+      "bitrate_select_records": 200056,
+      "client_bitrate_values": 32369,
+      "bandwidth_danger_factor": 105672,
+      "dimension_bitrate_filter": 32777,
+      "preload_resolution": 78333,
+      "selected_video_quality_final": 61476,
+      "switch_resolution_c": 74605
+    }
+  },
+  "configuration": {
+    "path": "AWEPerformanceReversal.json",
+    "sha256": "f1fe530e925a5fc27a054cec52da2436d7a2f060aba0ee3acc7ba68366ebff66",
+    "video_feed_optimize_config": {
+      "bitrate_select_safe_rw": 1
+    }
+  }
+}
