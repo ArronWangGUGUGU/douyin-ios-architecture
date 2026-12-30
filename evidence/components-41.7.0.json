@@ -1,0 +1,539 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "Aweme": "5376b36eda82161e75a000567af8c042c1815468bf68cc64af4a3999fef599f9",
+    "AAAWELoadManager": "1d04532c691eb89dddfef60fd54b0f3afc2e74de4509ee277d02c51ea9cb88b6",
+    "AWEExtensionsFramework": "4235c7fada0d2488d876d489f8c9d13629b5c0133e3e653773e994ad806ab76d",
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892",
+    "AudioXAAC": "94452d338c5ad36cc1eb55d458459a0f289d01d3814ae38944fec036046e9b04",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82",
+    "ByteRtsEngineKit": "0576b4e84ff728a17808de080aa9225ad89caef6995cfc7316111e9134a8c78f",
+    "EffectSDKFramework": "7c82f2f428eb689a765b95f54ac3cd103b382934e2173fe5b286174c1acb6998",
+    "OmniStream": "c870ec3c6c102f86c07b7707a989a7abc07e7e7ee64ae532cde9e19ccf67e8b3",
+    "RTCLive": "a3e20e9609f6e964c89b354b3a03bf3910e835df59fac8d71c86756d3bbfa536",
+    "RTCLiveNICOExtension": "1f762a3dc8a73cd9db251944018b5eee9defb2550ef2d60dd1b56edf27581a82",
+    "RTCLiveScreenCapturer": "3777dbbd48c169501fe06177896d084361aaeec9363b89961911a817e5369b3f",
+    "StreamCore": "2d837da708e6b2b3f28acae87de679bbe31ee09d61c3ed8549422838dd4f8ff7",
+    "TTFFmpeg": "a0cd9316eb4913847eab66d6c450a6d241da4be39eef91d5c167d0d186b4127d",
+    "TXStartSDK": "9d6ba6bf1d834364c9b3c78fa135ada15cedc1d0872d5ac358fbb0390c98e228",
+    "boringssl": "8199ffec97977a32166a6bf155192ba02107e490749cbb3b460ae6dd10150292",
+    "byteaudio": "fcf96388ef180aa1c80226f788ee7340879d4a92b5d4e2613be236f303f2396c",
+    "bytevc0": "463522f37b1953864690119242662a9e1a0cf6d0959a102551d5c33840cd1550",
+    "bytevc1enc": "3a82f97845215cd37aed474ae7cd957f13330293587b73b554206a6b061a5076",
+    "isecgm": "2a612905d3a6a224dfbfded18ace463e8a9f8be7f2e2485965018082f4b755b0",
+    "libvcn": "f77a9a4493ec1dc325c5d5858bf2b0e3066da631176fb485fff5c94bb3fea2f3",
+    "nativeserver": "324d173360a8d6771f1ff0d7beeb8e9dfd825cfc0390b4c150fe1bc07a6f9231",
+    "AWEVideoWidget": "981af9f79ba593ff6cfc53348dca4ddc786a20997cc82e4c872500198fbbb729",
+    "AwemeBroadcastExtension": "571b4156345ad5d56a9d62f680e64bb8bb81f2b77c03df3ea6cab08b778f3d06",
+    "AwemeDYShareExtension": "60168a072a690b68521d2b3a9d0ef15b29d7db6eafe7e6d1ca83a8a22bd13f27",
+    "AwemeNotificationService": "6561bae90d75c0f70a24d15093495daf8c21414df9c927a2baa5abc4355bf463",
+    "AwemeSiriExtension": "382834084f39693a1ae759adeeb0e354dcd099d5b995d8d9143b39b1fe662d00",
+    "AwemeVideoNotification": "712ba9e28810313e044b34ecc1fa6eee126958da84df2ef86773d876b5b282a8",
+    "AwemeWidgetExtension": "5dd0505107df29c4d5ff776a2ee4d989bf9f0cd7bd45533d2db5890b437094f5",
+    "AwemeWidgetIntentsExtension": "bd4d344432d3fbecc716192ac41be38f6f94e46b56ac25fe3c69f6457880df8d"
+  },
+  "edges": [
+    {
+      "consumer": "AWEExtensionsFramework",
+      "provider": "boringssl",
+      "declared": true,
+      "imports": 42,
+      "matched": 42
+    },
+    {
+      "consumer": "AWESearchFramework",
+      "provider": "AwemeCore",
+      "declared": true,
+      "imports": 2897,
+      "matched": 2897
+    },
+    {
+      "consumer": "AWESearchFramework",
+      "provider": "RTCLive",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "AWESearchFramework",
+      "provider": "RTCLiveNICOExtension",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "AWESearchFramework",
+      "provider": "RTCLiveScreenCapturer",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "AWESearchFramework",
+      "provider": "StreamCore",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "AWESearchFramework",
+      "provider": "TTFFmpeg",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "AWESearchFramework",
+      "provider": "boringssl",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "AWESearchFramework",
+      "provider": "byteaudio",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "AWESearchFramework",
+      "provider": "bytevc0",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "AWESearchFramework",
+      "provider": "bytevc1enc",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "AWESearchFramework",
+      "provider": "libvcn",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "AWEVideoWidget",
+      "provider": "AWEExtensionsFramework",
+      "declared": true,
+      "imports": 12,
+      "matched": 12
+    },
+    {
+      "consumer": "AWEVideoWidget",
+      "provider": "boringssl",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "Aweme",
+      "provider": "AwemeCore",
+      "declared": true,
+      "imports": 11,
+      "matched": 11
+    },
+    {
+      "consumer": "AwemeBroadcastExtension",
+      "provider": "RTCLiveScreenCapturer",
+      "declared": true,
+      "imports": 1,
+      "matched": 1
+    },
+    {
+      "consumer": "AwemeBroadcastExtension",
+      "provider": "StreamCore",
+      "declared": true,
+      "imports": 3,
+      "matched": 3
+    },
+    {
+      "consumer": "AwemeBroadcastExtension",
+      "provider": "TTFFmpeg",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "AwemeBroadcastExtension",
+      "provider": "boringssl",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "AwemeCore",
+      "provider": "AAAWELoadManager",
+      "declared": true,
+      "imports": 1,
+      "matched": 1
+    },
+    {
+      "consumer": "AwemeCore",
+      "provider": "AudioXAAC",
+      "declared": true,
+      "imports": 5,
+      "matched": 5
+    },
+    {
+      "consumer": "AwemeCore",
+      "provider": "ByteRtsEngineKit",
+      "declared": true,
+      "imports": 10,
+      "matched": 10
+    },
+    {
+      "consumer": "AwemeCore",
+      "provider": "OmniStream",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "AwemeCore",
+      "provider": "RTCLive",
+      "declared": true,
+      "imports": 93,
+      "matched": 93
+    },
+    {
+      "consumer": "AwemeCore",
+      "provider": "RTCLiveNICOExtension",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "AwemeCore",
+      "provider": "RTCLiveScreenCapturer",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "AwemeCore",
+      "provider": "StreamCore",
+      "declared": true,
+      "imports": 132,
+      "matched": 132
+    },
+    {
+      "consumer": "AwemeCore",
+      "provider": "TTFFmpeg",
+      "declared": true,
+      "imports": 302,
+      "matched": 302
+    },
+    {
+      "consumer": "AwemeCore",
+      "provider": "TXStartSDK",
+      "declared": true,
+      "imports": 2,
+      "matched": 2
+    },
+    {
+      "consumer": "AwemeCore",
+      "provider": "boringssl",
+      "declared": true,
+      "imports": 521,
+      "matched": 521
+    },
+    {
+      "consumer": "AwemeCore",
+      "provider": "byteaudio",
+      "declared": true,
+      "imports": 22,
+      "matched": 22
+    },
+    {
+      "consumer": "AwemeCore",
+      "provider": "bytevc0",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "AwemeCore",
+      "provider": "bytevc1enc",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "AwemeCore",
+      "provider": "isecgm",
+      "declared": true,
+      "imports": 1,
+      "matched": 1
+    },
+    {
+      "consumer": "AwemeCore",
+      "provider": "libvcn",
+      "declared": true,
+      "imports": 77,
+      "matched": 77
+    },
+    {
+      "consumer": "AwemeCore",
+      "provider": "nativeserver",
+      "declared": true,
+      "imports": 8,
+      "matched": 8
+    },
+    {
+      "consumer": "AwemeDYShareExtension",
+      "provider": "AWEExtensionsFramework",
+      "declared": true,
+      "imports": 3,
+      "matched": 3
+    },
+    {
+      "consumer": "AwemeNotificationService",
+      "provider": "AWEExtensionsFramework",
+      "declared": true,
+      "imports": 13,
+      "matched": 13
+    },
+    {
+      "consumer": "AwemeVideoNotification",
+      "provider": "AWEExtensionsFramework",
+      "declared": true,
+      "imports": 7,
+      "matched": 7
+    },
+    {
+      "consumer": "AwemeWidgetExtension",
+      "provider": "AWEExtensionsFramework",
+      "declared": true,
+      "imports": 150,
+      "matched": 150
+    },
+    {
+      "consumer": "AwemeWidgetIntentsExtension",
+      "provider": "AWEExtensionsFramework",
+      "declared": true,
+      "imports": 5,
+      "matched": 5
+    },
+    {
+      "consumer": "ByteRtsEngineKit",
+      "provider": "TTFFmpeg",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "ByteRtsEngineKit",
+      "provider": "boringssl",
+      "declared": true,
+      "imports": 160,
+      "matched": 160
+    },
+    {
+      "consumer": "EffectSDKFramework",
+      "provider": "AwemeCore",
+      "declared": true,
+      "imports": 1178,
+      "matched": 1178
+    },
+    {
+      "consumer": "EffectSDKFramework",
+      "provider": "TTFFmpeg",
+      "declared": true,
+      "imports": 36,
+      "matched": 36
+    },
+    {
+      "consumer": "EffectSDKFramework",
+      "provider": "boringssl",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "OmniStream",
+      "provider": "TTFFmpeg",
+      "declared": true,
+      "imports": 12,
+      "matched": 12
+    },
+    {
+      "consumer": "OmniStream",
+      "provider": "boringssl",
+      "declared": true,
+      "imports": 172,
+      "matched": 172
+    },
+    {
+      "consumer": "OmniStream",
+      "provider": "bytevc0",
+      "declared": true,
+      "imports": 6,
+      "matched": 6
+    },
+    {
+      "consumer": "OmniStream",
+      "provider": "bytevc1enc",
+      "declared": true,
+      "imports": 10,
+      "matched": 10
+    },
+    {
+      "consumer": "RTCLive",
+      "provider": "StreamCore",
+      "declared": true,
+      "imports": 427,
+      "matched": 427
+    },
+    {
+      "consumer": "RTCLive",
+      "provider": "TTFFmpeg",
+      "declared": true,
+      "imports": 32,
+      "matched": 32
+    },
+    {
+      "consumer": "RTCLive",
+      "provider": "boringssl",
+      "declared": true,
+      "imports": 194,
+      "matched": 194
+    },
+    {
+      "consumer": "RTCLive",
+      "provider": "byteaudio",
+      "declared": true,
+      "imports": 42,
+      "matched": 42
+    },
+    {
+      "consumer": "RTCLive",
+      "provider": "bytevc0",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "RTCLive",
+      "provider": "bytevc1enc",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "RTCLiveScreenCapturer",
+      "provider": "StreamCore",
+      "declared": true,
+      "imports": 81,
+      "matched": 81
+    },
+    {
+      "consumer": "RTCLiveScreenCapturer",
+      "provider": "TTFFmpeg",
+      "declared": true,
+      "imports": 3,
+      "matched": 3
+    },
+    {
+      "consumer": "RTCLiveScreenCapturer",
+      "provider": "boringssl",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "RTCLiveScreenCapturer",
+      "provider": "bytevc0",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "RTCLiveScreenCapturer",
+      "provider": "bytevc1enc",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "StreamCore",
+      "provider": "boringssl",
+      "declared": true,
+      "imports": 47,
+      "matched": 47
+    },
+    {
+      "consumer": "TTFFmpeg",
+      "provider": "boringssl",
+      "declared": true,
+      "imports": 53,
+      "matched": 53
+    },
+    {
+      "consumer": "byteaudio",
+      "provider": "StreamCore",
+      "declared": true,
+      "imports": 188,
+      "matched": 188
+    },
+    {
+      "consumer": "byteaudio",
+      "provider": "TTFFmpeg",
+      "declared": true,
+      "imports": 0,
+      "matched": 0
+    },
+    {
+      "consumer": "byteaudio",
+      "provider": "boringssl",
+      "declared": true,
+      "imports": 7,
+      "matched": 7
+    },
+    {
+      "consumer": "libvcn",
+      "provider": "boringssl",
+      "declared": true,
+      "imports": 65,
+      "matched": 65
+    }
+  ],
+  "shared": {
+    "AWEExtensionsFramework": {
+      "consumers": 6,
+      "distinct": 176,
+      "reused": 8
+    },
+    "AwemeCore": {
+      "consumers": 3,
+      "distinct": 4086,
+      "reused": 0
+    },
+    "StreamCore": {
+      "consumers": 5,
+      "distinct": 477,
+      "reused": 217
+    },
+    "TTFFmpeg": {
+      "consumers": 5,
+      "distinct": 302,
+      "reused": 58
+    },
+    "boringssl": {
+      "consumers": 9,
+      "distinct": 604,
+      "reused": 294
+    },
+    "byteaudio": {
+      "consumers": 2,
+      "distinct": 57,
+      "reused": 7
+    }
+  }
+}

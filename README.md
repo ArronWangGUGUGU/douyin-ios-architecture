@@ -26,6 +26,7 @@
 | [13 · Lynx 模板与 Gecko 资源选择](docs/lynx-41.7.0.md) | 两个包的渠道名完全相同，能否互换？ | [清单盘点](evidence/gecko-41.7.0.json)、[归档对比](evidence/lynx-41.7.0.json)与[扫描脚本](examples/Architecture/GeckoInventory.py) |
 | [14 · 拍摄、特效、剪辑与发布](docs/studio-41.7.0.md) | 导出成功、上传完成和作品发布有什么区别？ | [创作接口](evidence/studio-41.7.0.json)、[时间线实验](examples/Architecture/Studio.py)与[成片](examples/Architecture/studio-demo.mp4) |
 | [15 · 直播、连麦和屏幕广播](docs/live-41.7.0.md) | 进房为何要等关键帧，声音和画面由谁接管？ | [四个二进制的引用矩阵](evidence/live-41.7.0.json)与 [UDP 音视频回环](examples/Architecture/LiveJoin.py) |
+| [16 · 业务组件化与核心库边界](docs/components-41.7.0.md) | 三个模块都依赖 AwemeCore，导入名有多少重合？ | [包内证据](evidence/components-41.7.0.json)与[30 个二进制的扫描脚本](examples/Architecture/Components.py) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 
