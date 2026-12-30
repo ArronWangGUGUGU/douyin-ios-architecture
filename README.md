@@ -52,6 +52,7 @@
 | [39 · 离线资源的三层去重统计](docs/package-reuse-41.7.0.md) | 拆开 116 份内置资源包后，多少内容真的相同？ | [包内证据](evidence/package-reuse-41.7.0.json)与[嵌套归档扫描](examples/Architecture/PackageReuse.py) |
 | [40 · 增量组装、原子切换与回滚](docs/resource-switch-41.7.0.md) | 安装中断后旧页面和新页面各读到哪一版？ | [包内证据](evidence/resource-switch-41.7.0.json)与[五组子进程故障回放](examples/Architecture/SwitchPackage.py) |
 | [41 · KMP 与 Compose 资源变体](docs/compose-41.7.0.md) | 同名、同主题、同密度的图标也可能取错吗？ | [包内证据](evidence/compose-41.7.0.json)与[资源扫描与变体选择](examples/Architecture/ComposeInventory.py) |
+| [42 · KMP 启动入口与 iOS 宿主通知](docs/kmp-bridge-41.7.0.md) | 任务事件重复、延迟或错过订阅时，宿主应怎样处理？ | [包内证据](evidence/kmp-bridge-41.7.0.json)与[Objective-C 与 Swift 编译实验](examples/Architecture/HostEvents.sh) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 
