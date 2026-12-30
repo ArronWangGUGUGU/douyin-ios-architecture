@@ -1,0 +1,110 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82"
+  },
+  "search": {
+    "_AWECommentCommonTrackEventEnterPersonalDetail": {
+      "provider": "AwemeCore",
+      "offset": "0x35742EE8"
+    },
+    "_UIScrollViewDecelerationRateFast": {
+      "provider": "UIKit"
+    },
+    "_OBJC_CLASS_$_UIScrollView": {
+      "provider": "UIKit"
+    },
+    "_OBJC_CLASS_$_AWEProfileFavoriteRawRequestConfig": {
+      "provider": "AwemeCore",
+      "offset": "0x3BAE1CA8"
+    },
+    "_OBJC_CLASS_$_AWESlidingScrollView": {
+      "provider": "AwemeCore",
+      "offset": "0x3B7FBE30"
+    },
+    "_OBJC_CLASS_$_DUXSlidingScrollView": {
+      "provider": "AwemeCore",
+      "offset": "0x3BB6B930"
+    }
+  },
+  "mock": {
+    "path": "AWEUserProfile.bundle/mock_profile_list.json",
+    "sha256": "2fe2a47b42ca97da3f22182b8779be03d5888e2774047c78899bb236ad944f43",
+    "items": 10,
+    "uniqueIDs": 10,
+    "dimensions": [
+      [
+        516,
+        684
+      ],
+      [
+        516,
+        388
+      ],
+      [
+        516,
+        388
+      ],
+      [
+        516,
+        388
+      ],
+      [
+        516,
+        388
+      ],
+      [
+        516,
+        388
+      ],
+      [
+        516,
+        388
+      ],
+      [
+        364,
+        368
+      ],
+      [
+        364,
+        368
+      ],
+      [
+        364,
+        368
+      ]
+    ]
+  },
+  "superclassSlots": {
+    "AWESlidingScrollView": {
+      "classVM": "0x3B7FBE30",
+      "slot": "0x3B7FBE38",
+      "kind": "bind",
+      "target": "UIKit/_OBJC_CLASS_$_UIScrollView",
+      "parent": "UIScrollView"
+    },
+    "AWESlidingTabbarView": {
+      "classVM": "0x3B7FBEF8",
+      "slot": "0x3B7FBF00",
+      "kind": "bind",
+      "target": "UIKit/_OBJC_CLASS_$_UIView",
+      "parent": "UIView"
+    },
+    "AWESearchSlidingTabbarView": {
+      "classVM": "0x3B9A84B8",
+      "slot": "0x3B9A84C0",
+      "kind": "rebase",
+      "target": "0x3B7FBEF8",
+      "parent": "AWESlidingTabbarView"
+    },
+    "DUXSlidingScrollView": {
+      "classVM": "0x3BB6B930",
+      "slot": "0x3BB6B938",
+      "kind": "bind",
+      "target": "UIKit/_OBJC_CLASS_$_UIScrollView",
+      "parent": "UIScrollView"
+    }
+  }
+}
