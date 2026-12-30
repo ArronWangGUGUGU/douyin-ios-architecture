@@ -1,0 +1,71 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82",
+    "TTFFmpeg": "a0cd9316eb4913847eab66d6c450a6d241da4be39eef91d5c167d0d186b4127d",
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892"
+  },
+  "core": {
+    "_NSURLSessionTaskPriorityHigh": {
+      "provider": "CFNetwork"
+    },
+    "_NSURLSessionTaskPriorityLow": {
+      "provider": "CFNetwork"
+    },
+    "_av_read_cache_timestamp": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0018F754"
+    },
+    "_avio_close_autorange": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0011C4E0"
+    },
+    "_avio_get_download_offset": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0011C518"
+    },
+    "_avio_read": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0011C998"
+    },
+    "_avio_read_partial": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0011CFC4"
+    },
+    "_avio_seek": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0011BF64"
+    },
+    "_avio_size": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0011C3F0"
+    }
+  },
+  "search": {
+    "_OBJC_CLASS_$_TTNetRequestLevelController": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5E8470"
+    },
+    "_OBJC_CLASS_$_IESVideoPreloader": {
+      "provider": "AwemeCore",
+      "offset": "0x3BAF81B0"
+    }
+  },
+  "config": {
+    "path": "AWEPerformanceReversal.json",
+    "sha256": "f1fe530e925a5fc27a054cec52da2436d7a2f060aba0ee3acc7ba68366ebff66",
+    "values": {
+      "enable_player_range": 0,
+      "video_feed_optimize_config.ban_preload_when_complete": 0
+    }
+  },
+  "dictionary": {
+    "path": "AWETrackerAssets-zstd.bundle/vdouyin_20260721.dict",
+    "sha256": "db40242597c3463d50c43842ba0a2d9eb9e5839b6f55350e40b42d4b27656518",
+    "firstByteOffsets": {
+      "max_mem_cache_size": 141537,
+      "min_cache_size_ahead_parse_hea": 105625
+    }
+  }
+}
