@@ -1,0 +1,51 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "formats": {
+    "zipPayload": 116,
+    "missing": 2
+  },
+  "outer": {
+    "entries": 116,
+    "unique": 111,
+    "groupsWithCopies": 1,
+    "expandedBytes": 73039695,
+    "duplicateBytes": 5040
+  },
+  "archives": {
+    "entries": 116,
+    "unique": 111,
+    "groupsWithCopies": 1,
+    "expandedBytes": 505353288,
+    "duplicateBytes": 21155
+  },
+  "members": {
+    "entries": 2729,
+    "unique": 2635,
+    "groupsWithCopies": 62,
+    "expandedBytes": 509618872,
+    "duplicateBytes": 7894427
+  },
+  "perPackage": {
+    "entries": 2729,
+    "unique": 2687,
+    "groupsWithCopies": 35,
+    "expandedBytes": 509618872,
+    "duplicateBytes": 2265764
+  },
+  "perScope": {
+    "entries": 2729,
+    "unique": 2654,
+    "groupsWithCopies": 53,
+    "expandedBytes": 509618872,
+    "duplicateBytes": 5602766
+  },
+  "sameRelativePath": {
+    "entries": 2729,
+    "unique": 2719,
+    "groupsWithCopies": 2,
+    "expandedBytes": 509618872,
+    "duplicateBytes": 16065
+  },
+  "pathsWithDifferentBytes": 3
+}

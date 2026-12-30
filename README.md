@@ -49,6 +49,7 @@
 | [36 · 端上重排与预加载交接](docs/rerank-41.7.0.md) | 模拟重排怎样避免换走当前视频或误收旧回调？ | [包内证据](evidence/rerank-41.7.0.json)与[156 种排列与任务回放](examples/Architecture/Rerank.py) |
 | [37 · 视频超分辨率的双分支计算图](docs/super-resolution-41.7.0.md) | 放大两倍时，为什么中间特征比权重更占空间？ | [包内证据](evidence/super-resolution-41.7.0.json)与[八层形状与存活区间分析](examples/Architecture/SuperResolution.py) |
 | [38 · Metal 纹理与缓冲池回收](docs/texture-queue-41.7.0.md) | GPU 完成并刷新缓存后，第四帧为什么仍拿不到缓冲？ | [包内证据](evidence/texture-queue-41.7.0.json)与[真实 GPU 读写与回收实验](examples/Architecture/TextureQueue.swift) |
+| [39 · 离线资源的三层去重统计](docs/package-reuse-41.7.0.md) | 拆开 116 份内置资源包后，多少内容真的相同？ | [包内证据](evidence/package-reuse-41.7.0.json)与[嵌套归档扫描](examples/Architecture/PackageReuse.py) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 
