@@ -1,0 +1,50 @@
+[
+  {
+    "gopFrames": 25,
+    "bytes": 454396,
+    "videoFrames": 100,
+    "audioFrames": 189,
+    "firstVideoMinusAudioMs": 21.33,
+    "keyframesMs": [
+      0,
+      1000,
+      2000,
+      3000
+    ],
+    "joinMs": [
+      100,
+      900,
+      1100,
+      1900
+    ],
+    "waitForKeyframeMs": [
+      900,
+      100,
+      900,
+      100
+    ]
+  },
+  {
+    "gopFrames": 50,
+    "bytes": 429768,
+    "videoFrames": 100,
+    "audioFrames": 189,
+    "firstVideoMinusAudioMs": 21.33,
+    "keyframesMs": [
+      0,
+      2000
+    ],
+    "joinMs": [
+      100,
+      900,
+      1100,
+      1900
+    ],
+    "waitForKeyframeMs": [
+      1900,
+      1100,
+      900,
+      100
+    ]
+  }
+]

@@ -1,0 +1,158 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82",
+    "RTCLive": "a3e20e9609f6e964c89b354b3a03bf3910e835df59fac8d71c86756d3bbfa536",
+    "StreamCore": "2d837da708e6b2b3f28acae87de679bbe31ee09d61c3ed8549422838dd4f8ff7",
+    "AwemeBroadcastExtension": "571b4156345ad5d56a9d62f680e64bb8bb81f2b77c03df3ea6cab08b778f3d06",
+    "RTCLiveScreenCapturer": "3777dbbd48c169501fe06177896d084361aaeec9363b89961911a817e5369b3f",
+    "byteaudio": "fcf96388ef180aa1c80226f788ee7340879d4a92b5d4e2613be236f303f2396c",
+    "TTFFmpeg": "a0cd9316eb4913847eab66d6c450a6d241da4be39eef91d5c167d0d186b4127d",
+    "ByteRtsEngineKit": "0576b4e84ff728a17808de080aa9225ad89caef6995cfc7316111e9134a8c78f"
+  },
+  "extension": {
+    "NSExtensionPointIdentifier": "com.apple.broadcast-services-upload",
+    "NSExtensionPrincipalClass": "SampleHandler",
+    "RPBroadcastProcessMode": "RPBroadcastProcessModeSampleBuffer"
+  },
+  "exactNameMatchCounts": {
+    "AwemeCore": {
+      "RTCLive": 93,
+      "StreamCore": 132,
+      "byteaudio": 22,
+      "TTFFmpeg": 302,
+      "ByteRtsEngineKit": 10
+    },
+    "RTCLive": {
+      "StreamCore": 427,
+      "byteaudio": 42,
+      "TTFFmpeg": 32
+    },
+    "AwemeBroadcastExtension": {
+      "StreamCore": 3,
+      "RTCLiveScreenCapturer": 1
+    },
+    "RTCLiveScreenCapturer": {
+      "StreamCore": 81,
+      "TTFFmpeg": 3
+    }
+  },
+  "selected": {
+    "AwemeCore": {
+      "__ZN7byterts19CreateRtsPlayEngineEPKc": {
+        "provider": "ByteRtsEngineKit",
+        "offset": "0x000180C0"
+      },
+      "__ZN7byterts19CreateRtsPushEngineEPKc": {
+        "provider": "ByteRtsEngineKit",
+        "offset": "0x00030D38"
+      },
+      "__ZN7byterts20CreateRtsProbeEngineEPKc": {
+        "provider": "ByteRtsEngineKit",
+        "offset": "0x00028C94"
+      },
+      "__ZN7byterts21CreateRtsPlayEngineV2EPKc": {
+        "provider": "ByteRtsEngineKit",
+        "offset": "0x00023184"
+      },
+      "_OBJC_CLASS_$_RTCLiveEngine": {
+        "provider": "RTCLive",
+        "offset": "0x011E8998"
+      },
+      "_OBJC_CLASS_$_RTCLiveRemoteAudioPropertiesInfo": {
+        "provider": "RTCLive",
+        "offset": "0x011E8650"
+      },
+      "_OBJC_CLASS_$_RTCLiveRoomConfig": {
+        "provider": "RTCLive",
+        "offset": "0x011E7750"
+      },
+      "_OBJC_CLASS_$_RTCLiveNetworkQualityStats": {
+        "provider": "RTCLive",
+        "offset": "0x011E81F0"
+      }
+    },
+    "AwemeBroadcastExtension": {
+      "_CMSampleBufferGetImageBuffer": {
+        "provider": "CoreMedia"
+      },
+      "_CMSampleBufferGetPresentationTimeStamp": {
+        "provider": "CoreMedia"
+      },
+      "_deflate": {
+        "provider": "StreamCore",
+        "offset": "0x00082F7C"
+      },
+      "_deflateEnd": {
+        "provider": "StreamCore",
+        "offset": "0x000818CC"
+      },
+      "_deflateInit2_": {
+        "provider": "StreamCore",
+        "offset": "0x00081694"
+      },
+      "_OBJC_CLASS_$_RTCLiveScreenCapturerExt": {
+        "provider": "RTCLiveScreenCapturer",
+        "offset": "0x00063A60"
+      },
+      "_OBJC_CLASS_$_RPBroadcastSampleHandler": {
+        "provider": "ReplayKit"
+      },
+      "_OBJC_METACLASS_$_RPBroadcastSampleHandler": {
+        "provider": "ReplayKit"
+      }
+    },
+    "RTCLiveScreenCapturer": {
+      "_CMSampleBufferGetPresentationTimeStamp": {
+        "provider": "CoreMedia"
+      },
+      "_VTCompressionSessionEncodeFrame": {
+        "provider": "VideoToolbox"
+      },
+      "_kVTCompressionPropertyKey_AllowOpenGOP": {
+        "provider": "VideoToolbox"
+      },
+      "_kVTCompressionPropertyKey_AverageBitRate": {
+        "provider": "VideoToolbox"
+      },
+      "_kVTCompressionPropertyKey_MaxKeyFrameInterval": {
+        "provider": "VideoToolbox"
+      },
+      "_sws_freeContext": {
+        "provider": "TTFFmpeg",
+        "offset": "0x00220870"
+      },
+      "_sws_getContext": {
+        "provider": "TTFFmpeg",
+        "offset": "0x00220610"
+      },
+      "_sws_scale": {
+        "provider": "TTFFmpeg",
+        "offset": "0x002109C8"
+      }
+    },
+    "RTCLive": {
+      "_LogTransportInit": {
+        "provider": "StreamCore",
+        "offset": "0x000309C0"
+      },
+      "_OBJC_CLASS_$_BAudioKitObjcAudioDeviceModule": {
+        "provider": "byteaudio",
+        "offset": "0x003CF788"
+      },
+      "_OBJC_CLASS_$_BAudioKitObjcAudioStreamModule": {
+        "provider": "byteaudio",
+        "offset": "0x003D0250"
+      },
+      "_av_frame_alloc": {
+        "provider": "TTFFmpeg",
+        "offset": "0x0019C508"
+      },
+      "_av_frame_free": {
+        "provider": "TTFFmpeg",
+        "offset": "0x0019C5CC"
+      }
+    }
+  }
+}
