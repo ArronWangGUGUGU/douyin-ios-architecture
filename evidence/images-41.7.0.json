@@ -1,0 +1,76 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82"
+  },
+  "search": {
+    "_CGImageSourceCreateImageAtIndex": {
+      "provider": "ImageIO"
+    },
+    "_CGImageSourceCreateThumbnailAtIndex": {
+      "provider": "ImageIO"
+    },
+    "_CGImageSourceCreateWithData": {
+      "provider": "ImageIO"
+    },
+    "_CGImageSourceCreateWithURL": {
+      "provider": "ImageIO"
+    },
+    "_CGImageSourceGetCount": {
+      "provider": "ImageIO"
+    },
+    "_kCGImageSourceCreateThumbnailFromImageAlways": {
+      "provider": "ImageIO"
+    },
+    "_kCGImageSourceCreateThumbnailWithTransform": {
+      "provider": "ImageIO"
+    },
+    "_kCGImageSourceShouldCache": {
+      "provider": "ImageIO"
+    },
+    "_kCGImageSourceShouldCacheImmediately": {
+      "provider": "ImageIO"
+    },
+    "_kCGImageSourceThumbnailMaxPixelSize": {
+      "provider": "ImageIO"
+    },
+    "_OBJC_CLASS_$_BDWebImageManager": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5A7560"
+    },
+    "_OBJC_CLASS_$_AWEGeneralWaterfallCardCoverImageView": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A5EE8"
+    },
+    "_OBJC_CLASS_$_BDImageCache": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5A6750"
+    },
+    "_OBJC_CLASS_$_YYAnimatedImageView": {
+      "provider": "AwemeCore",
+      "offset": "0x3BE9E238"
+    },
+    "_OBJC_CLASS_$_BDXImageDownloadProcessor": {
+      "provider": "AwemeCore",
+      "offset": "0x3B72B708"
+    },
+    "_OBJC_CLASS_$_AWEWebImageLoadMonitor": {
+      "provider": "AwemeCore",
+      "offset": "0x3BAF9718"
+    },
+    "_OBJC_CLASS_$_AWESearchImagePrefetchTaskScheduler": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A7A18"
+    },
+    "_OBJC_CLASS_$_BDWebImageRequest": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5A7600"
+    },
+    "_OBJC_CLASS_$_BDWebImageRequestConfig": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5A76A0"
+    }
+  }
+}
