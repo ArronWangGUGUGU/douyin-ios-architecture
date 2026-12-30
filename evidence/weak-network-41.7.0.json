@@ -1,0 +1,97 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82"
+  },
+  "search": {
+    "___ABTest_search_refresh_chunk_high_priority": {
+      "provider": "AwemeCore",
+      "offset": "0x16408A98"
+    },
+    "_kAWESearchMonitorHelperClientMonitorTTNetRealSendFirstByteTimeStamp": {
+      "provider": "AwemeCore",
+      "offset": "0x3587FF70"
+    },
+    "_kAWESearchMonitorHelperMiddleTraceGSTTNetTimingInner": {
+      "provider": "AwemeCore",
+      "offset": "0x358804D8"
+    },
+    "_kAWESearchMonitorHelperMiddleTraceGSTTNetTimingNet": {
+      "provider": "AwemeCore",
+      "offset": "0x358804E0"
+    },
+    "_kAWESearchMonitorHelperMiddleTraceGSTTNetTimingTotal": {
+      "provider": "AwemeCore",
+      "offset": "0x358804D0"
+    },
+    "_kAWESearchRequestParamsHighestPriorityKey": {
+      "provider": "AwemeCore",
+      "offset": "0x35880F80"
+    },
+    "_kAWESearchRequestParamsLowestPriorityKey": {
+      "provider": "AwemeCore",
+      "offset": "0x35880F88"
+    },
+    "_OBJC_CLASS_$_TTNetworkManager": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5E89C0"
+    },
+    "_OBJC_CLASS_$_TTNetRequestLevelController": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5E8470"
+    },
+    "_OBJC_CLASS_$_TTReachability": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5EB300"
+    },
+    "_OBJC_CLASS_$_BTDReachabilityManager": {
+      "provider": "AwemeCore",
+      "offset": "0x3BB23E28"
+    }
+  },
+  "dispatch": {
+    "source": "AWENetworkBusiness.bundle/douyin_tnc.json",
+    "sha256": "993e1886cc513ac3faa8479316f23fc1f6ccdbcca3801d1c0fef7cd1762930b3",
+    "actions": [
+      {
+        "act_priority": 2
+      },
+      {
+        "act_priority": 3
+      },
+      {
+        "act_priority": 4
+      },
+      {
+        "act_priority": 5
+      },
+      {
+        "act_priority": 101,
+        "set_req_priority": 199
+      },
+      {
+        "act_priority": 102
+      },
+      {
+        "act_priority": 1000
+      },
+      {
+        "act_priority": 1001
+      },
+      {
+        "act_priority": 1002
+      },
+      {
+        "act_priority": 1003
+      },
+      {
+        "act_priority": 30221
+      },
+      {
+        "act_priority": 39000
+      }
+    ]
+  }
+}
