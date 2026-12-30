@@ -1,0 +1,62 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82"
+  },
+  "core": {
+    "_CMSampleBufferGetDecodeTimeStamp": {
+      "provider": "CoreMedia"
+    },
+    "_CMSampleBufferGetFormatDescription": {
+      "provider": "CoreMedia"
+    },
+    "_CMSampleBufferGetImageBuffer": {
+      "provider": "CoreMedia"
+    },
+    "_CMSampleBufferGetPresentationTimeStamp": {
+      "provider": "CoreMedia"
+    },
+    "_VTDecompressionSessionCreate": {
+      "provider": "VideoToolbox"
+    },
+    "_VTDecompressionSessionDecodeFrame": {
+      "provider": "VideoToolbox"
+    },
+    "_VTDecompressionSessionInvalidate": {
+      "provider": "VideoToolbox"
+    },
+    "_VTDecompressionSessionWaitForAsynchronousFrames": {
+      "provider": "VideoToolbox"
+    },
+    "_VTIsHardwareDecodeSupported": {
+      "provider": "VideoToolbox"
+    },
+    "_VTSessionCopyProperty": {
+      "provider": "VideoToolbox"
+    },
+    "_VTSessionSetProperty": {
+      "provider": "VideoToolbox"
+    },
+    "_kVTDecompressionPropertyKey_MaximizePowerEfficiency": {
+      "provider": "VideoToolbox"
+    },
+    "_kVTDecompressionPropertyKey_RealTime": {
+      "provider": "VideoToolbox"
+    },
+    "_kVTDecompressionPropertyKey_ThreadCount": {
+      "provider": "VideoToolbox"
+    },
+    "_kVTDecompressionPropertyKey_UsingHardwareAcceleratedVideoDecoder": {
+      "provider": "VideoToolbox"
+    }
+  },
+  "dictionary": {
+    "path": "AWETrackerAssets-zstd.bundle/vdouyin_20260721.dict",
+    "sha256": "db40242597c3463d50c43842ba0a2d9eb9e5839b6f55350e40b42d4b27656518",
+    "firstByteOffsets": {
+      "fallback_soft_decoder": 20272,
+      "duration_first_video_decode": 90654
+    }
+  }
+}

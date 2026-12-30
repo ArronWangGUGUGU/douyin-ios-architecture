@@ -57,6 +57,7 @@
 | [44 · MP4 首帧索引与字节定位](docs/mp4-index-41.7.0.md) | 同一批 H.264 样本，64 KiB 前缀里为什么会缺索引？ | [包内证据](evidence/mp4-index-41.7.0.json)与[逐包偏移验证](examples/Architecture/MP4Index.py) |
 | [45 · 分段读取与磁盘缓存淘汰](docs/range-cache-41.7.0.md) | 缓存从一块加到两块，为什么仍要读九次？ | [包内证据](evidence/range-cache-41.7.0.json)与[磁盘块缓存回放](examples/Architecture/RangeCache.py) |
 | [46 · 解封装与 Packet 环形队列](docs/packet-queue-41.7.0.md) | 为什么文件已经读完，画面还少了两帧？ | [包内证据](evidence/packet-queue-41.7.0.json)与[libavformat 与 libavcodec 实验](examples/Architecture/PacketQueue.c) |
+| [47 · VideoToolbox 硬解与控制标记](docs/vt-decode-41.7.0.md) | 第一份样本没有视频字节，怎样确认硬解真的工作？ | [包内证据](evidence/vt-decode-41.7.0.json)与[225 帧硬件解码实验](examples/Architecture/VTDecode.swift) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 
