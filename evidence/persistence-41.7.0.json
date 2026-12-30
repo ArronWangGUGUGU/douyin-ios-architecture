@@ -1,0 +1,343 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "Aweme": "5376b36eda82161e75a000567af8c042c1815468bf68cc64af4a3999fef599f9",
+    "AAAWELoadManager": "1d04532c691eb89dddfef60fd54b0f3afc2e74de4509ee277d02c51ea9cb88b6",
+    "AWEExtensionsFramework": "4235c7fada0d2488d876d489f8c9d13629b5c0133e3e653773e994ad806ab76d",
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892",
+    "AudioXAAC": "94452d338c5ad36cc1eb55d458459a0f289d01d3814ae38944fec036046e9b04",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82",
+    "ByteRtsEngineKit": "0576b4e84ff728a17808de080aa9225ad89caef6995cfc7316111e9134a8c78f",
+    "EffectSDKFramework": "7c82f2f428eb689a765b95f54ac3cd103b382934e2173fe5b286174c1acb6998",
+    "OmniStream": "c870ec3c6c102f86c07b7707a989a7abc07e7e7ee64ae532cde9e19ccf67e8b3",
+    "RTCLive": "a3e20e9609f6e964c89b354b3a03bf3910e835df59fac8d71c86756d3bbfa536",
+    "RTCLiveNICOExtension": "1f762a3dc8a73cd9db251944018b5eee9defb2550ef2d60dd1b56edf27581a82",
+    "RTCLiveScreenCapturer": "3777dbbd48c169501fe06177896d084361aaeec9363b89961911a817e5369b3f",
+    "StreamCore": "2d837da708e6b2b3f28acae87de679bbe31ee09d61c3ed8549422838dd4f8ff7",
+    "TTFFmpeg": "a0cd9316eb4913847eab66d6c450a6d241da4be39eef91d5c167d0d186b4127d",
+    "TXStartSDK": "9d6ba6bf1d834364c9b3c78fa135ada15cedc1d0872d5ac358fbb0390c98e228",
+    "boringssl": "8199ffec97977a32166a6bf155192ba02107e490749cbb3b460ae6dd10150292",
+    "byteaudio": "fcf96388ef180aa1c80226f788ee7340879d4a92b5d4e2613be236f303f2396c",
+    "bytevc0": "463522f37b1953864690119242662a9e1a0cf6d0959a102551d5c33840cd1550",
+    "bytevc1enc": "3a82f97845215cd37aed474ae7cd957f13330293587b73b554206a6b061a5076",
+    "isecgm": "2a612905d3a6a224dfbfded18ace463e8a9f8be7f2e2485965018082f4b755b0",
+    "libvcn": "f77a9a4493ec1dc325c5d5858bf2b0e3066da631176fb485fff5c94bb3fea2f3",
+    "nativeserver": "324d173360a8d6771f1ff0d7beeb8e9dfd825cfc0390b4c150fe1bc07a6f9231",
+    "AWEVideoWidget": "981af9f79ba593ff6cfc53348dca4ddc786a20997cc82e4c872500198fbbb729",
+    "AwemeBroadcastExtension": "571b4156345ad5d56a9d62f680e64bb8bb81f2b77c03df3ea6cab08b778f3d06",
+    "AwemeDYShareExtension": "60168a072a690b68521d2b3a9d0ef15b29d7db6eafe7e6d1ca83a8a22bd13f27",
+    "AwemeNotificationService": "6561bae90d75c0f70a24d15093495daf8c21414df9c927a2baa5abc4355bf463",
+    "AwemeSiriExtension": "382834084f39693a1ae759adeeb0e354dcd099d5b995d8d9143b39b1fe662d00",
+    "AwemeVideoNotification": "712ba9e28810313e044b34ecc1fa6eee126958da84df2ef86773d876b5b282a8",
+    "AwemeWidgetExtension": "5dd0505107df29c4d5ff776a2ee4d989bf9f0cd7bd45533d2db5890b437094f5",
+    "AwemeWidgetIntentsExtension": "bd4d344432d3fbecc716192ac41be38f6f94e46b56ac25fe3c69f6457880df8d"
+  },
+  "importsByImage": {
+    "Aweme": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "AAAWELoadManager": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "AWEExtensionsFramework": {
+      "sqlite": 59,
+      "mmkv": null
+    },
+    "AWESearchFramework": {
+      "sqlite": 0,
+      "mmkv": "AwemeCore"
+    },
+    "AudioXAAC": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "AwemeCore": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "ByteRtsEngineKit": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "EffectSDKFramework": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "OmniStream": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "RTCLive": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "RTCLiveNICOExtension": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "RTCLiveScreenCapturer": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "StreamCore": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "TTFFmpeg": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "TXStartSDK": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "boringssl": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "byteaudio": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "bytevc0": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "bytevc1enc": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "isecgm": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "libvcn": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "nativeserver": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "AWEVideoWidget": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "AwemeBroadcastExtension": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "AwemeDYShareExtension": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "AwemeNotificationService": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "AwemeSiriExtension": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "AwemeVideoNotification": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "AwemeWidgetExtension": {
+      "sqlite": 0,
+      "mmkv": null
+    },
+    "AwemeWidgetIntentsExtension": {
+      "sqlite": 0,
+      "mmkv": null
+    }
+  },
+  "search": {
+    "_OBJC_CLASS_$_MMKV": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5D3A70"
+    }
+  },
+  "extensionLibrary": {
+    "_sqlite3_bind_blob": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_bind_double": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_bind_int": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_bind_int64": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_bind_null": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_bind_parameter_count": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_bind_parameter_index": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_bind_text": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_busy_handler": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_changes": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_close": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_column_blob": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_column_bytes": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_column_count": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_column_double": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_column_int": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_column_int64": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_column_name": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_column_text": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_column_type": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_create_function": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_data_count": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_errcode": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_errmsg": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_exec": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_extended_errcode": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_finalize": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_free": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_interrupt": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_last_insert_rowid": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_libversion": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_limit": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_next_stmt": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_open": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_open_v2": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_prepare_v2": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_reset": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_result_blob": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_result_double": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_result_error": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_result_error_code": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_result_error_nomem": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_result_error_toobig": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_result_int": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_result_int64": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_result_null": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_result_text": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_sleep": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_step": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_threadsafe": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_user_data": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_value_blob": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_value_bytes": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_value_double": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_value_int": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_value_int64": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_value_text": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_value_type": {
+      "provider": "libsqlite3"
+    },
+    "_sqlite3_wal_checkpoint_v2": {
+      "provider": "libsqlite3"
+    }
+  }
+}

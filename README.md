@@ -28,6 +28,7 @@
 | [15 · 直播、连麦和屏幕广播](docs/live-41.7.0.md) | 进房为何要等关键帧，声音和画面由谁接管？ | [四个二进制的引用矩阵](evidence/live-41.7.0.json)与 [UDP 音视频回环](examples/Architecture/LiveJoin.py) |
 | [16 · 业务组件化与核心库边界](docs/components-41.7.0.md) | 三个模块都依赖 AwemeCore，导入名有多少重合？ | [包内证据](evidence/components-41.7.0.json)与[30 个二进制的扫描脚本](examples/Architecture/Components.py) |
 | [17 · 路由与依赖注入](docs/routing-41.7.0.md) | 登录结束后，怎样避免旧请求覆盖新跳转？ | [包内证据](evidence/routing-41.7.0.json)与[Swift 路由实验](examples/Architecture/Routing.swift) |
+| [18 · 数据库与本地持久化](docs/persistence-41.7.0.md) | 没有重复写入，翻页时为什么又看见旧记录？ | [包内证据](evidence/persistence-41.7.0.json)与[双连接 SQLite 实验](examples/Architecture/Persistence.py) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 
