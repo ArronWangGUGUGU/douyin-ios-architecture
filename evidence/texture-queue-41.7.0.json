@@ -1,0 +1,209 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82"
+  },
+  "system": {
+    "_CVMetalTextureCacheCreate": "CoreVideo",
+    "_CVMetalTextureCacheCreateTextureFromImage": "CoreVideo",
+    "_CVMetalTextureCacheFlush": "CoreVideo",
+    "_CVMetalTextureGetTexture": "CoreVideo",
+    "_CVPixelBufferGetBytesPerRow": "CoreVideo",
+    "_CVPixelBufferGetBytesPerRowOfPlane": "CoreVideo",
+    "_CVPixelBufferLockBaseAddress": "CoreVideo",
+    "_CVPixelBufferPoolCreate": "CoreVideo",
+    "_CVPixelBufferPoolCreatePixelBuffer": "CoreVideo",
+    "_CVPixelBufferPoolCreatePixelBufferWithAuxAttributes": "CoreVideo",
+    "_CVPixelBufferPoolFlush": "CoreVideo",
+    "_CVPixelBufferPoolGetPixelBufferAttributes": "CoreVideo",
+    "_CVPixelBufferPoolRelease": "CoreVideo",
+    "_CVPixelBufferPoolRetain": "CoreVideo",
+    "_CVPixelBufferUnlockBaseAddress": "CoreVideo",
+    "_MTLCreateSystemDefaultDevice": "Metal",
+    "_kCVMetalTextureCacheMaximumTextureAgeKey": "CoreVideo",
+    "_kCVMetalTextureUsage": "CoreVideo",
+    "_kCVPixelBufferPoolAllocationThresholdKey": "CoreVideo",
+    "_kCVPixelBufferPoolMaximumBufferAgeKey": "CoreVideo",
+    "_kCVPixelBufferPoolMinimumBufferCountKey": "CoreVideo",
+    "_OBJC_CLASS_$_MTLRenderPipelineDescriptor": "Metal",
+    "_OBJC_CLASS_$_MTLTextureDescriptor": "Metal"
+  },
+  "libraries": [
+    {
+      "path": "trn_processor.metallib",
+      "size": 132112,
+      "sha256": "4693d95c56f1b3b6e752157328abfe20ac795ec12b43c3843176326b1b1150d3"
+    },
+    {
+      "path": "vhdr.bundle/vhdr.metallib",
+      "size": 104758,
+      "sha256": "25fea8ba769c3cba9cf5b2acc00e3fd459ce8085e5af480e78807621a70020ec"
+    },
+    {
+      "path": "processor.metallib",
+      "size": 145081,
+      "sha256": "1d008f6e5b48279af21a071b3d9f4449339880078a0350248eb2752c12361933"
+    },
+    {
+      "path": "bmf_hydra/hydra.metallib",
+      "size": 812705,
+      "sha256": "4b94db68ee32c6ab384cf5b3bf6909297ba2e6187d70c6d83a57ce8e854572b9"
+    },
+    {
+      "path": "umvfi.bundle/umvfi.metallib",
+      "size": 84401,
+      "sha256": "8409b26448a538c4965fbf832be88993214063bbf2e0be02b5cc573d2bfb4ee4"
+    },
+    {
+      "path": "VEMetalBinary_iOS.bundle/HLG2PQ_TEXTURE_MVP_RGBA_frag.metallib",
+      "size": 4983,
+      "sha256": "091f6e6adce72d31cc7f7a4bcdef0f408182921833bb0e9daf71992ea4f2d723"
+    },
+    {
+      "path": "VEMetalBinary_iOS.bundle/PQ2HLG_Y_CB_CR_TO_RGBA_frag.metallib",
+      "size": 5655,
+      "sha256": "13ec81f76514e03a9b4f45dd9a1de77018afe9e89b05489f211f76e70c83b249"
+    },
+    {
+      "path": "VEMetalBinary_iOS.bundle/MVP_COMMON_vert.metallib",
+      "size": 3061,
+      "sha256": "84cab08268a104528a4aff71359d9d8889fc50e2b510a72729e7aebf421eab17"
+    },
+    {
+      "path": "VEMetalBinary_iOS.bundle/SDR2HLG_TEXTURE_MVP_RGBA_frag.metallib",
+      "size": 5335,
+      "sha256": "76c607f8191bdaddc249cadb5d21500279ec4fbc6eea0f0af5afc0660a3552a9"
+    },
+    {
+      "path": "VEMetalBinary_iOS.bundle/TEXTURE_MVP_RGBA_frag.metallib",
+      "size": 2951,
+      "sha256": "ba64d1c7418c582e42851b4c8482d24fb70985e32f1c5e09f585a74dff81cd68"
+    },
+    {
+      "path": "VEMetalBinary_iOS.bundle/PQ2HLG_TEXTURE_MVP_RGBA_frag.metallib",
+      "size": 5159,
+      "sha256": "1a39fd25a73114de074f63535a9ae68d6c43b87b6dcfdb243e1dcbe4d0631519"
+    },
+    {
+      "path": "VEMetalBinary_iOS.bundle/SDR2PQ_Y_CB_CR_TO_RGBA_frag.metallib",
+      "size": 5431,
+      "sha256": "be7147f5be4c8a955008eb2704d927b47ae3181b80e23f5cc49a24ba5b7add13"
+    },
+    {
+      "path": "VEMetalBinary_iOS.bundle/SDR2PQ_TEXTURE_MVP_RGBA_frag.metallib",
+      "size": 5015,
+      "sha256": "30dee3f47b1265ebee3d9a1e2e1001f6c982654575800d84451f4e0116a008c7"
+    },
+    {
+      "path": "VEMetalBinary_iOS.bundle/HLG2PQ_Y_CB_CR_TO_RGBA_frag.metallib",
+      "size": 5367,
+      "sha256": "9ba1184d3c6bcd20d7c60f687e7fa568d0185081a46e3c157d4ccc2d45b2c2d2"
+    },
+    {
+      "path": "VEMetalBinary_iOS.bundle/TEXTURE_MVP_RGBA_LANCZOS_frag.metallib",
+      "size": 7495,
+      "sha256": "076ba0dd8711005f4ad02a5b8e35cb7e6f05e64f49dcce1bb3934c6aa62bc201"
+    },
+    {
+      "path": "VEMetalBinary_iOS.bundle/SDR2HLG_Y_CB_CR_TO_RGBA_frag.metallib",
+      "size": 5751,
+      "sha256": "2c6441f508a034439ce5e25787c7f116340208c49da9bca2749f02b12ccb6b48"
+    },
+    {
+      "path": "VEMetalBinary_iOS.bundle/HLG2SDR_TEXTURE_MVP_RGBA_frag.metallib",
+      "size": 5175,
+      "sha256": "25e81ff1596bba40b4ae044962b47c6f501f1d5b429272bfef93cec88f998535"
+    },
+    {
+      "path": "VEMetalBinary_iOS.bundle/HLG2SDR_Y_CB_CR_TO_RGBA_frag.metallib",
+      "size": 5575,
+      "sha256": "f5561e9d6a2f95ed48e6cd1ba5a7cec62eac0a01fc0bce006d8d1a85ece17bef"
+    },
+    {
+      "path": "VEMetalBinary_iOS.bundle/PQ2SDR_Y_CB_CR_TO_RGBA_frag.metallib",
+      "size": 5271,
+      "sha256": "f17a1acdfeac5326441fcac9c13356952b845433da94878dfcf3093d1b707749"
+    },
+    {
+      "path": "VEMetalBinary_iOS.bundle/PQ2SDR_TEXTURE_MVP_RGBA_frag.metallib",
+      "size": 4791,
+      "sha256": "2facdd3d1fd661d68a06c787c2adecd7fc3b52fa53ab331171594881f1b1ccad"
+    },
+    {
+      "path": "VEMetalBinary_iOS.bundle/Y_CB_CR_TO_RGBA_frag.metallib",
+      "size": 4119,
+      "sha256": "b5aa36f137b60d26be2d9fe723b91d734cceb1e2eea5da3c6416fc342a6992df"
+    },
+    {
+      "path": "IESLiveVideoGift.bundle/default.metallib",
+      "size": 27946,
+      "sha256": "75d829de8ff501aae7170aaadfb3cb4b7b1c69ac12da8997cd3f6278b8b3610d"
+    },
+    {
+      "path": "ByteBenchCol-Metal.bundle/default.metallib",
+      "size": 22678,
+      "sha256": "ee012c93d6fde6d763852557c18f6c0cc12cec2fe8305bcac75c3a9563ba4ee8"
+    },
+    {
+      "path": "PlugIns/AwemeBroadcastExtension.appex/LiveStreamFrameworkScreenCapture.bundle/default.metallib",
+      "size": 35308,
+      "sha256": "017a691baaa98ac7bc74f8857ed073b74f8468e4156d85542419329e8df99512"
+    },
+    {
+      "path": "PlugIns/AwemeBroadcastExtension.appex/IESBroadcastExtensionKit.bundle/default.metallib",
+      "size": 35308,
+      "sha256": "9bbc8788e090d1e28ada36a4f479243f7422329d8ba6208f091d8909c4736877"
+    },
+    {
+      "path": "PlugIns/AwemeBroadcastExtension.appex/hydra_lite.metallib",
+      "size": 45825,
+      "sha256": "d0aa4ae70b20d06fc31974251a731176a56be779bb6e5c306f51aafedb6a08e1"
+    },
+    {
+      "path": "IESLiveResource_douyin_local.bundle/file/linkmic/IESSCDefault.metallib",
+      "size": 48693,
+      "sha256": "bc1c79e6df31a485b80bee07d8d7562ecf4d197dd16b96d4e13d609979c15a68"
+    },
+    {
+      "path": "IESLiveResource_douyin_local.bundle/file/linkmic/IESSoloKTVAsyncView.metallib",
+      "size": 5686,
+      "sha256": "2689873972f80ef3d1c8839788500dfc6444034bedacaf024e3f00796b0f4554"
+    },
+    {
+      "path": "ttplayer.metallib",
+      "size": 67716,
+      "sha256": "9ff67992f852a856cbd75f531d807ff951b50039869f02924e6c25d0664fb11b"
+    },
+    {
+      "path": "LiveStreamFrameworkScreenCapture.bundle/default.metallib",
+      "size": 35308,
+      "sha256": "017a691baaa98ac7bc74f8857ed073b74f8468e4156d85542419329e8df99512"
+    },
+    {
+      "path": "bmf_hydra_lite.metallib",
+      "size": 416992,
+      "sha256": "b9bd2f72f9dcc505984735b9590590bea5237f191a5ea4baee4e47be38ce57e2"
+    },
+    {
+      "path": "hydra_lite.metallib",
+      "size": 45825,
+      "sha256": "d0aa4ae70b20d06fc31974251a731176a56be779bb6e5c306f51aafedb6a08e1"
+    },
+    {
+      "path": "videovrsr.bundle/VR.metallib",
+      "size": 19673,
+      "sha256": "e8169ab835df7fcb9a7c8faddf05dbb6841b9f1fd1fddd2b6f59889038300763"
+    },
+    {
+      "path": "DanceUIRenderBox.bundle/DanceUIRenderBoxShader-iphoneos.metallib",
+      "size": 936291,
+      "sha256": "49c9e7e8eed19e69888c3157eb408c76146ee0f0b2a4806fc51442f2009ad9d3"
+    },
+    {
+      "path": "social_Resource.bundle/default.metallib",
+      "size": 17575,
+      "sha256": "4a8a5460fcd96d9575e78918d13584c49959c6085a43c2045c1ceeaecfbae002"
+    }
+  ]
+}
