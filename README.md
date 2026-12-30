@@ -38,6 +38,7 @@
 | [25 · 弱网优化与请求调度](docs/weak-network-41.7.0.md) | 只收到 16 KiB，重连后怎样防止拼错版本？ | [包内证据](evidence/weak-network-41.7.0.json)与[五种回环断流场景](examples/Architecture/WeakNetwork.py) |
 | [26 · 崩溃监控与符号化](docs/stability-41.7.0.md) | 同名的 dSYM 为什么不能混用？ | [包内证据](evidence/stability-41.7.0.json)与[本地双构建验证](examples/Architecture/Symbolicate.py) |
 | [27 · 编译优化与二进制组件管理](docs/build-41.7.0.md) | 修改私有实现或公共头文件，哪些模块要重新编译？ | [包内证据](evidence/build-41.7.0.json)与[Clang 增量构建实验](examples/Architecture/IncrementalBuild.py) |
+| [28 · 推荐流数据模型与增量更新](docs/feed-updates-41.7.0.md) | 隐藏作品后，迟到的分页还能把它插回来吗？ | [包内证据](evidence/feed-updates-41.7.0.json)与[Swift 列表回放](examples/Architecture/FeedUpdates.swift) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 

@@ -1,0 +1,90 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82"
+  },
+  "search": {
+    "_AWEAwemeDeleteNotification": {
+      "provider": "AwemeCore",
+      "offset": "0x35737180"
+    },
+    "_AWEAwemeDeleteNotificationAwemeKey": {
+      "provider": "AwemeCore",
+      "offset": "0x35737188"
+    },
+    "_AWEAwemeDeleteNotificationReasonDislike": {
+      "provider": "AwemeCore",
+      "offset": "0x35737198"
+    },
+    "_AWEAwemeModelIsLocalDeleted": {
+      "provider": "AwemeCore",
+      "offset": "0x1678BAA8"
+    },
+    "_AWEAwemeModelSetIsLocalDeleted": {
+      "provider": "AwemeCore",
+      "offset": "0x1678BAD8"
+    },
+    "_kAWEDCFeedListRefreshReasonKey": {
+      "provider": "AwemeCore",
+      "offset": "0x3575D2A0"
+    },
+    "_kCachalotFeedEngineRefreshComponentMessageName": {
+      "provider": "AwemeCore",
+      "offset": "0x35979600"
+    },
+    "_kCachalotFeedEngineRefreshComponentMessageParamComponentName": {
+      "provider": "AwemeCore",
+      "offset": "0x35979610"
+    },
+    "_kCachalotFeedEngineRefreshComponentMessageParamInvalidateAllLayout": {
+      "provider": "AwemeCore",
+      "offset": "0x35979620"
+    },
+    "_OBJC_CLASS_$_AWEAwemeModel": {
+      "provider": "AwemeCore",
+      "offset": "0x3B73F9D8"
+    },
+    "_OBJC_CLASS_$_AWEModernFeedCellModel": {
+      "provider": "AwemeCore",
+      "offset": "0x3BAEA948"
+    },
+    "_OBJC_CLASS_$_AWEFeedRequestConfigModel": {
+      "provider": "AwemeCore",
+      "offset": "0x3B818738"
+    },
+    "_OBJC_CLASS_$_AWEDCFeedSectionViewModelActionAfterFetch": {
+      "provider": "AwemeCore",
+      "offset": "0x3B7A1700"
+    }
+  },
+  "core": {
+    "_$s5UIKit28NSDiffableDataSourceSnapshotV11deleteItemsyySayq_GF": {
+      "provider": "libswiftUIKit"
+    },
+    "_$s5UIKit28NSDiffableDataSourceSnapshotV11insertItems_10beforeItemySayq_G_q_tF": {
+      "provider": "libswiftUIKit"
+    },
+    "_$s5UIKit28NSDiffableDataSourceSnapshotV11reloadItemsyySayq_GF": {
+      "provider": "libswiftUIKit"
+    },
+    "_$s5UIKit28NSDiffableDataSourceSnapshotV16reconfigureItemsyySayq_GF": {
+      "provider": "libswiftUIKit"
+    }
+  },
+  "models": [
+    {
+      "path": "AWEBaseModel.bundle/AWESmartFeedResponseModel.json",
+      "sha256": "e435de20f52eb2024aa949e8c8d18e9ea8a1859f23bef68af2bc230c21862e19",
+      "property": "isRecommendFlow",
+      "keyPath": "is_recommend_interested_flow"
+    },
+    {
+      "path": "AWEBaseModel.bundle/AWEFeedResourceDataModel.json",
+      "sha256": "8df3b74fe3cea00c3a25f8886f91b15d3f0235921dfc32c86a572eb322245c62",
+      "property": "resp_id",
+      "keyPath": "id"
+    }
+  ]
+}
