@@ -62,12 +62,13 @@
 | [49 · 视频帧调度与追帧策略](docs/frame-pacing-41.7.0.md) | 断供 200 ms 后该显示第 10 帧还是第 15 帧？ | [包内证据](evidence/frame-pacing-41.7.0.json)与[时间戳回放](examples/Architecture/FramePacing.py) |
 | [50 · 多播放器并发与解码资源竞争](docs/decoder-budget-41.7.0.md) | 三个硬解会话同时存在，如何让当前视频先拿到画面？ | [包内证据](evidence/decoder-budget-41.7.0.json)与[多路硬解对照](examples/Architecture/DecoderBudget.swift) |
 | [51 · 播放器预热与首帧交接](docs/first-display-41.7.0.md) | 播放项已经 ready，为什么还不能撤掉封面？ | [包内证据](evidence/first-display-41.7.0.json)与[图层与像素交接实验](examples/Architecture/FirstDisplay.swift) |
+| [52 · 弱网卡顿恢复与无缝切换](docs/stall-recovery-41.7.0.md) | 分片下载一半断了，换清晰度怎样避免漏掉一秒？ | [包内证据](evidence/stall-recovery-41.7.0.json)与[HTTP 断流与切档实验](examples/Architecture/StallRecovery.py) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 
 ## 从首页继续研究整个客户端
 
-第 10 至 15 章沿用户操作追踪跨模块依赖。第 16 至 21 章继续追查组件、路由、存储、实验、监控和体积成本。第 22 至 27 章通过本地实验研究调度、内存、图片、弱网、崩溃定位和增量编译。第 28 至 33 章回到推荐流与播放，延伸到广告、主页和商品卡片。第 34 至 42 章沿特征、推理、重排、画质、资源和跨端边界继续细分。下表最后一列列出仍需运行时记录或真机验证的问题。
+第 10 至 15 章沿用户操作追踪跨模块依赖。第 16 至 21 章继续追查组件、路由、存储、实验、监控和体积成本。第 22 至 27 章通过本地实验研究调度、内存、图片、弱网、崩溃定位和增量编译。第 28 至 33 章回到推荐流与播放，延伸到广告、主页和商品卡片。第 34 至 42 章沿特征、推理、重排、画质、资源和跨端边界继续细分。第 43 至 52 章把一次播放拆到文件偏移、解码会话、时钟和图层。下表最后一列列出仍需运行时记录或真机验证的问题。
 
 | 场景 | 专题 | 接下来要验证的问题 |
 | --- | --- | --- |
@@ -135,6 +136,18 @@ python3 examples/Architecture/SwitchPackage.py
 python3 examples/Architecture/ComposeInventory.py
 sh examples/Architecture/HostEvents.sh
 ```
+
+## 第 43 至 52 章，沿一次播放定位瓶颈
+
+| 观察到的现象 | 阅读顺序 | 实验里要对照的量 |
+| --- | --- | --- |
+| 详情接管后突然停播，或者短暂显示旧图 | [43 实例归属](docs/player-pool-41.7.0.md) → [51 首帧交接](docs/first-display-41.7.0.md) | 租约、播放项身份、首帧 PTS、图层就绪状态 |
+| 已经下载开头，仍然要回源 | [44 MP4 索引](docs/mp4-index-41.7.0.md) → [45 分段缓存](docs/range-cache-41.7.0.md) | 索引位置、样本字节范围、哪些块被逐出 |
+| 文件读完了，输出帧还没齐 | [46 Packet 队列](docs/packet-queue-41.7.0.md) → [47 硬解回调](docs/vt-decode-41.7.0.md) | 未消费的输入、排空之前和之后的输出帧数 |
+| 声音还在走，画面停了一下 | [48 主时钟](docs/audio-master-41.7.0.md) → [49 追帧](docs/frame-pacing-41.7.0.md) | 声音的实际渲染位置、目标媒体时间和选中帧 PTS |
+| 下一条提前准备，当前条却卡住 | [50 解码竞争](docs/decoder-budget-41.7.0.md) → [52 弱网恢复](docs/stall-recovery-41.7.0.md) | 前台解码耗时、网络恢复耗时和剩余可播放时间 |
+
+每篇都附有独立实验和对应版本的证据表。从仓库根目录运行，实验无需 IPA。Swift 实验使用 macOS 的 Apple 媒体框架，硬解两篇要求设备支持样本的硬件解码。C 实验需要 FFmpeg 开发库，涉及媒体探测或转码的 Python 实验需要 ffprobe 或 ffmpeg，具体命令见各篇。
 
 ## 用自己的样本复核
 

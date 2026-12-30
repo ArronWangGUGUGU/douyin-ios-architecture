@@ -1,0 +1,73 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82",
+    "TTFFmpeg": "a0cd9316eb4913847eab66d6c450a6d241da4be39eef91d5c167d0d186b4127d",
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892"
+  },
+  "core": {
+    "_AVPlayerItemDidPlayToEndTimeNotification": {
+      "provider": "AVFoundation"
+    },
+    "_AVPlayerItemFailedToPlayToEndTimeErrorKey": {
+      "provider": "AVFoundation"
+    },
+    "_AVPlayerItemFailedToPlayToEndTimeNotification": {
+      "provider": "AVFoundation"
+    },
+    "_AVPlayerItemPlaybackStalledNotification": {
+      "provider": "AVFoundation"
+    },
+    "_avcodec_flush_buffers": {
+      "provider": "TTFFmpeg",
+      "offset": "0x00033CBC"
+    },
+    "_avformat_seek_file": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0018A28C"
+    },
+    "_avio_get_download_offset": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0011C518"
+    },
+    "_avio_read_partial": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0011CFC4"
+    }
+  },
+  "search": {
+    "_OBJC_CLASS_$_TTReachability": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5EB300"
+    },
+    "_OBJC_CLASS_$_IESVideoBSController": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5CB5A0"
+    },
+    "_OBJC_CLASS_$_IESVideoBSNetworkProfiler": {
+      "provider": "AwemeCore",
+      "offset": "0x3B5CB870"
+    },
+    "_OBJC_CLASS_$_AWEVideoBSModel": {
+      "provider": "AwemeCore",
+      "offset": "0x3B751250"
+    }
+  },
+  "config": {
+    "path": "AWEPerformanceReversal.json",
+    "sha256": "f1fe530e925a5fc27a054cec52da2436d7a2f060aba0ee3acc7ba68366ebff66",
+    "values": {
+      "enable_ttplayer_cancel_group_fix": 0
+    }
+  },
+  "dictionary": {
+    "path": "AWETrackerAssets-zstd.bundle/vdouyin_20260721.dict",
+    "sha256": "db40242597c3463d50c43842ba0a2d9eb9e5839b6f55350e40b42d4b27656518",
+    "firstByteOffsets": {
+      "stall_video_count": 100080,
+      "stall_ui_count": 100062,
+      "bandwidth_danger_factor": 105672
+    }
+  }
+}
