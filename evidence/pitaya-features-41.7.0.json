@@ -1,0 +1,143 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82"
+  },
+  "search": {
+    "_AWESearchClientSmartFeatureBehaviouralCharacteristicsSceneAfterSearch": {
+      "provider": "AwemeCore",
+      "offset": "0x35884638"
+    },
+    "_AWESearchClientSmartFeatureBehaviouralCharacteristicsSceneAfterView": {
+      "provider": "AwemeCore",
+      "offset": "0x35884640"
+    },
+    "_kAWESearchClientSmartFeatureBehaviouralCharacteristicsRequestParamEnterFrom": {
+      "provider": "AwemeCore",
+      "offset": "0x358845B8"
+    },
+    "_kAWESearchClientSmartFeatureBehaviouralCharacteristicsRequestParamEnterFromGroupID": {
+      "provider": "AwemeCore",
+      "offset": "0x358845C8"
+    },
+    "_kAWESearchClientSmartFeatureBehaviouralCharacteristicsRequestParamFeatures": {
+      "provider": "AwemeCore",
+      "offset": "0x358845D8"
+    },
+    "_kAWESearchClientSmartFeatureBehaviouralCharacteristicsRequestParamFromGroupID": {
+      "provider": "AwemeCore",
+      "offset": "0x358845C0"
+    },
+    "_kAWESearchClientSmartFeatureBehaviouralCharacteristicsRequestParamScene": {
+      "provider": "AwemeCore",
+      "offset": "0x358845B0"
+    },
+    "_kAWESearchClientSmartFeatureBehaviouralCharacteristicsRequestParamTriggerDocID": {
+      "provider": "AwemeCore",
+      "offset": "0x358845E8"
+    },
+    "_kAWESearchClientSmartFeatureBehaviouralCharacteristicsRequestParamTriggerSearchID": {
+      "provider": "AwemeCore",
+      "offset": "0x358845E0"
+    },
+    "_kAWESearchClientSmartFeatureBehaviouralCharacteristicsRequestParamTriggerType": {
+      "provider": "AwemeCore",
+      "offset": "0x358845D0"
+    },
+    "_kAWESearchClientSmartFeatureBehaviouralCharacteristicsRequestParamTriggerTypeDocListSlide": {
+      "provider": "AwemeCore",
+      "offset": "0x35884610"
+    },
+    "_kAWESearchClientSmartFeatureBehaviouralCharacteristicsRequestParamTriggerTypeFetchHistory": {
+      "provider": "AwemeCore",
+      "offset": "0x358845F8"
+    },
+    "_kAWESearchClientSmartFeatureBehaviouralCharacteristicsRequestParamTriggerTypeInspirationPanelShow": {
+      "provider": "AwemeCore",
+      "offset": "0x35884618"
+    },
+    "_kAWESearchClientSmartFeatureBehaviouralCharacteristicsRequestParamTriggerTypeManualSearch": {
+      "provider": "AwemeCore",
+      "offset": "0x358845F0"
+    },
+    "_kAWESearchClientSmartFeatureBehaviouralCharacteristicsRequestParamTriggerTypeReturnAfterConsume": {
+      "provider": "AwemeCore",
+      "offset": "0x35884608"
+    },
+    "_kAWESearchClientSmartFeatureBehaviouralCharacteristicsRequestParamTriggerTypeVideoWatchDuration": {
+      "provider": "AwemeCore",
+      "offset": "0x35884600"
+    },
+    "_kAWESearchClientSmartFeatureBehaviouralCharacteristicsRequestParamTriggerTypeinspirationWordsAboveKeyboardShow": {
+      "provider": "AwemeCore",
+      "offset": "0x35884620"
+    }
+  },
+  "classes": {
+    "_OBJC_CLASS_$_AWESearchClientAIFeatureRequestManager": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9AA718",
+      "searchClassRefs": [
+        "0x01A230D8"
+      ],
+      "parentSlot": "0x3B9AA720",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    },
+    "_OBJC_CLASS_$_AWESearchPerfPitayaFeatureStorageManager": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A3878",
+      "searchClassRefs": [
+        "0x01A24B28"
+      ],
+      "parentSlot": "0x3B9A3880",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    },
+    "_OBJC_CLASS_$_AWESearchSmartFeature": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A4700",
+      "searchClassRefs": [
+        "0x01A24548"
+      ],
+      "parentSlot": "0x3B9A4708",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    },
+    "_OBJC_CLASS_$_AWESearchSmartFeatureConfig": {
+      "provider": "AwemeCore",
+      "offset": "0x3B9A4750",
+      "searchClassRefs": [
+        "0x01A24540"
+      ],
+      "parentSlot": "0x3B9A4758",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    },
+    "_OBJC_CLASS_$_PTYFeatureCore": {
+      "provider": "AwemeCore",
+      "offset": "0x3BEA36E8",
+      "searchClassRefs": [
+        "0x01A26908"
+      ],
+      "parentSlot": "0x3BEA36F0",
+      "kind": "bind",
+      "target": "libobjc/_OBJC_CLASS_$_NSObject",
+      "parent": "NSObject"
+    }
+  },
+  "dictionary": {
+    "path": "AWETrackerAssets-zstd.bundle/vdouyin_20260721.dict",
+    "sha256": "db40242597c3463d50c43842ba0a2d9eb9e5839b6f55350e40b42d4b27656518",
+    "firstByteOffsets": {
+      "pitaya_features": 28904,
+      "pitaya_feature_engineering": 121331
+    }
+  }
+}

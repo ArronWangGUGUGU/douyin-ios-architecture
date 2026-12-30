@@ -44,6 +44,7 @@
 | [31 · 广告插入与普通 Feed 混排](docs/ad-mix-41.7.0.md) | 素材相同，怎样区分展示位置、复用回调和曝光？ | [包内证据](evidence/ad-mix-41.7.0.json)与[混排与可见性回放](examples/Architecture/AdMix.py) |
 | [32 · 个人主页与嵌套滚动](docs/profile-41.7.0.md) | 头部刚好吸顶，剩下的滚动距离给谁？ | [包内证据](evidence/profile-41.7.0.json)与[810 组位移对照](examples/Architecture/ProfileScroll.py) |
 | [33 · 电商与本地生活的跨业务复用](docs/commerce-41.7.0.md) | 商品标识相同，门店和直播卡片能共享哪些数据？ | [包内证据](evidence/commerce-41.7.0.json)与[模型核对与门店切换回放](examples/Architecture/Commerce.py) |
+| [34 · Pitaya 特征采集与时间窗口](docs/pitaya-features-41.7.0.md) | 为什么同一秒的观看时长会算出 300 和 600 毫秒？ | [包内证据](evidence/pitaya-features-41.7.0.json)与[迟到事件回放](examples/Architecture/FeatureWindow.py) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 
