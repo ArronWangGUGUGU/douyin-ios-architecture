@@ -54,6 +54,7 @@
 | [41 · KMP 与 Compose 资源变体](docs/compose-41.7.0.md) | 同名、同主题、同密度的图标也可能取错吗？ | [包内证据](evidence/compose-41.7.0.json)与[资源扫描与变体选择](examples/Architecture/ComposeInventory.py) |
 | [42 · KMP 启动入口与 iOS 宿主通知](docs/kmp-bridge-41.7.0.md) | 任务事件重复、延迟或错过订阅时，宿主应怎样处理？ | [包内证据](evidence/kmp-bridge-41.7.0.json)与[Objective-C 与 Swift 编译实验](examples/Architecture/HostEvents.sh) |
 | [43 · 播放器实例池与生命周期](docs/player-pool-41.7.0.md) | B 的回调晚到，会不会停掉接管播放器的 C？ | [包内证据](evidence/player-pool-41.7.0.json)与[双播放器交接实验](examples/Architecture/PlayerPool.swift) |
+| [44 · MP4 首帧索引与字节定位](docs/mp4-index-41.7.0.md) | 同一批 H.264 样本，64 KiB 前缀里为什么会缺索引？ | [包内证据](evidence/mp4-index-41.7.0.json)与[逐包偏移验证](examples/Architecture/MP4Index.py) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 

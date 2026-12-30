@@ -1,0 +1,58 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82",
+    "TTFFmpeg": "a0cd9316eb4913847eab66d6c450a6d241da4be39eef91d5c167d0d186b4127d"
+  },
+  "core": {
+    "_av_index_search_timestamp": {
+      "provider": "TTFFmpeg",
+      "offset": "0x001897B0"
+    },
+    "_av_read_fragment_info": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0018903C"
+    },
+    "_av_seek_frame": {
+      "provider": "TTFFmpeg",
+      "offset": "0x00189F6C"
+    },
+    "_avformat_find_stream_info": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0018AF44"
+    },
+    "_avformat_open_input": {
+      "provider": "TTFFmpeg",
+      "offset": "0x00187368"
+    },
+    "_avformat_seek_file": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0018A28C"
+    },
+    "_avio_rb32": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0011D1FC"
+    },
+    "_avio_rb64": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0011D734"
+    },
+    "_avio_seek": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0011BF64"
+    },
+    "_avio_size": {
+      "provider": "TTFFmpeg",
+      "offset": "0x0011C3F0"
+    }
+  },
+  "dictionary": {
+    "path": "AWETrackerAssets-zstd.bundle/vdouyin_20260721.dict",
+    "sha256": "db40242597c3463d50c43842ba0a2d9eb9e5839b6f55350e40b42d4b27656518",
+    "firstByteOffsets": {
+      "moov_pos": 102033,
+      "duration_first_video_package": 90690
+    }
+  }
+}
