@@ -47,6 +47,7 @@
 | [34 · Pitaya 特征采集与时间窗口](docs/pitaya-features-41.7.0.md) | 为什么同一秒的观看时长会算出 300 和 600 毫秒？ | [包内证据](evidence/pitaya-features-41.7.0.json)与[迟到事件回放](examples/Architecture/FeatureWindow.py) |
 | [35 · 端侧推理与模型输入校验](docs/inference-41.7.0.md) | 包里有 Pitaya 和 Core ML，怎样判断实际用了哪个模型？ | [包内证据](evidence/inference-41.7.0.json)与[本机训练、编译与推理](examples/Architecture/LocalScore.swift) |
 | [36 · 端上重排与预加载交接](docs/rerank-41.7.0.md) | 模拟重排怎样避免换走当前视频或误收旧回调？ | [包内证据](evidence/rerank-41.7.0.json)与[156 种排列与任务回放](examples/Architecture/Rerank.py) |
+| [37 · 视频超分辨率的双分支计算图](docs/super-resolution-41.7.0.md) | 放大两倍时，为什么中间特征比权重更占空间？ | [包内证据](evidence/super-resolution-41.7.0.json)与[八层形状与存活区间分析](examples/Architecture/SuperResolution.py) |
 
 本项目区分包内实测、团队历史复盘、公开示例和教学推演。公开示例中的页面调度不一定与当前版本相同，尚未测量真机运行时性能。
 

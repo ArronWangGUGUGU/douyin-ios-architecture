@@ -1,0 +1,160 @@
+{
+  "version": "41.7.0",
+  "build": "417015",
+  "sha256": {
+    "AWESearchFramework": "d7904c3c583fcd0596a944855f743524fb2140492ad4e500687415b94fc1e892",
+    "AwemeCore": "68ff0a356f8d325ed5f1cd5be300dbf8786c957a95020db23cbe7ce42a3f9d82"
+  },
+  "graph": {
+    "digests": {
+      "net": "c756136e97ce4eac180ff403af5ad7f8f69c43287aa539be6fe56f3d1c100e22",
+      "shape": "7c03213f6ebf05b79626ef9cee3c55cf58676f863c0321ab0ca6a145038ab83f"
+    },
+    "whc": [
+      [
+        300,
+        400,
+        3
+      ],
+      [
+        600,
+        800,
+        3
+      ],
+      [
+        300,
+        400,
+        8
+      ],
+      [
+        300,
+        400,
+        12
+      ],
+      [
+        300,
+        400,
+        8
+      ],
+      [
+        300,
+        400,
+        8
+      ],
+      [
+        600,
+        800,
+        3
+      ],
+      [
+        600,
+        800,
+        3
+      ],
+      [
+        600,
+        800,
+        3
+      ]
+    ],
+    "operations": [
+      {
+        "op": "upsample",
+        "inputs": [
+          0
+        ]
+      },
+      {
+        "op": "convolution",
+        "inputs": [
+          0
+        ],
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      {
+        "op": "convolution",
+        "inputs": [
+          2
+        ],
+        "kernel": [
+          3,
+          3
+        ],
+        "groups": 1
+      },
+      {
+        "op": "convolution",
+        "inputs": [
+          3
+        ],
+        "kernel": [
+          1,
+          1
+        ],
+        "groups": 1
+      },
+      {
+        "op": "elementwise",
+        "inputs": [
+          4,
+          2
+        ]
+      },
+      {
+        "op": "deconvolution",
+        "inputs": [
+          5
+        ],
+        "kernel": [
+          4,
+          4
+        ],
+        "groups": 1,
+        "stride": [
+          2,
+          2
+        ]
+      },
+      {
+        "op": "elementwise",
+        "inputs": [
+          6,
+          1
+        ]
+      },
+      {
+        "op": "activation",
+        "inputs": [
+          7
+        ]
+      }
+    ]
+  },
+  "search": {
+    "_AWEAwemeModelIsSharpened": {
+      "provider": "AwemeCore",
+      "offset": "0x1678BA74"
+    },
+    "_AWEAwemeModelSetIsSharpened": {
+      "provider": "AwemeCore",
+      "offset": "0x22DD79F4"
+    }
+  },
+  "roots": {
+    "videonnsr.bundle/arch68_optimize_badcase_864x480_inImg_outf32.mlmodel": 4138,
+    "videonnsr.bundle/model_rgb_tiny_400x300_inIOI.mlmodel/model.espresso.shape": 1031,
+    "videonnsr.bundle/model_rgb_tiny_400x300_inIOI.mlmodel/model.espresso.net": 4902,
+    "videonnsr.bundle/model_rgb_tiny_400x300_inIOI.mlmodel/model.espresso.weights": 6848,
+    "videonnsr.bundle/model_rgb_tiny_400x300_inIOI.mlmodel/model/coremldata.bin": 272,
+    "videonnsr.bundle/model_rgb_tiny_400x300_inIOI.mlmodel/neural_network_optionals/coremldata.bin": 40,
+    "videonnsr.bundle/model_rgb_tiny_400x300_inIOI.mlmodel/coremldata.bin": 232,
+    "videonnsr.bundle/model_rgb_tiny_400x300_inIOI.mlmodel/analytics/coremldata.bin": 465,
+    "videovrsr.bundle/VR.metallib": 19673,
+    "videovrsr.bundle/table_half15.bin": 101254,
+    "videovrsr.bundle/filter_v4f.bin": 45004
+  }
+}
