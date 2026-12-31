@@ -1,5 +1,7 @@
 # 51 · 播放器预热后，首帧能直接上屏吗？
 
+[打开 VideoPreload 独立工程](../examples/VideoPreload/README.md) · [看模拟器录屏](../examples/VideoPreload/Results/demo.mp4)
+
 [第 7 篇的模拟器录屏](../examples/FeedPager/Results/prerender.mp4)里，候选小窗能变成全屏视频。把录屏停在切换那一刻，画面很难告诉你它是封面、提前取出的像素，还是继续工作的播放器图层。这次把三者拆开，专门检查“现在可以撤封面了吗”。
 
 ## 抖音有哪些可能的画面来源

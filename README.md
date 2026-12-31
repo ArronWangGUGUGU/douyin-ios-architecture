@@ -149,6 +149,7 @@ sh examples/Architecture/HostEvents.sh
 | 46、47 | [VideoDecoder](examples/VideoDecoder/README.md) | 225 个回调为何只取出 223 帧？ | [录屏](examples/VideoDecoder/Results/demo.mp4) |
 | 48、49 | [AVSync](examples/AVSync/README.md) | 画面断供后补画还是追帧？ | [录屏](examples/AVSync/Results/demo.mp4) |
 | 50 | [DecodeConcurrency](examples/DecodeConcurrency/README.md) | 优先解前台，其他两路要等多久？ | [录屏](examples/DecodeConcurrency/Results/demo.mp4) |
+| 51 | [VideoPreload](examples/VideoPreload/README.md) | 只预载文件和提前出画差在哪？ | [录屏](examples/VideoPreload/Results/demo.mp4) |
 
 ## 第 43 至 52 章，沿一次播放定位瓶颈
 
