@@ -1,5 +1,7 @@
 # 44 · MP4 首帧定位，播放器要先读哪几段字节？
 
+[打开 MP4Explorer 独立工程](../examples/MP4Explorer/README.md) · [看模拟器录屏](../examples/MP4Explorer/Results/demo.mp4)
+
 拿到文件头后，最先要回答的是视频轨在哪里、从哪个样本开始解码、该样本占用哪些字节。为了拆开这三个问题，这次用[海浪样片](../examples/FeedPager/App/Media/9701049.mp4)做两次只改封装的实验，保留每一包视频数据。
 
 ## 抖音包里能追到哪些读取接口

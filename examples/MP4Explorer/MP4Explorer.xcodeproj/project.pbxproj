@@ -1,0 +1,420 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0881C41F425CD876BD3B902F /* Engine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0E134B0A1F357638BF6E486 /* Engine.swift */; };
+		2C16F3ACB6DE000CBA40F889 /* MP4ExplorerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65B98000668DB7109D3FA58F /* MP4ExplorerApp.swift */; };
+		3595DC2E87CDE9DEFB216669 /* MP4ExplorerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D18032E82506C2AAAC75BB0 /* MP4ExplorerTests.swift */; };
+		9DB6A3AC7C81069D6A0DE96E /* 9701049.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 320531F0E7F131463A1F5359 /* 9701049.mp4 */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		346348DDB7E8746B1D4F4081 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 76BE60A4B642FB4E6CA7067C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 94BFD826DDBE906E0245872E;
+			remoteInfo = MP4Explorer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		030C2C0E15BF9584625116CA /* MP4ExplorerUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MP4ExplorerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		320531F0E7F131463A1F5359 /* 9701049.mp4 */ = {isa = PBXFileReference; path = 9701049.mp4; sourceTree = "<group>"; };
+		65B98000668DB7109D3FA58F /* MP4ExplorerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MP4ExplorerApp.swift; sourceTree = "<group>"; };
+		6DDEC277F5F62177451AFE9E /* MP4Explorer.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MP4Explorer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D18032E82506C2AAAC75BB0 /* MP4ExplorerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MP4ExplorerTests.swift; sourceTree = "<group>"; };
+		D0E134B0A1F357638BF6E486 /* Engine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Engine.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		801A235BEBBE1F6CDA01897F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6DDEC277F5F62177451AFE9E /* MP4Explorer.app */,
+				030C2C0E15BF9584625116CA /* MP4ExplorerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		876D94200D5D317089C54B14 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				7D18032E82506C2AAAC75BB0 /* MP4ExplorerTests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		ADB113AC1BE12252DD61E83B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				D0E134B0A1F357638BF6E486 /* Engine.swift */,
+				65B98000668DB7109D3FA58F /* MP4ExplorerApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		DFB9816D00BF8B0FD0629A5D = {
+			isa = PBXGroup;
+			children = (
+				ADB113AC1BE12252DD61E83B /* App */,
+				FA08D717D96ED0BD447E0888 /* Media */,
+				876D94200D5D317089C54B14 /* UITests */,
+				801A235BEBBE1F6CDA01897F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FA08D717D96ED0BD447E0888 /* Media */ = {
+			isa = PBXGroup;
+			children = (
+				320531F0E7F131463A1F5359 /* 9701049.mp4 */,
+			);
+			name = Media;
+			path = ../FeedPager/App/Media;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7964198BD3002565E06840F2 /* MP4ExplorerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 88FE963859551EF25D46C7A1 /* Build configuration list for PBXNativeTarget "MP4ExplorerUITests" */;
+			buildPhases = (
+				119CA0D45689B041DABD29ED /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FD8F2F40C3D08FD69CE866B6 /* PBXTargetDependency */,
+			);
+			name = MP4ExplorerUITests;
+			packageProductDependencies = (
+			);
+			productName = MP4ExplorerUITests;
+			productReference = 030C2C0E15BF9584625116CA /* MP4ExplorerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		94BFD826DDBE906E0245872E /* MP4Explorer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A88EEEC2ABFEA0DD190A476E /* Build configuration list for PBXNativeTarget "MP4Explorer" */;
+			buildPhases = (
+				BB49847297A8AAAC8848082E /* Sources */,
+				E1E42C9E91F8110AB83ECE45 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MP4Explorer;
+			packageProductDependencies = (
+			);
+			productName = MP4Explorer;
+			productReference = 6DDEC277F5F62177451AFE9E /* MP4Explorer.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		76BE60A4B642FB4E6CA7067C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					7964198BD3002565E06840F2 = {
+						TestTargetID = 94BFD826DDBE906E0245872E;
+					};
+				};
+			};
+			buildConfigurationList = A3A6CE1DDAAB9B20E4BFAC6D /* Build configuration list for PBXProject "MP4Explorer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = DFB9816D00BF8B0FD0629A5D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 801A235BEBBE1F6CDA01897F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				94BFD826DDBE906E0245872E /* MP4Explorer */,
+				7964198BD3002565E06840F2 /* MP4ExplorerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E1E42C9E91F8110AB83ECE45 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9DB6A3AC7C81069D6A0DE96E /* 9701049.mp4 in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		119CA0D45689B041DABD29ED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3595DC2E87CDE9DEFB216669 /* MP4ExplorerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB49847297A8AAAC8848082E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0881C41F425CD876BD3B902F /* Engine.swift in Sources */,
+				2C16F3ACB6DE000CBA40F889 /* MP4ExplorerApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FD8F2F40C3D08FD69CE866B6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 94BFD826DDBE906E0245872E /* MP4Explorer */;
+			targetProxy = 346348DDB7E8746B1D4F4081 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		01B2D2EBCB9B50E60018BA28 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		270921CFC239C1AC598E7422 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = study.lingcod.MP4Explorer;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		66EC4A7E4263FA5FA09E6706 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = study.lingcod.MP4Explorer.UITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MP4Explorer;
+			};
+			name = Release;
+		};
+		774A047FF0BFDE01FCFF4331 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = study.lingcod.MP4Explorer.UITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MP4Explorer;
+			};
+			name = Debug;
+		};
+		E22E0DADC507B2646B033F63 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FB199B9F585F8549FFB32FE2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = study.lingcod.MP4Explorer;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		88FE963859551EF25D46C7A1 /* Build configuration list for PBXNativeTarget "MP4ExplorerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				774A047FF0BFDE01FCFF4331 /* Debug */,
+				66EC4A7E4263FA5FA09E6706 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A3A6CE1DDAAB9B20E4BFAC6D /* Build configuration list for PBXProject "MP4Explorer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				01B2D2EBCB9B50E60018BA28 /* Debug */,
+				E22E0DADC507B2646B033F63 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A88EEEC2ABFEA0DD190A476E /* Build configuration list for PBXNativeTarget "MP4Explorer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				270921CFC239C1AC598E7422 /* Debug */,
+				FB199B9F585F8549FFB32FE2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 76BE60A4B642FB4E6CA7067C /* Project object */;
+}

@@ -144,6 +144,7 @@ sh examples/Architecture/HostEvents.sh
 | 章节 | 工程 | 动手验证 | 预览 |
 | --- | --- | --- | --- |
 | 43 | [PlayerPool](examples/PlayerPool/README.md) | 旧页面能否误停新视频？ | [录屏](examples/PlayerPool/Results/demo.mp4) |
+| 44 | [MP4Explorer](examples/MP4Explorer/README.md) | 首帧字节已到，为什么还得读索引？ | [录屏](examples/MP4Explorer/Results/demo.mp4) |
 
 ## 第 43 至 52 章，沿一次播放定位瓶颈
 
