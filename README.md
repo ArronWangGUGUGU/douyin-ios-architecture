@@ -147,6 +147,7 @@ sh examples/Architecture/HostEvents.sh
 | 44 | [MP4Explorer](examples/MP4Explorer/README.md) | 首帧字节已到，为什么还得读索引？ | [录屏](examples/MP4Explorer/Results/demo.mp4) |
 | 45 | [MediaCache](examples/MediaCache/README.md) | 两块缓存为什么会连续未命中？ | [录屏](examples/MediaCache/Results/demo.mp4) |
 | 46、47 | [VideoDecoder](examples/VideoDecoder/README.md) | 225 个回调为何只取出 223 帧？ | [录屏](examples/VideoDecoder/Results/demo.mp4) |
+| 48、49 | [AVSync](examples/AVSync/README.md) | 画面断供后补画还是追帧？ | [录屏](examples/AVSync/Results/demo.mp4) |
 
 ## 第 43 至 52 章，沿一次播放定位瓶颈
 
