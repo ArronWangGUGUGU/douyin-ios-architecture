@@ -1,5 +1,7 @@
 # 50 · 多路硬解，提前准备下一条会拖慢当前视频吗？
 
+[打开 DecodeConcurrency 独立工程](../examples/DecodeConcurrency/README.md) · [看模拟器录屏](../examples/DecodeConcurrency/Results/demo.mp4)
+
 想象当前正在看 A，列表还保留了 B、C 两个候选。在[播放器池](player-pool-41.7.0.md)里，三个对象都可以存在。要判断代价，需要再问两个问题。候选此时送了多少压缩样本？前台解码还剩多少时间余量？
 
 ## 抖音包里的三个调节位置
