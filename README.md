@@ -7,6 +7,8 @@
 
 ## 阅读路线
 
+想直接动手，可以先看[八个独立 iOS 实验](#独立-ios-实验)。用 Xcode 打开对应目录的同名工程，选择 iPhone 模拟器，按 ⌘R 运行，按 ⌘U 复验。
+
 | 章节 | 从一个问题开始 | 依据 |
 | --- | --- | --- |
 | [01 · 安装包里能看到什么](docs/ipa-41.7.0.md) | 搜索框架依赖核心库，为什么从主程序沿链接关系却走不到搜索框架？ | 41.7.0 构建 417015 的 Mach-O 加载命令、资源清单与体积统计 |
@@ -139,7 +141,7 @@ sh examples/Architecture/HostEvents.sh
 
 ## 独立 iOS 实验
 
-每个目录都有可独立运行的 Xcode 工程、操作步骤、UI 测试和模拟器录屏。请保留仓库目录结构，工程按相对路径引用 [FeedPager 的静音样片](examples/FeedPager/MEDIA.md)。各实验使用教学实现，包内证据与推断见对应章节。
+每个目录都有可独立运行的 Xcode 工程、操作步骤、UI 测试和模拟器录屏。请保留仓库目录结构。前七个工程按相对路径引用 [FeedPager 的静音样片](examples/FeedPager/MEDIA.md)，AdaptivePlayback 内置同一片源的两种编码。各实验使用教学实现，包内证据与推断见对应章节。
 
 | 章节 | 工程 | 动手验证 | 预览 |
 | --- | --- | --- | --- |
@@ -150,6 +152,7 @@ sh examples/Architecture/HostEvents.sh
 | 48、49 | [AVSync](examples/AVSync/README.md) | 画面断供后补画还是追帧？ | [录屏](examples/AVSync/Results/demo.mp4) |
 | 50 | [DecodeConcurrency](examples/DecodeConcurrency/README.md) | 优先解前台，其他两路要等多久？ | [录屏](examples/DecodeConcurrency/Results/demo.mp4) |
 | 51 | [VideoPreload](examples/VideoPreload/README.md) | 只预载文件和提前出画差在哪？ | [录屏](examples/VideoPreload/Results/demo.mp4) |
+| 52 | [AdaptivePlayback](examples/AdaptivePlayback/README.md) | 断流后换画质，下一帧能接上吗？ | [录屏](examples/AdaptivePlayback/Results/demo.mp4) |
 
 ## 第 43 至 52 章，沿一次播放定位瓶颈
 

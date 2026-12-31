@@ -1,5 +1,7 @@
 # 52 · 下载到一半断开，怎样接住下一帧？
 
+[打开 AdaptivePlayback 独立工程](../examples/AdaptivePlayback/README.md) · [看模拟器录屏](../examples/AdaptivePlayback/Results/demo.mp4)
+
 一段 9 秒的视频，前三秒已经交给解码器，第四秒的高画质分片只下到一半。此刻有两个独立的问题。换来的低画质视频从哪个时刻开始？它能否赶在前面三秒播完之前准备好？这次让本地服务器真的断开连接，再分别验算。
 
 ## 41.7.0 暴露的几个观察点
