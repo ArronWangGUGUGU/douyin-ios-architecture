@@ -1,5 +1,7 @@
 # 43 · 播放器实例池，上一页还握着播放器怎么办？
 
+[打开 PlayerPool 独立工程](../examples/PlayerPool/README.md) · [看模拟器录屏](../examples/PlayerPool/Results/demo.mp4)
+
 A 正在播放，B 在准备。用户快速划到 C，应用把 B 的播放器交给 C。片刻后 B 的页面退出，照常调用 pause 和清空播放项。若 B 保存的只是一个播放器指针，指针依然有效，被清空的却是 C。
 
 ## 先分清三种“复用”

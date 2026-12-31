@@ -137,6 +137,14 @@ python3 examples/Architecture/ComposeInventory.py
 sh examples/Architecture/HostEvents.sh
 ```
 
+## 独立 iOS 实验
+
+每个目录都有可独立运行的 Xcode 工程、操作步骤、UI 测试和模拟器录屏。请保留仓库目录结构，工程按相对路径引用 [FeedPager 的静音样片](examples/FeedPager/MEDIA.md)。各实验使用教学实现，包内证据与推断见对应章节。
+
+| 章节 | 工程 | 动手验证 | 预览 |
+| --- | --- | --- | --- |
+| 43 | [PlayerPool](examples/PlayerPool/README.md) | 旧页面能否误停新视频？ | [录屏](examples/PlayerPool/Results/demo.mp4) |
+
 ## 第 43 至 52 章，沿一次播放定位瓶颈
 
 | 观察到的现象 | 阅读顺序 | 实验里要对照的量 |
