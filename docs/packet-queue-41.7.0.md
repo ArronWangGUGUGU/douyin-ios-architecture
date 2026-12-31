@@ -1,5 +1,7 @@
 # 46 · 解封装、背压与 seek，队列里谁拥有这段数据？
 
+[打开 VideoDecoder 独立工程](../examples/VideoDecoder/README.md) · [看模拟器录屏](../examples/VideoDecoder/Results/demo.mp4)
+
 把[第 44 章](mp4-index-41.7.0.md)的 225 个视频样本送进解码器。生产者读取压缩包，消费者提交压缩包并接收帧。三个计数彼此独立，文件还剩多少包、队列还有几个槽、解码器内部还有几帧。任意一个归零都不能单独作为停止条件。
 
 ## 先对照当前 IPA

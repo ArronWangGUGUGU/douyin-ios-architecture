@@ -1,5 +1,7 @@
 # 47 · VideoToolbox 硬解，第一份 CMSampleBuffer 为什么是空的？
 
+[打开 VideoDecoder 独立工程](../examples/VideoDecoder/README.md) · [看模拟器录屏](../examples/VideoDecoder/Results/demo.mp4)
+
 第一次写这份实验时，我要求 AVAssetReader 返回的每一项都含有压缩字节和一个样本。程序在第 0 帧就停住了。打印附件后发现，第一项是 EditBoundary。若遇到空数据就当作读完，整段 9 秒视频一帧都出不来。
 
 ## 三种硬解证据
